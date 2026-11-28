@@ -5,6 +5,35 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-11-28 15:22:19 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 6
+
+**Tituly nových položek:**
+
+1. Beton - Syrový otisk modernismu
+2. Údržba silničního kola
+3. Veselé cestopisy ze zemí čtyř kontinentů
+4. Procvičování pravopisu pro 8. ročník
+5. Nová literatura 1 - pracovní sešit
+6. Hravý zeměpis 8 – pracovní sešit
+
+---
+
+## 🕐 2026-11-28 15:22:17 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 0
+
+---
+
 ## 🕐 2026-11-27 16:29:46 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -260,38 +289,6 @@ Uchovává záznamy za poslední týden.
 ---
 
 ## 🕐 2026-11-22 14:26:06 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 0
-
----
-
-## 🕐 2026-11-21 14:30:05 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 9
-
-**Tituly nových položek:**
-
-1. Courání po Plzni
-2. Kostky 3
-3. Horizont snů
-4. Spřízněná setkání
-5. Dohry
-6. Stará a nová hnízda
-7. Odborná němčina pro školy se stavebním zaměřením
-8. Příchod Divočiny
-9. Angelika - Královské slavnosti
-
----
-
-## 🕐 2026-11-21 14:30:03 UTC
 
 **Zdroj:** H7O - Časopis Host
 
