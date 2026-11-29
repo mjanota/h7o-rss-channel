@@ -1,5 +1,188 @@
 [
   {
+    "title": "Iniciace a inspirace",
+    "url": "https://www.kosmas.cz/knihy/576976/iniciace-a-inspirace/",
+    "description": "Iniciace a inspirace - Stefan M. Newerkla, Gertraude Zand",
+    "authors": [
+      "Stefan M. Newerkla",
+      "Gertraude Zand"
+    ],
+    "date": "2026-11-29T15:24:51.367220+00:00"
+  },
+  {
+    "title": "Dialogy s architekturou",
+    "url": "https://www.kosmas.cz/knihy/576978/dialogy-s-architekturou/",
+    "description": "Dialogy s architekturou - Jakub Bachtík, Richard Biegel",
+    "authors": [
+      "Jakub Bachtík",
+      "Richard Biegel"
+    ],
+    "date": "2026-11-29T15:24:50.367220+00:00"
+  },
+  {
+    "title": "Sto stupňů pod nulou",
+    "url": "https://www.kosmas.cz/knihy/576370/sto-stupnu-pod-nulou/",
+    "description": "Sto stupňů pod nulou - Art Davidson",
+    "authors": [
+      "Art Davidson"
+    ],
+    "date": "2026-11-29T15:24:49.367220+00:00"
+  },
+  {
+    "title": "Skromný koláček",
+    "url": "https://www.kosmas.cz/knihy/576457/skromny-kolacek/",
+    "description": "Skromný koláček - Jory John",
+    "authors": [
+      "Jory John"
+    ],
+    "date": "2026-11-29T15:24:48.367220+00:00"
+  },
+  {
+    "title": "Čtyři meče",
+    "url": "https://www.kosmas.cz/knihy/574705/ctyri-mece/",
+    "description": "Čtyři meče - Frida Nilsson",
+    "authors": [
+      "Frida Nilsson"
+    ],
+    "date": "2026-11-29T15:24:47.367220+00:00"
+  },
+  {
+    "title": "Bar Sport",
+    "url": "https://www.kosmas.cz/knihy/574369/bar-sport/",
+    "description": "Bar Sport - Stefano Benni",
+    "authors": [
+      "Stefano Benni"
+    ],
+    "date": "2026-11-29T15:24:46.367220+00:00"
+  },
+  {
+    "title": "Album G.T.",
+    "url": "https://www.kosmas.cz/knihy/572855/album-g.t/",
+    "description": "Album G.T. - Lukáš Bártl, Věra Weinerová",
+    "authors": [
+      "Lukáš Bártl",
+      "Věra Weinerová"
+    ],
+    "date": "2026-11-29T15:24:45.367220+00:00"
+  },
+  {
+    "title": "Zimní a vánoční pohádky",
+    "url": "https://www.kosmas.cz/knihy/571535/zimni-a-vanocni-pohadky/",
+    "description": "Zimní a vánoční pohádky - Hans Christian Andersen, Bratři Grimmové, Božena Němcová, Oscar Wilde",
+    "authors": [
+      "Hans Christian Andersen",
+      "Bratři Grimmové",
+      "Božena Němcová",
+      "Oscar Wilde"
+    ],
+    "date": "2026-11-29T15:24:44.367220+00:00"
+  },
+  {
+    "title": "Strukturované učení",
+    "url": "https://www.kosmas.cz/knihy/571649/strukturovane-uceni/",
+    "description": "Strukturované učení - Věra Čadilová, Zuzana Žampachová",
+    "authors": [
+      "Věra Čadilová",
+      "Zuzana Žampachová"
+    ],
+    "date": "2026-11-29T15:24:43.367220+00:00"
+  },
+  {
+    "title": "Jak na Orffovy nástroje",
+    "url": "https://www.kosmas.cz/knihy/571652/jak-na-orffovy-nastroje/",
+    "description": "Jak na Orffovy nástroje - Jana Jiřičková",
+    "authors": [
+      "Jana Jiřičková"
+    ],
+    "date": "2026-11-29T15:24:42.367220+00:00"
+  },
+  {
+    "title": "Odpor v psychoterapii",
+    "url": "https://www.kosmas.cz/knihy/571653/odpor-v-psychoterapii/",
+    "description": "Odpor v psychoterapii - Thomas Abel",
+    "authors": [
+      "Thomas Abel"
+    ],
+    "date": "2026-11-29T15:24:41.367220+00:00"
+  },
+  {
+    "title": "O dětech, které nechtěly dělat cirkus",
+    "url": "https://www.kosmas.cz/knihy/575796/o-detech-ktere-nechtely-delat-cirkus/",
+    "description": "O dětech, které nechtěly dělat cirkus - Lukáš Jůza",
+    "authors": [
+      "Lukáš Jůza"
+    ],
+    "date": "2026-11-29T15:24:40.367220+00:00"
+  },
+  {
+    "title": "AI pro každého",
+    "url": "https://www.kosmas.cz/knihy/575891/ai-pro-kazdeho/",
+    "description": "AI pro každého - Jaromír Fix",
+    "authors": [
+      "Jaromír Fix"
+    ],
+    "date": "2026-11-29T15:24:39.367220+00:00"
+  },
+  {
+    "title": "Kamarádi na procházce",
+    "url": "https://www.kosmas.cz/knihy/575961/kamaradi-na-prochazce/",
+    "description": "Kamarádi na procházce",
+    "authors": [],
+    "date": "2026-11-29T15:24:38.367220+00:00"
+  },
+  {
+    "title": "Kamarádi v moři",
+    "url": "https://www.kosmas.cz/knihy/575962/kamaradi-v-mori/",
+    "description": "Kamarádi v moři",
+    "authors": [],
+    "date": "2026-11-29T15:24:37.367220+00:00"
+  },
+  {
+    "title": "Trump",
+    "url": "https://www.kosmas.cz/knihy/576031/trump/",
+    "description": "Trump - Andrej Duhan",
+    "authors": [
+      "Andrej Duhan"
+    ],
+    "date": "2026-11-29T15:24:36.367220+00:00"
+  },
+  {
+    "title": "Záhadná zmizení",
+    "url": "https://www.kosmas.cz/knihy/576032/zahadna-zmizeni/",
+    "description": "Záhadná zmizení - Rudolf Červenka",
+    "authors": [
+      "Rudolf Červenka"
+    ],
+    "date": "2026-11-29T15:24:35.367220+00:00"
+  },
+  {
+    "title": "Temná aliance",
+    "url": "https://www.kosmas.cz/knihy/576033/temna-aliance/",
+    "description": "Temná aliance - Rudolf Červenka",
+    "authors": [
+      "Rudolf Červenka"
+    ],
+    "date": "2026-11-29T15:24:34.367220+00:00"
+  },
+  {
+    "title": "Stíny nad raketami",
+    "url": "https://www.kosmas.cz/knihy/576035/stiny-nad-raketami/",
+    "description": "Stíny nad raketami - Rudolf Červenka",
+    "authors": [
+      "Rudolf Červenka"
+    ],
+    "date": "2026-11-29T15:24:33.367220+00:00"
+  },
+  {
+    "title": "Jablonec literární",
+    "url": "https://www.kosmas.cz/knihy/576036/jablonec-literarni/",
+    "description": "Jablonec literární - Jitka Nosková",
+    "authors": [
+      "Jitka Nosková"
+    ],
+    "date": "2026-11-29T15:24:32.367220+00:00"
+  },
+  {
     "title": "Beton - Syrový otisk modernismu",
     "url": "https://www.kosmas.cz/knihy/576652/beton-syrovy-otisk-modernismu/",
     "description": "Beton - Syrový otisk modernismu - Perego Stefano",
@@ -1585,192 +1768,5 @@
     "description": "Bohemiae Occidentalis Historica 2026/1",
     "authors": [],
     "date": "2026-11-18T15:29:04.350899+00:00"
-  },
-  {
-    "title": "Když pero mění svět",
-    "url": "https://www.kosmas.cz/knihy/576743/kdyz-pero-meni-svet/",
-    "description": "Když pero mění svět - Solomon Schmidt",
-    "authors": [
-      "Solomon Schmidt"
-    ],
-    "date": "2026-11-18T15:29:03.350899+00:00"
-  },
-  {
-    "title": "Vizuální smog jako příležitost",
-    "url": "https://www.kosmas.cz/knihy/575480/vizualni-smog-jako-prilezitost/",
-    "description": "Vizuální smog jako příležitost - Veronika Rút",
-    "authors": [
-      "Veronika Rút"
-    ],
-    "date": "2026-11-17T15:50:46.398933+00:00"
-  },
-  {
-    "title": "Kosmetická guasha",
-    "url": "https://www.kosmas.cz/knihy/576580/kosmeticka-guasha/",
-    "description": "Kosmetická guasha - Zhang Xiuqin",
-    "authors": [
-      "Zhang Xiuqin"
-    ],
-    "date": "2026-11-17T15:50:43.398933+00:00"
-  },
-  {
-    "title": "Nepečená radost ze severu",
-    "url": "https://www.kosmas.cz/knihy/575774/nepecena-radost-ze-severu/",
-    "description": "Nepečená radost ze severu - Barbora Snersrud",
-    "authors": [
-      "Barbora Snersrud"
-    ],
-    "date": "2026-11-17T15:50:40.398933+00:00"
-  },
-  {
-    "title": "Odhalení",
-    "url": "https://www.kosmas.cz/knihy/576273/odhaleni/",
-    "description": "Odhalení - Wim Hof",
-    "authors": [
-      "Wim Hof"
-    ],
-    "date": "2026-11-16T15:31:08.946165+00:00"
-  },
-  {
-    "title": "Bridgertonovi – oficiální kuchařka",
-    "url": "https://www.kosmas.cz/knihy/576605/bridgertonovi-oficialni-kucharka/",
-    "description": "Bridgertonovi – oficiální kuchařka - Regula Ysewijn",
-    "authors": [
-      "Regula Ysewijn"
-    ],
-    "date": "2026-11-16T15:31:03.946165+00:00"
-  },
-  {
-    "title": "První krok",
-    "url": "https://www.kosmas.cz/knihy/573635/prvni-krok/",
-    "description": "První krok - Marie Horovitzová, Lenka Nora Návorková",
-    "authors": [
-      "Marie Horovitzová",
-      "Lenka Nora Návorková"
-    ],
-    "date": "2026-11-16T15:31:02.946165+00:00"
-  },
-  {
-    "title": "Horkovzdušná 2",
-    "url": "https://www.kosmas.cz/knihy/575692/horkovzdusna-2/",
-    "description": "Horkovzdušná 2 - Barbora Charvátová",
-    "authors": [
-      "Barbora Charvátová"
-    ],
-    "date": "2026-11-16T15:31:01.946165+00:00"
-  },
-  {
-    "title": "Zdravá a chutná strava při onemocnění srdce a cév",
-    "url": "https://www.kosmas.cz/knihy/575702/zdrava-a-chutna-strava-pri-onemocneni-srdce-a-cev/",
-    "description": "Zdravá a chutná strava při onemocnění srdce a cév - Andrea Flemmer",
-    "authors": [
-      "Andrea Flemmer"
-    ],
-    "date": "2026-11-16T15:31:00.946165+00:00"
-  },
-  {
-    "title": "Zubatý deník",
-    "url": "https://www.kosmas.cz/knihy/574654/zubaty-denik/",
-    "description": "Zubatý deník - Kateřina Bartoňková, Veronika Vávrová",
-    "authors": [
-      "Kateřina Bartoňková",
-      "Veronika Vávrová"
-    ],
-    "date": "2026-11-16T15:30:58.946165+00:00"
-  },
-  {
-    "title": "Někdo to udělat musel",
-    "url": "https://www.kosmas.cz/knihy/576662/nekdo-to-udelat-musel/",
-    "description": "Někdo to udělat musel - Radka Třeštíková, Velikovsky",
-    "authors": [
-      "Radka Třeštíková",
-      "Velikovsky"
-    ],
-    "date": "2026-11-16T15:30:57.946165+00:00"
-  },
-  {
-    "title": "Ze 150 kg k Ironman",
-    "url": "https://www.kosmas.cz/knihy/574617/ze-150-kg-k-ironman/",
-    "description": "Ze 150 kg k Ironman - Kateřina Křížová",
-    "authors": [
-      "Kateřina Křížová"
-    ],
-    "date": "2026-11-16T15:30:56.946165+00:00"
-  },
-  {
-    "title": "Koruna z peří",
-    "url": "https://www.kosmas.cz/knihy/575666/koruna-z-peri/",
-    "description": "Koruna z peří - Nicki Pau Preto",
-    "authors": [
-      "Nicki Pau Preto"
-    ],
-    "date": "2026-11-16T15:30:55.946165+00:00"
-  },
-  {
-    "title": "Láska jiskří sněhem",
-    "url": "https://www.kosmas.cz/knihy/576667/laska-jiskri-snehem/",
-    "description": "Láska jiskří sněhem - Misty Wilson",
-    "authors": [
-      "Misty Wilson"
-    ],
-    "date": "2026-11-16T15:30:54.946165+00:00"
-  },
-  {
-    "title": "Puncovaný muž",
-    "url": "https://www.kosmas.cz/knihy/574423/puncovany-muz/",
-    "description": "Puncovaný muž - Robert Galbraith",
-    "authors": [
-      "Robert Galbraith"
-    ],
-    "date": "2026-11-16T15:30:53.946165+00:00"
-  },
-  {
-    "title": "Klášterní práce",
-    "url": "https://www.kosmas.cz/knihy/576669/klasterni-prace/",
-    "description": "Klášterní práce - Barbara Baumann, Trudi Ziegler-Baumann",
-    "authors": [
-      "Barbara Baumann",
-      "Trudi Ziegler-Baumann"
-    ],
-    "date": "2026-11-16T15:30:52.946165+00:00"
-  },
-  {
-    "title": "Aby škola dávala smysl",
-    "url": "https://www.kosmas.cz/knihy/576670/aby-skola-davala-smysl/",
-    "description": "Aby škola dávala smysl - Štěpánka Cimlová, Robert Čapek, Robert Čapek",
-    "authors": [
-      "Štěpánka Cimlová",
-      "Robert Čapek",
-      "Robert Čapek"
-    ],
-    "date": "2026-11-16T15:30:51.946165+00:00"
-  },
-  {
-    "title": "Nero",
-    "url": "https://www.kosmas.cz/knihy/575750/nero/",
-    "description": "Nero - Conn Iggulden",
-    "authors": [
-      "Conn Iggulden"
-    ],
-    "date": "2026-11-16T15:30:50.946165+00:00"
-  },
-  {
-    "title": "Nazí se vody nebojí",
-    "url": "https://www.kosmas.cz/knihy/575459/nazi-se-vody-neboji/",
-    "description": "Nazí se vody nebojí - Matthieu Aikins",
-    "authors": [
-      "Matthieu Aikins"
-    ],
-    "date": "2026-11-16T15:30:49.946165+00:00"
-  },
-  {
-    "title": "Hex 3: Černý trůn",
-    "url": "https://www.kosmas.cz/knihy/575314/hex-3-cerny-trun/",
-    "description": "Hex 3: Černý trůn - Zuzana Strachotová, Tomáš Košek",
-    "authors": [
-      "Zuzana Strachotová",
-      "Tomáš Košek"
-    ],
-    "date": "2026-11-15T13:48:43.697343+00:00"
   }
 ]
