@@ -7,7 +7,126 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:24:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:56:49 +0000</lastBuildDate>
+    <item>
+      <title>Vyprávěj Rodinná hra</title>
+      <link>https://www.kosmas.cz/knihy/577015/vypravej-rodinna-hra/</link>
+      <description>Vyprávěj Rodinná hra</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577015/vypravej-rodinna-hra/</guid>
+      <pubDate>Mon, 30 Nov 2026 18:56:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mezi bouří a příbojem</title>
+      <link>https://www.kosmas.cz/knihy/575573/mezi-bouri-a-pribojem/</link>
+      <description>Mezi bouří a příbojem - Leena Kazak</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/575573/mezi-bouri-a-pribojem/</guid>
+      <pubDate>Mon, 30 Nov 2026 18:56:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Strašidelné pohádky pro nebojácné děti</title>
+      <link>https://www.kosmas.cz/knihy/575557/strasidelne-pohadky-pro-nebojacne-deti/</link>
+      <description>Strašidelné pohádky pro nebojácné děti - Zuzana Pospíšilová</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/575557/strasidelne-pohadky-pro-nebojacne-deti/</guid>
+      <pubDate>Mon, 30 Nov 2026 18:56:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>(Bez)moc inkluze</title>
+      <link>https://www.kosmas.cz/knihy/577130/bez-moc-inkluze/</link>
+      <description>(Bez)moc inkluze - Zdeňka Braumová</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577130/bez-moc-inkluze/</guid>
+      <pubDate>Mon, 30 Nov 2026 18:56:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Python - architektura GUI</title>
+      <link>https://www.kosmas.cz/knihy/576300/python-architektura-gui/</link>
+      <description>Python - architektura GUI - Rudolf Pecinovský</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576300/python-architektura-gui/</guid>
+      <pubDate>Mon, 30 Nov 2026 18:56:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Partnerské vztahy mladých lidí s poruchou autistického spektra</title>
+      <link>https://www.kosmas.cz/knihy/575828/partnerske-vztahy-mladych-lidi-s-poruchou-autistickeho-spektra/</link>
+      <description>Partnerské vztahy mladých lidí s poruchou autistického spektra - Barbora Bazalová, Renata Hájková, Dana Zámečníková</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/575828/partnerske-vztahy-mladych-lidi-s-poruchou-autistickeho-spektra/</guid>
+      <pubDate>Mon, 30 Nov 2026 18:56:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>Vyrovnat skóre</title>
+      <link>https://www.kosmas.cz/knihy/574656/vyrovnat-skore/</link>
+      <description>Vyrovnat skóre - Bella North</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/574656/vyrovnat-skore/</guid>
+      <pubDate>Mon, 30 Nov 2026 18:56:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kapitán osudů</title>
+      <link>https://www.kosmas.cz/knihy/577136/kapitan-osudu/</link>
+      <description>Kapitán osudů - Katherine Webber</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577136/kapitan-osudu/</guid>
+      <pubDate>Mon, 30 Nov 2026 18:56:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lightfall: Mezi světy</title>
+      <link>https://www.kosmas.cz/knihy/577137/lightfall-mezi-svety/</link>
+      <description>Lightfall: Mezi světy - Tim Probert</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577137/lightfall-mezi-svety/</guid>
+      <pubDate>Mon, 30 Nov 2026 18:56:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Radim Hladík: Má hra</title>
+      <link>https://www.kosmas.cz/knihy/577139/radim-hladik-ma-hra/</link>
+      <description>Radim Hladík: Má hra - Honza Vedral</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577139/radim-hladik-ma-hra/</guid>
+      <pubDate>Mon, 30 Nov 2026 18:56:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>Totemová zvířata</title>
+      <link>https://www.kosmas.cz/knihy/577141/totemova-zvirata/</link>
+      <description>Totemová zvířata - Lenka Flášarová, Jolana Housnarová</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577141/totemova-zvirata/</guid>
+      <pubDate>Mon, 30 Nov 2026 18:56:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>Týna a míček Nezbedníček</title>
+      <link>https://www.kosmas.cz/knihy/575205/tyna-a-micek-nezbednicek/</link>
+      <description>Týna a míček Nezbedníček - Renata Špačková</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/575205/tyna-a-micek-nezbednicek/</guid>
+      <pubDate>Mon, 30 Nov 2026 18:56:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>UV aktivní minerály</title>
+      <link>https://www.kosmas.cz/knihy/577146/uv-aktivni-mineraly/</link>
+      <description>UV aktivní minerály - Petr Bogusch, Lukáš Gubanec, Kamil Sobek, kol.</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577146/uv-aktivni-mineraly/</guid>
+      <pubDate>Mon, 30 Nov 2026 18:56:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>Vodní svět a neposedný Kuba</title>
+      <link>https://www.kosmas.cz/knihy/577148/vodni-svet-a-neposedny-kuba/</link>
+      <description>Vodní svět a neposedný Kuba - Vladimír Dyk</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577148/vodni-svet-a-neposedny-kuba/</guid>
+      <pubDate>Mon, 30 Nov 2026 18:56:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Protektorát. Vzestup 1938-1941 - 1. svazek</title>
+      <link>https://www.kosmas.cz/knihy/575708/protektorat.-vzestup-1938-1941-1.-svazek/</link>
+      <description>Protektorát. Vzestup 1938-1941 - 1. svazek - Jan Boris Uhlíř</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/575708/protektorat.-vzestup-1938-1941-1.-svazek/</guid>
+      <pubDate>Mon, 30 Nov 2026 18:56:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>Generálové z československých legií</title>
+      <link>https://www.kosmas.cz/knihy/577152/generalove-z-ceskoslovenskych-legii/</link>
+      <description>Generálové z československých legií - Jiří Fidler</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577152/generalove-z-ceskoslovenskych-legii/</guid>
+      <pubDate>Mon, 30 Nov 2026 18:56:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Gregor a město pod městem</title>
+      <link>https://www.kosmas.cz/knihy/574938/gregor-a-mesto-pod-mestem/</link>
+      <description>Gregor a město pod městem - Suzanne Collins</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/574938/gregor-a-mesto-pod-mestem/</guid>
+      <pubDate>Mon, 30 Nov 2026 18:56:31 +0000</pubDate>
+    </item>
     <item>
       <title>Iniciace a inspirace</title>
       <link>https://www.kosmas.cz/knihy/576976/iniciace-a-inspirace/</link>
@@ -588,125 +707,6 @@
       <description>Hrady &amp; zámky ČR Pexeso</description>
       <guid isPermaLink="true">https://www.kosmas.cz/knihy/576725/hrady-zamky-cr-pexeso/</guid>
       <pubDate>Wed, 25 Nov 2026 17:02:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>PRAHA Pexeso</title>
-      <link>https://www.kosmas.cz/knihy/576726/praha-pexeso/</link>
-      <description>PRAHA Pexeso</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576726/praha-pexeso/</guid>
-      <pubDate>Wed, 25 Nov 2026 17:02:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Revizor, Úředníkovo ráno</title>
-      <link>https://www.kosmas.cz/knihy/576803/revizor-urednikovo-rano/</link>
-      <description>Revizor, Úředníkovo ráno - Nikolaj Vasiljevič Gogol</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576803/revizor-urednikovo-rano/</guid>
-      <pubDate>Wed, 25 Nov 2026 17:02:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Salome</title>
-      <link>https://www.kosmas.cz/knihy/576804/salome/</link>
-      <description>Salome - Oscar Wilde</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576804/salome/</guid>
-      <pubDate>Wed, 25 Nov 2026 17:02:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sokrates v teniskách</title>
-      <link>https://www.kosmas.cz/knihy/568042/sokrates-v-teniskach/</link>
-      <description>Sokrates v teniskách - Wiss Elke</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/568042/sokrates-v-teniskach/</guid>
-      <pubDate>Tue, 24 Nov 2026 17:26:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ve zpětném zrcátku</title>
-      <link>https://www.kosmas.cz/knihy/575997/ve-zpetnem-zrcatku/</link>
-      <description>Ve zpětném zrcátku - Vladimír Mertlík</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/575997/ve-zpetnem-zrcatku/</guid>
-      <pubDate>Tue, 24 Nov 2026 17:26:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bezmocná – komplet</title>
-      <link>https://www.kosmas.cz/knihy/576012/bezmocna-komplet/</link>
-      <description>Bezmocná – komplet - Lauren Roberts</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576012/bezmocna-komplet/</guid>
-      <pubDate>Tue, 24 Nov 2026 17:26:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Krásné české Vánoce - Josef Lada</title>
-      <link>https://www.kosmas.cz/knihy/576042/krasne-ceske-vanoce-josef-lada/</link>
-      <description>Krásné české Vánoce - Josef Lada</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576042/krasne-ceske-vanoce-josef-lada/</guid>
-      <pubDate>Tue, 24 Nov 2026 17:26:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Star Wars - Za tajemstvím světů a míst</title>
-      <link>https://www.kosmas.cz/knihy/576057/star-wars-za-tajemstvim-svetu-a-mist/</link>
-      <description>Star Wars - Za tajemstvím světů a míst - Jason Fry</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576057/star-wars-za-tajemstvim-svetu-a-mist/</guid>
-      <pubDate>Tue, 24 Nov 2026 17:26:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>V hlavách sériových vrahů: Děsivý vhled do myslí zabijáků</title>
-      <link>https://www.kosmas.cz/knihy/576063/v-hlavach-seriovych-vrahu-desivy-vhled-do-mysli-zabijaku/</link>
-      <description>V hlavách sériových vrahů: Děsivý vhled do myslí zabijáků - Jamie King</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576063/v-hlavach-seriovych-vrahu-desivy-vhled-do-mysli-zabijaku/</guid>
-      <pubDate>Tue, 24 Nov 2026 17:26:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pat a Mat vymýšlejí zlepšováky</title>
-      <link>https://www.kosmas.cz/knihy/576117/pat-a-mat-vymysleji-zlepsovaky/</link>
-      <description>Pat a Mat vymýšlejí zlepšováky</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576117/pat-a-mat-vymysleji-zlepsovaky/</guid>
-      <pubDate>Tue, 24 Nov 2026 17:26:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Xylofon pro ufona</title>
-      <link>https://www.kosmas.cz/knihy/576120/xylofon-pro-ufona/</link>
-      <description>Xylofon pro ufona - Ivona Březinová</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576120/xylofon-pro-ufona/</guid>
-      <pubDate>Tue, 24 Nov 2026 17:26:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Peppa Pig - Peppa na venkově</title>
-      <link>https://www.kosmas.cz/knihy/576160/peppa-pig-peppa-na-venkove/</link>
-      <description>Peppa Pig - Peppa na venkově - kolektiv</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576160/peppa-pig-peppa-na-venkove/</guid>
-      <pubDate>Tue, 24 Nov 2026 17:26:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Když pero mění svět</title>
-      <link>https://www.kosmas.cz/knihy/576275/kdyz-pero-meni-svet/</link>
-      <description>Když pero mění svět - Solomon Schmidt</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576275/kdyz-pero-meni-svet/</guid>
-      <pubDate>Tue, 24 Nov 2026 17:26:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Biomateriály</title>
-      <link>https://www.kosmas.cz/knihy/576299/biomaterialy/</link>
-      <description>Biomateriály - Libor Borák, Petr Marcián</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576299/biomaterialy/</guid>
-      <pubDate>Tue, 24 Nov 2026 17:26:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Kuchařka pro mladé sportovce</title>
-      <link>https://www.kosmas.cz/knihy/576341/kucharka-pro-mlade-sportovce/</link>
-      <description>Kuchařka pro mladé sportovce - Ondřej Holinka, Lucie Malá</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576341/kucharka-pro-mlade-sportovce/</guid>
-      <pubDate>Tue, 24 Nov 2026 17:26:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pojednání o toleranci</title>
-      <link>https://www.kosmas.cz/knihy/576420/pojednani-o-toleranci/</link>
-      <description>Pojednání o toleranci - Voltaire</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576420/pojednani-o-toleranci/</guid>
-      <pubDate>Tue, 24 Nov 2026 17:26:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mikulášská hudební besídka</title>
-      <link>https://www.kosmas.cz/knihy/576496/mikulasska-hudebni-besidka/</link>
-      <description>Mikulášská hudební besídka - Lenka Jakešová</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576496/mikulasska-hudebni-besidka/</guid>
-      <pubDate>Tue, 24 Nov 2026 17:26:26 +0000</pubDate>
     </item>
   </channel>
 </rss>

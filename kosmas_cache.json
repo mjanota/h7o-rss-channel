@@ -1,5 +1,162 @@
 [
   {
+    "title": "Vyprávěj Rodinná hra",
+    "url": "https://www.kosmas.cz/knihy/577015/vypravej-rodinna-hra/",
+    "description": "Vyprávěj Rodinná hra",
+    "authors": [],
+    "date": "2026-11-30T18:56:47.925230+00:00"
+  },
+  {
+    "title": "Mezi bouří a příbojem",
+    "url": "https://www.kosmas.cz/knihy/575573/mezi-bouri-a-pribojem/",
+    "description": "Mezi bouří a příbojem - Leena Kazak",
+    "authors": [
+      "Leena Kazak"
+    ],
+    "date": "2026-11-30T18:56:46.925230+00:00"
+  },
+  {
+    "title": "Strašidelné pohádky pro nebojácné děti",
+    "url": "https://www.kosmas.cz/knihy/575557/strasidelne-pohadky-pro-nebojacne-deti/",
+    "description": "Strašidelné pohádky pro nebojácné děti - Zuzana Pospíšilová",
+    "authors": [
+      "Zuzana Pospíšilová"
+    ],
+    "date": "2026-11-30T18:56:45.925230+00:00"
+  },
+  {
+    "title": "(Bez)moc inkluze",
+    "url": "https://www.kosmas.cz/knihy/577130/bez-moc-inkluze/",
+    "description": "(Bez)moc inkluze - Zdeňka Braumová",
+    "authors": [
+      "Zdeňka Braumová"
+    ],
+    "date": "2026-11-30T18:56:44.925230+00:00"
+  },
+  {
+    "title": "Python - architektura GUI",
+    "url": "https://www.kosmas.cz/knihy/576300/python-architektura-gui/",
+    "description": "Python - architektura GUI - Rudolf Pecinovský",
+    "authors": [
+      "Rudolf Pecinovský"
+    ],
+    "date": "2026-11-30T18:56:43.925230+00:00"
+  },
+  {
+    "title": "Partnerské vztahy mladých lidí s poruchou autistického spektra",
+    "url": "https://www.kosmas.cz/knihy/575828/partnerske-vztahy-mladych-lidi-s-poruchou-autistickeho-spektra/",
+    "description": "Partnerské vztahy mladých lidí s poruchou autistického spektra - Barbora Bazalová, Renata Hájková, Dana Zámečníková",
+    "authors": [
+      "Barbora Bazalová",
+      "Renata Hájková",
+      "Dana Zámečníková"
+    ],
+    "date": "2026-11-30T18:56:42.925230+00:00"
+  },
+  {
+    "title": "Vyrovnat skóre",
+    "url": "https://www.kosmas.cz/knihy/574656/vyrovnat-skore/",
+    "description": "Vyrovnat skóre - Bella North",
+    "authors": [
+      "Bella North"
+    ],
+    "date": "2026-11-30T18:56:41.925230+00:00"
+  },
+  {
+    "title": "Kapitán osudů",
+    "url": "https://www.kosmas.cz/knihy/577136/kapitan-osudu/",
+    "description": "Kapitán osudů - Katherine Webber",
+    "authors": [
+      "Katherine Webber"
+    ],
+    "date": "2026-11-30T18:56:40.925230+00:00"
+  },
+  {
+    "title": "Lightfall: Mezi světy",
+    "url": "https://www.kosmas.cz/knihy/577137/lightfall-mezi-svety/",
+    "description": "Lightfall: Mezi světy - Tim Probert",
+    "authors": [
+      "Tim Probert"
+    ],
+    "date": "2026-11-30T18:56:39.925230+00:00"
+  },
+  {
+    "title": "Radim Hladík: Má hra",
+    "url": "https://www.kosmas.cz/knihy/577139/radim-hladik-ma-hra/",
+    "description": "Radim Hladík: Má hra - Honza Vedral",
+    "authors": [
+      "Honza Vedral"
+    ],
+    "date": "2026-11-30T18:56:38.925230+00:00"
+  },
+  {
+    "title": "Totemová zvířata",
+    "url": "https://www.kosmas.cz/knihy/577141/totemova-zvirata/",
+    "description": "Totemová zvířata - Lenka Flášarová, Jolana Housnarová",
+    "authors": [
+      "Lenka Flášarová",
+      "Jolana Housnarová"
+    ],
+    "date": "2026-11-30T18:56:37.925230+00:00"
+  },
+  {
+    "title": "Týna a míček Nezbedníček",
+    "url": "https://www.kosmas.cz/knihy/575205/tyna-a-micek-nezbednicek/",
+    "description": "Týna a míček Nezbedníček - Renata Špačková",
+    "authors": [
+      "Renata Špačková"
+    ],
+    "date": "2026-11-30T18:56:36.925230+00:00"
+  },
+  {
+    "title": "UV aktivní minerály",
+    "url": "https://www.kosmas.cz/knihy/577146/uv-aktivni-mineraly/",
+    "description": "UV aktivní minerály - Petr Bogusch, Lukáš Gubanec, Kamil Sobek, kol.",
+    "authors": [
+      "Petr Bogusch",
+      "Lukáš Gubanec",
+      "Kamil Sobek",
+      "kol."
+    ],
+    "date": "2026-11-30T18:56:35.925230+00:00"
+  },
+  {
+    "title": "Vodní svět a neposedný Kuba",
+    "url": "https://www.kosmas.cz/knihy/577148/vodni-svet-a-neposedny-kuba/",
+    "description": "Vodní svět a neposedný Kuba - Vladimír Dyk",
+    "authors": [
+      "Vladimír Dyk"
+    ],
+    "date": "2026-11-30T18:56:34.925230+00:00"
+  },
+  {
+    "title": "Protektorát. Vzestup 1938-1941 - 1. svazek",
+    "url": "https://www.kosmas.cz/knihy/575708/protektorat.-vzestup-1938-1941-1.-svazek/",
+    "description": "Protektorát. Vzestup 1938-1941 - 1. svazek - Jan Boris Uhlíř",
+    "authors": [
+      "Jan Boris Uhlíř"
+    ],
+    "date": "2026-11-30T18:56:33.925230+00:00"
+  },
+  {
+    "title": "Generálové z československých legií",
+    "url": "https://www.kosmas.cz/knihy/577152/generalove-z-ceskoslovenskych-legii/",
+    "description": "Generálové z československých legií - Jiří Fidler",
+    "authors": [
+      "Jiří Fidler"
+    ],
+    "date": "2026-11-30T18:56:32.925230+00:00"
+  },
+  {
+    "title": "Gregor a město pod městem",
+    "url": "https://www.kosmas.cz/knihy/574938/gregor-a-mesto-pod-mestem/",
+    "description": "Gregor a město pod městem - Suzanne Collins",
+    "authors": [
+      "Suzanne Collins"
+    ],
+    "date": "2026-11-30T18:56:31.925230+00:00"
+  },
+  {
     "title": "Iniciace a inspirace",
     "url": "https://www.kosmas.cz/knihy/576976/iniciace-a-inspirace/",
     "description": "Iniciace a inspirace - Stefan M. Newerkla, Gertraude Zand",
@@ -1615,158 +1772,5 @@
       "Regula Ysewijn"
     ],
     "date": "2026-11-18T15:29:21.350899+00:00"
-  },
-  {
-    "title": "Josef Blecha 2 – Portréty a karikatury slavných tváří",
-    "url": "https://www.kosmas.cz/knihy/576007/josef-blecha-2-portrety-a-karikatury-slavnych-tvari/",
-    "description": "Josef Blecha 2 – Portréty a karikatury slavných tváří - Josef Blecha",
-    "authors": [
-      "Josef Blecha"
-    ],
-    "date": "2026-11-18T15:29:20.350899+00:00"
-  },
-  {
-    "title": "Hlasy zločinu: 15 příběhů",
-    "url": "https://www.kosmas.cz/knihy/576010/hlasy-zlocinu-15-pribehu/",
-    "description": "Hlasy zločinu: 15 příběhů - Václav Janata, Jakub Kvasnička",
-    "authors": [
-      "Václav Janata",
-      "Jakub Kvasnička"
-    ],
-    "date": "2026-11-18T15:29:19.350899+00:00"
-  },
-  {
-    "title": "Rodičovská úzkost",
-    "url": "https://www.kosmas.cz/knihy/576528/rodicovska-uzkost/",
-    "description": "Rodičovská úzkost - Meredith Elkins",
-    "authors": [
-      "Meredith Elkins"
-    ],
-    "date": "2026-11-18T15:29:18.350899+00:00"
-  },
-  {
-    "title": "Apollyon",
-    "url": "https://www.kosmas.cz/knihy/576050/apollyon/",
-    "description": "Apollyon - Jennifer L. Armentroutová",
-    "authors": [
-      "Jennifer L. Armentroutová"
-    ],
-    "date": "2026-11-18T15:29:17.350899+00:00"
-  },
-  {
-    "title": "Lucky Luke: Volání Západu",
-    "url": "https://www.kosmas.cz/knihy/576552/lucky-luke-volani-zapadu/",
-    "description": "Lucky Luke: Volání Západu - Nikkarin, Jorge García, Maciej Kur, Mats Källblad",
-    "authors": [
-      "Nikkarin",
-      "Jorge García",
-      "Maciej Kur",
-      "Mats Källblad"
-    ],
-    "date": "2026-11-18T15:29:16.350899+00:00"
-  },
-  {
-    "title": "Vetřelec 2: Obrození",
-    "url": "https://www.kosmas.cz/knihy/576557/vetrelec-2-obrozeni/",
-    "description": "Vetřelec 2: Obrození - Phillip Kennedy Johnson",
-    "authors": [
-      "Phillip Kennedy Johnson"
-    ],
-    "date": "2026-11-18T15:29:15.350899+00:00"
-  },
-  {
-    "title": "Bleach 48: God is Dead",
-    "url": "https://www.kosmas.cz/knihy/576569/bleach-48-god-is-dead/",
-    "description": "Bleach 48: God is Dead - Tite Kubo",
-    "authors": [
-      "Tite Kubo"
-    ],
-    "date": "2026-11-18T15:29:14.350899+00:00"
-  },
-  {
-    "title": "Ztracená hvězda",
-    "url": "https://www.kosmas.cz/knihy/576598/ztracena-hvezda/",
-    "description": "Ztracená hvězda - Aleš Novotný",
-    "authors": [
-      "Aleš Novotný"
-    ],
-    "date": "2026-11-18T15:29:13.350899+00:00"
-  },
-  {
-    "title": "Ta hladová věc v mých snech",
-    "url": "https://www.kosmas.cz/knihy/576080/ta-hladova-vec-v-mych-snech/",
-    "description": "Ta hladová věc v mých snech - Martin Paytok",
-    "authors": [
-      "Martin Paytok"
-    ],
-    "date": "2026-11-18T15:29:12.350899+00:00"
-  },
-  {
-    "title": "Vánoce jako z pohádky",
-    "url": "https://www.kosmas.cz/knihy/576600/vanoce-jako-z-pohadky/",
-    "description": "Vánoce jako z pohádky - Cara Stout",
-    "authors": [
-      "Cara Stout"
-    ],
-    "date": "2026-11-18T15:29:11.350899+00:00"
-  },
-  {
-    "title": "Smrt krále oblohy",
-    "url": "https://www.kosmas.cz/knihy/576099/smrt-krale-oblohy/",
-    "description": "Smrt krále oblohy - Oliver Jasanský",
-    "authors": [
-      "Oliver Jasanský"
-    ],
-    "date": "2026-11-18T15:29:10.350899+00:00"
-  },
-  {
-    "title": "Zabíječ",
-    "url": "https://www.kosmas.cz/knihy/576136/zabijec/",
-    "description": "Zabíječ - David Guymer",
-    "authors": [
-      "David Guymer"
-    ],
-    "date": "2026-11-18T15:29:09.350899+00:00"
-  },
-  {
-    "title": "Hotel Hamaka - Pěšky po Komorských ostrovech",
-    "url": "https://www.kosmas.cz/knihy/576727/hotel-hamaka-pesky-po-komorskych-ostrovech/",
-    "description": "Hotel Hamaka - Pěšky po Komorských ostrovech - Stanislav Havlíček",
-    "authors": [
-      "Stanislav Havlíček"
-    ],
-    "date": "2026-11-18T15:29:08.350899+00:00"
-  },
-  {
-    "title": "Klidný kout v rušné zemi, Zápisky ze Sečuánu",
-    "url": "https://www.kosmas.cz/knihy/576728/klidny-kout-v-rusne-zemi-zapisky-ze-secuanu/",
-    "description": "Klidný kout v rušné zemi, Zápisky ze Sečuánu - Renata Mirková",
-    "authors": [
-      "Renata Mirková"
-    ],
-    "date": "2026-11-18T15:29:07.350899+00:00"
-  },
-  {
-    "title": "Operace Skákací hrad",
-    "url": "https://www.kosmas.cz/knihy/576729/operace-skakaci-hrad/",
-    "description": "Operace Skákací hrad - Matt Dinniman",
-    "authors": [
-      "Matt Dinniman"
-    ],
-    "date": "2026-11-18T15:29:06.350899+00:00"
-  },
-  {
-    "title": "MEMO 2026/1",
-    "url": "https://www.kosmas.cz/knihy/576218/memo-2026-1/",
-    "description": "MEMO 2026/1",
-    "authors": [],
-    "date": "2026-11-18T15:29:05.350899+00:00"
-  },
-  {
-    "title": "Bohemiae Occidentalis Historica 2026/1",
-    "url": "https://www.kosmas.cz/knihy/576219/bohemiae-occidentalis-historica-2026-1/",
-    "description": "Bohemiae Occidentalis Historica 2026/1",
-    "authors": [],
-    "date": "2026-11-18T15:29:04.350899+00:00"
   }
 ]

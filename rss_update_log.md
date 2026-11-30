@@ -5,6 +5,50 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-11-30 18:56:49 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 17
+
+**Tituly nových položek:**
+
+1. Vyprávěj Rodinná hra
+2. Mezi bouří a příbojem
+3. Strašidelné pohádky pro nebojácné děti
+4. (Bez)moc inkluze
+5. Python - architektura GUI
+6. Partnerské vztahy mladých lidí s poruchou autistického spektra
+7. Vyrovnat skóre
+8. Kapitán osudů
+9. Lightfall: Mezi světy
+10. Radim Hladík: Má hra
+11. Totemová zvířata
+12. Týna a míček Nezbedníček
+13. UV aktivní minerály
+14. Vodní svět a neposedný Kuba
+15. Protektorát. Vzestup 1938-1941 - 1. svazek
+16. Generálové z československých legií
+17. Gregor a město pod městem
+
+---
+
+## 🕐 2026-11-30 18:56:48 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 1
+
+**Tituly nových položek:**
+
+1. O co přicházíme s přesností
+
+---
+
 ## 🕐 2026-11-29 15:24:51 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -262,52 +306,6 @@ Uchovává záznamy za poslední týden.
 **Tituly nových položek:**
 
 1. Neuhýbat před tím, co vidíme
-
----
-
-## 🕐 2026-11-23 17:54:03 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 19
-
-**Tituly nových položek:**
-
-1. Kroniky Lučných vrchů 4 - Po stopách hadů
-2. Černý jazyk
-3. Minecraft - Příručka přežití
-4. Zapomenutá vražda
-5. Šťastné vajíčko
-6. Veterinární průvodce pro majitele psů
-7. Praktická příručka intenzivní medicíny
-8. Okna do nebe
-9. Vzpomeneš si na Trenčín?
-10. Minecraft - Stavební chuťovky
-11. Láska jiskří sněhem
-12. Zootropolis 2: Nick a Judy na stopě - Parádní podfuk
-13. Aviou Jižní Amerikou
-14. Slova kvetoucí v odlišnostech
-15. Anatomie katastrofy
-16. Loď bláznů - antologie domácí fantastiky
-17. Xylofon pro ufona
-18. Den Rozřazení
-19. Na útěku
-
----
-
-## 🕐 2026-11-23 17:54:01 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 1
-
-**Tituly nových položek:**
-
-1. Přefikčnit Twaina
 
 ---
 
