@@ -1,5 +1,188 @@
 [
   {
+    "title": "Útok",
+    "url": "https://www.kosmas.cz/knihy/577210/utok/",
+    "description": "Útok - Steven Konkoly",
+    "authors": [
+      "Steven Konkoly"
+    ],
+    "date": "2026-12-02T01:58:45.964831+00:00"
+  },
+  {
+    "title": "Voda pro slony",
+    "url": "https://www.kosmas.cz/knihy/577211/voda-pro-slony/",
+    "description": "Voda pro slony - Sara Gruenová",
+    "authors": [
+      "Sara Gruenová"
+    ],
+    "date": "2026-12-02T01:58:44.964831+00:00"
+  },
+  {
+    "title": "Zvěrolékař opět v jednom kole",
+    "url": "https://www.kosmas.cz/knihy/577212/zverolekar-opet-v-jednom-kole/",
+    "description": "Zvěrolékař opět v jednom kole - James Herriot",
+    "authors": [
+      "James Herriot"
+    ],
+    "date": "2026-12-02T01:58:43.964831+00:00"
+  },
+  {
+    "title": "Ve spárech temnoty",
+    "url": "https://www.kosmas.cz/knihy/577176/ve-sparech-temnoty/",
+    "description": "Ve spárech temnoty - Mona Kasten",
+    "authors": [
+      "Mona Kasten"
+    ],
+    "date": "2026-12-02T01:58:42.964831+00:00"
+  },
+  {
+    "title": "Ničeho nelituju",
+    "url": "https://www.kosmas.cz/knihy/577233/niceho-nelituju/",
+    "description": "Ničeho nelituju - Ace Frehley, Joe Layden, John Ostrosky",
+    "authors": [
+      "Ace Frehley",
+      "Joe Layden",
+      "John Ostrosky"
+    ],
+    "date": "2026-12-02T01:58:41.964831+00:00"
+  },
+  {
+    "title": "Rebelie ve stínu čarodějnických procesů",
+    "url": "https://www.kosmas.cz/knihy/576943/rebelie-ve-stinu-carodejnickych-procesu/",
+    "description": "Rebelie ve stínu čarodějnických procesů - Jaroslav Čechura",
+    "authors": [
+      "Jaroslav Čechura"
+    ],
+    "date": "2026-12-02T01:58:40.964831+00:00"
+  },
+  {
+    "title": "Všechny barvy temnoty",
+    "url": "https://www.kosmas.cz/knihy/576945/vsechny-barvy-temnoty/",
+    "description": "Všechny barvy temnoty - Chris Whitaker",
+    "authors": [
+      "Chris Whitaker"
+    ],
+    "date": "2026-12-02T01:58:39.964831+00:00"
+  },
+  {
+    "title": "Raketa 49",
+    "url": "https://www.kosmas.cz/knihy/576995/raketa-49/",
+    "description": "Raketa 49",
+    "authors": [],
+    "date": "2026-12-02T01:58:38.964831+00:00"
+  },
+  {
+    "title": "Roboti Ju a Pí",
+    "url": "https://www.kosmas.cz/knihy/577024/roboti-ju-a-pi/",
+    "description": "Roboti Ju a Pí - Barbora Karpíšková, Eva Nečasová, Milada Rezková",
+    "authors": [
+      "Barbora Karpíšková",
+      "Eva Nečasová",
+      "Milada Rezková"
+    ],
+    "date": "2026-12-02T01:58:37.964831+00:00"
+  },
+  {
+    "title": "Jak Raeliana přišla do vévodova paláce 5",
+    "url": "https://www.kosmas.cz/knihy/577030/jak-raeliana-prisla-do-vevodova-palace-5/",
+    "description": "Jak Raeliana přišla do vévodova paláce 5 - Milcha",
+    "authors": [
+      "Milcha"
+    ],
+    "date": "2026-12-02T01:58:36.964831+00:00"
+  },
+  {
+    "title": "Motory touhy: O lásce a jiných hrůzách",
+    "url": "https://www.kosmas.cz/knihy/577047/motory-touhy-o-lasce-a-jinych-hruzach/",
+    "description": "Motory touhy: O lásce a jiných hrůzách - Livia Llewellyn",
+    "authors": [
+      "Livia Llewellyn"
+    ],
+    "date": "2026-12-02T01:58:35.964831+00:00"
+  },
+  {
+    "title": "Tajemství, která skrýváme",
+    "url": "https://www.kosmas.cz/knihy/577251/tajemstvi-ktera-skryvame/",
+    "description": "Tajemství, která skrýváme - Karin Slaughter",
+    "authors": [
+      "Karin Slaughter"
+    ],
+    "date": "2026-12-02T01:58:34.964831+00:00"
+  },
+  {
+    "title": "V tropickém ráji",
+    "url": "https://www.kosmas.cz/knihy/577252/v-tropickem-raji/",
+    "description": "V tropickém ráji - Jean Powerová",
+    "authors": [
+      "Jean Powerová"
+    ],
+    "date": "2026-12-02T01:58:33.964831+00:00"
+  },
+  {
+    "title": "Dvojnásobek, nebo nic",
+    "url": "https://www.kosmas.cz/knihy/577255/dvojnasobek-nebo-nic/",
+    "description": "Dvojnásobek, nebo nic - Michelle Smartová",
+    "authors": [
+      "Michelle Smartová"
+    ],
+    "date": "2026-12-02T01:58:32.964831+00:00"
+  },
+  {
+    "title": "Noc, láska a víno",
+    "url": "https://www.kosmas.cz/knihy/577257/noc-laska-a-vino/",
+    "description": "Noc, láska a víno - Jennifer Haywardová, Silvia Prieto",
+    "authors": [
+      "Jennifer Haywardová",
+      "Silvia Prieto"
+    ],
+    "date": "2026-12-02T01:58:31.964831+00:00"
+  },
+  {
+    "title": "Pán a kocour 8",
+    "url": "https://www.kosmas.cz/knihy/576642/pan-a-kocour-8/",
+    "description": "Pán a kocour 8 - Umi Sakurai",
+    "authors": [
+      "Umi Sakurai"
+    ],
+    "date": "2026-12-02T01:58:30.964831+00:00"
+  },
+  {
+    "title": "Magnetická přitažlivost",
+    "url": "https://www.kosmas.cz/knihy/577261/magneticka-pritazlivost/",
+    "description": "Magnetická přitažlivost - Millie Adamsová",
+    "authors": [
+      "Millie Adamsová"
+    ],
+    "date": "2026-12-02T01:58:29.964831+00:00"
+  },
+  {
+    "title": "Řekla vévodovi ne",
+    "url": "https://www.kosmas.cz/knihy/577262/rekla-vevodovi-ne/",
+    "description": "Řekla vévodovi ne - Louise Allenová",
+    "authors": [
+      "Louise Allenová"
+    ],
+    "date": "2026-12-02T01:58:28.964831+00:00"
+  },
+  {
+    "title": "Unáhlená svatba",
+    "url": "https://www.kosmas.cz/knihy/577263/unahlena-svatba/",
+    "description": "Unáhlená svatba - Annie Burrowsová",
+    "authors": [
+      "Annie Burrowsová"
+    ],
+    "date": "2026-12-02T01:58:27.964831+00:00"
+  },
+  {
+    "title": "Pod vánočním jmelím",
+    "url": "https://www.kosmas.cz/knihy/577266/pod-vanocnim-jmelim/",
+    "description": "Pod vánočním jmelím - Joanne Rocková",
+    "authors": [
+      "Joanne Rocková"
+    ],
+    "date": "2026-12-02T01:58:26.964831+00:00"
+  },
+  {
     "title": "Vyprávěj Rodinná hra",
     "url": "https://www.kosmas.cz/knihy/577015/vypravej-rodinna-hra/",
     "description": "Vyprávěj Rodinná hra",
@@ -1588,189 +1771,5 @@
       "Jiří Peňás"
     ],
     "date": "2026-11-19T15:36:53.800085+00:00"
-  },
-  {
-    "title": "Zářivé a temné roky fyziky",
-    "url": "https://www.kosmas.cz/knihy/573751/zarive-a-temne-roky-fyziky/",
-    "description": "Zářivé a temné roky fyziky - Tobias Hürter",
-    "authors": [
-      "Tobias Hürter"
-    ],
-    "date": "2026-11-19T15:36:52.800085+00:00"
-  },
-  {
-    "title": "Ubongo Shimo",
-    "url": "https://www.kosmas.cz/knihy/571177/ubongo-shimo/",
-    "description": "Ubongo Shimo",
-    "authors": [],
-    "date": "2026-11-19T15:36:51.800085+00:00"
-  },
-  {
-    "title": "Lišák a Zajda",
-    "url": "https://www.kosmas.cz/knihy/571655/lisak-a-zajda/",
-    "description": "Lišák a Zajda - Sylvia Vanden Heede",
-    "authors": [
-      "Sylvia Vanden Heede"
-    ],
-    "date": "2026-11-19T15:36:50.800085+00:00"
-  },
-  {
-    "title": "Skupinová arteterapie",
-    "url": "https://www.kosmas.cz/knihy/571662/skupinova-arteterapie/",
-    "description": "Skupinová arteterapie - Marian Liebmann",
-    "authors": [
-      "Marian Liebmann"
-    ],
-    "date": "2026-11-19T15:36:49.800085+00:00"
-  },
-  {
-    "title": "Viola",
-    "url": "https://www.kosmas.cz/knihy/569515/viola/",
-    "description": "Viola - Dagmar Berková",
-    "authors": [
-      "Dagmar Berková"
-    ],
-    "date": "2026-11-19T15:36:48.800085+00:00"
-  },
-  {
-    "title": "Principiální neurčitost",
-    "url": "https://www.kosmas.cz/knihy/575951/principialni-neurcitost/",
-    "description": "Principiální neurčitost - Juraj Fedor",
-    "authors": [
-      "Juraj Fedor"
-    ],
-    "date": "2026-11-19T15:36:47.800085+00:00"
-  },
-  {
-    "title": "SEO v kostce pro manažery a majitele firem",
-    "url": "https://www.kosmas.cz/knihy/576008/seo-v-kostce-pro-manazery-a-majitele-firem/",
-    "description": "SEO v kostce pro manažery a majitele firem - Lubomír Martinek",
-    "authors": [
-      "Lubomír Martinek"
-    ],
-    "date": "2026-11-19T15:36:46.800085+00:00"
-  },
-  {
-    "title": "Velká kniha pověstí z Náchodska a Hronovska",
-    "url": "https://www.kosmas.cz/knihy/576030/velka-kniha-povesti-z-nachodska-a-hronovska/",
-    "description": "Velká kniha pověstí z Náchodska a Hronovska - Eva Koudelková",
-    "authors": [
-      "Eva Koudelková"
-    ],
-    "date": "2026-11-19T15:36:45.800085+00:00"
-  },
-  {
-    "title": "Válka snů",
-    "url": "https://www.kosmas.cz/knihy/576073/valka-snu/",
-    "description": "Válka snů - Patrik Linhart",
-    "authors": [
-      "Patrik Linhart"
-    ],
-    "date": "2026-11-19T15:36:44.800085+00:00"
-  },
-  {
-    "title": "Skryté poklady",
-    "url": "https://www.kosmas.cz/knihy/576102/skryte-poklady/",
-    "description": "Skryté poklady - Petr David, Petr Ludvík, Vladimír Soukup",
-    "authors": [
-      "Petr David",
-      "Petr Ludvík",
-      "Vladimír Soukup"
-    ],
-    "date": "2026-11-19T15:36:43.800085+00:00"
-  },
-  {
-    "title": "Klidně zpomal",
-    "url": "https://www.kosmas.cz/knihy/576174/klidne-zpomal/",
-    "description": "Klidně zpomal - Hana Pinknerová",
-    "authors": [
-      "Hana Pinknerová"
-    ],
-    "date": "2026-11-19T15:36:42.800085+00:00"
-  },
-  {
-    "title": "Jak spolu (lépe) vycházet",
-    "url": "https://www.kosmas.cz/knihy/576175/jak-spolu-lepe-vychazet/",
-    "description": "Jak spolu (lépe) vycházet - John Hinkley, Gary Chapman",
-    "authors": [
-      "John Hinkley",
-      "Gary Chapman"
-    ],
-    "date": "2026-11-19T15:36:41.800085+00:00"
-  },
-  {
-    "title": "Okamžiky štěstí",
-    "url": "https://www.kosmas.cz/knihy/575537/okamziky-stesti/",
-    "description": "Okamžiky štěstí - Patrik Hartl",
-    "authors": [
-      "Patrik Hartl"
-    ],
-    "date": "2026-11-19T15:36:40.800085+00:00"
-  },
-  {
-    "title": "Zachování paměti",
-    "url": "https://www.kosmas.cz/knihy/575571/zachovani-pameti/",
-    "description": "Zachování paměti - Eva Janáčová",
-    "authors": [
-      "Eva Janáčová"
-    ],
-    "date": "2026-11-19T15:36:39.800085+00:00"
-  },
-  {
-    "title": "Malé muzeum fotografie",
-    "url": "https://www.kosmas.cz/knihy/575575/male-muzeum-fotografie/",
-    "description": "Malé muzeum fotografie - Petra Trnková",
-    "authors": [
-      "Petra Trnková"
-    ],
-    "date": "2026-11-19T15:36:38.800085+00:00"
-  },
-  {
-    "title": "Kočka, mandarín a hvězdy",
-    "url": "https://www.kosmas.cz/knihy/575579/kocka-mandarin-a-hvezdy/",
-    "description": "Kočka, mandarín a hvězdy - Eva Bendová, Stanislava Fedrová, Michal Šroněk",
-    "authors": [
-      "Eva Bendová",
-      "Stanislava Fedrová",
-      "Michal Šroněk"
-    ],
-    "date": "2026-11-19T15:36:37.800085+00:00"
-  },
-  {
-    "title": "Černá zátoka",
-    "url": "https://www.kosmas.cz/knihy/575603/cerna-zatoka/",
-    "description": "Černá zátoka - Peter May",
-    "authors": [
-      "Peter May"
-    ],
-    "date": "2026-11-19T15:36:36.800085+00:00"
-  },
-  {
-    "title": "Byliny & houby a jejich příznivé účinky",
-    "url": "https://www.kosmas.cz/knihy/575670/byliny-houby-a-jejich-priznive-ucinky/",
-    "description": "Byliny & houby a jejich příznivé účinky - Radomír Socha, Aleš Vít",
-    "authors": [
-      "Radomír Socha",
-      "Aleš Vít"
-    ],
-    "date": "2026-11-19T15:36:35.800085+00:00"
-  },
-  {
-    "title": "Silesia Noir",
-    "url": "https://www.kosmas.cz/knihy/576284/silesia-noir/",
-    "description": "Silesia Noir - Eva Tvrdá",
-    "authors": [
-      "Eva Tvrdá"
-    ],
-    "date": "2026-11-18T15:29:22.350899+00:00"
-  },
-  {
-    "title": "Bridgertonovi – oficiální kuchařka",
-    "url": "https://www.kosmas.cz/knihy/575893/bridgertonovi-oficialni-kucharka/",
-    "description": "Bridgertonovi – oficiální kuchařka - Regula Ysewijn",
-    "authors": [
-      "Regula Ysewijn"
-    ],
-    "date": "2026-11-18T15:29:21.350899+00:00"
   }
 ]

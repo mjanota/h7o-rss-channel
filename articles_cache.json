@@ -1,21 +1,5 @@
 [
   {
-    "title": "Dělník je smrtelný, práce je živá",
-    "url": "https://www.h7o.cz/clanky/14597-delnik-je-smrtelny-prace-je-ziva",
-    "description": "Ve věku 83 let zemřel minulý týden podstatný  maďarský spisovatel Péter Nádas, zmiňovaný opakovaně mezi kandidáty na Nobelovu cenu. Za jeho životem se ohlíží hungarista a překladatel Robert Svoboda.",
-    "date": "2026-09-02T00:00:00",
-    "author": "Robert Svoboda",
-    "category": "zprávy"
-  },
-  {
-    "title": "Přesvědčivý románový tvar",
-    "url": "https://www.h7o.cz/clanky/14598-presvedcivy-romanovy-tvar",
-    "description": "Soutěž Román pro Frankfurt vyhrály tři ženy. Ocenění získaly Iva Hadj Moussa, Veronika Opatřilová a Ludmila Svozilová.",
-    "date": "2026-09-03T00:00:00",
-    "author": "Zdeněk Staszek",
-    "category": "zprávy"
-  },
-  {
     "title": "Zemřel Milan Ohnisko",
     "url": "https://www.h7o.cz/clanky/14599-zemrel-milan-ohnisko",
     "description": "Zemřel básník. Autor čtrnácti básnických sbírek a dalších knih. Poslední sbírku, nazvanou „V nebi“, letos vydalo nakladatelství Aula. Milan Ohnisko zemřel náhle, ve věku 61 let.",
@@ -486,5 +470,13 @@
     "date": "2026-11-30T00:00:00",
     "author": "Jan Němec",
     "category": "recenze"
+  },
+  {
+    "title": "Udělej to, i když se bojíš",
+    "url": "https://www.h7o.cz/clanky/14662-udelej-to-i-kdyz-se-bojis",
+    "description": "Desítky minut před brněnským uvedením sbírky „Seber se a jdi“ sedím s její autorkou Barborou Seberou na zahrádce v šeru. Schováváme mrznoucí prsty do rukávů svetrů, ale Bára se navzdory zimě, hladu i nervozitě přátelsky usmívá. Podělí se se mnou o pilulku ze svého cestovního plata Preventanu na…",
+    "date": "2026-12-01T00:00:00",
+    "author": "Olga Wawracz",
+    "category": "rozhovor"
   }
 ]

@@ -5,6 +5,53 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-02 01:58:45 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 20
+
+**Tituly nových položek:**
+
+1. Útok
+2. Voda pro slony
+3. Zvěrolékař opět v jednom kole
+4. Ve spárech temnoty
+5. Ničeho nelituju
+6. Rebelie ve stínu čarodějnických procesů
+7. Všechny barvy temnoty
+8. Raketa 49
+9. Roboti Ju a Pí
+10. Jak Raeliana přišla do vévodova paláce 5
+11. Motory touhy: O lásce a jiných hrůzách
+12. Tajemství, která skrýváme
+13. V tropickém ráji
+14. Dvojnásobek, nebo nic
+15. Noc, láska a víno
+16. Pán a kocour 8
+17. Magnetická přitažlivost
+18. Řekla vévodovi ne
+19. Unáhlená svatba
+20. Pod vánočním jmelím
+
+---
+
+## 🕐 2026-12-02 01:58:42 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 1
+
+**Tituly nových položek:**
+
+1. Udělej to, i když se bojíš
+
+---
+
 ## 🕐 2026-11-30 18:56:49 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -259,53 +306,6 @@ Uchovává záznamy za poslední týden.
 **Tituly nových položek:**
 
 1. Věčný zánik
-
----
-
-## 🕐 2026-11-24 17:26:39 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 20
-
-**Tituly nových položek:**
-
-1. Sokrates v teniskách
-2. Ve zpětném zrcátku
-3. Bezmocná – komplet
-4. Krásné české Vánoce - Josef Lada
-5. Star Wars - Za tajemstvím světů a míst
-6. V hlavách sériových vrahů: Děsivý vhled do myslí zabijáků
-7. Pat a Mat vymýšlejí zlepšováky
-8. Xylofon pro ufona
-9. Peppa Pig - Peppa na venkově
-10. Když pero mění svět
-11. Biomateriály
-12. Kuchařka pro mladé sportovce
-13. Pojednání o toleranci
-14. Mikulášská hudební besídka
-15. Pokemon Deluxe Character Guide
-16. Smutek, láska, otevřenost
-17. Agnes Aubert´s Mystical Cat Shelter
-18. Alice´s Adventures in Wonderland and Through the Looking Glass
-19. 496
-20. Krvavé rubíny
-
----
-
-## 🕐 2026-11-24 17:26:37 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 1
-
-**Tituly nových položek:**
-
-1. Neuhýbat před tím, co vidíme
 
 ---
 
