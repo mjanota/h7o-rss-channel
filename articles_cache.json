@@ -1,13 +1,5 @@
 [
   {
-    "title": "Zemřel Milan Ohnisko",
-    "url": "https://www.h7o.cz/clanky/14599-zemrel-milan-ohnisko",
-    "description": "Zemřel básník. Autor čtrnácti básnických sbírek a dalších knih. Poslední sbírku, nazvanou „V nebi“, letos vydalo nakladatelství Aula. Milan Ohnisko zemřel náhle, ve věku 61 let.",
-    "date": "2026-09-04T00:00:00",
-    "author": "",
-    "category": "zprávy"
-  },
-  {
     "title": "Začerněné stránky jsou občas to jediné, co z minulosti zůstane",
     "url": "https://www.h7o.cz/clanky/14595-zacernene-stranky-jsou-obcas-to-jedine-co-z-minulosti-zustane",
     "description": "O tom, proč musíme stále připomínat ruské zločiny na Ukrajině, o vyrovnávání se s psychickou zátěží i o prostorech zničené paměti hovoří ukrajinská básnířka Daryna Hladun, jejíž sbírka „Rádio Válka“ (Radio Vijna, 2022) letos na jaře vyšla česky.",
@@ -478,5 +470,13 @@
     "date": "2026-12-01T00:00:00",
     "author": "Olga Wawracz",
     "category": "rozhovor"
+  },
+  {
+    "title": "Konec básnického instagramu",
+    "url": "https://www.h7o.cz/clanky/14663-konec-basnickeho-instagramu",
+    "description": "Sociální síť Poetizer je v insolvenci. Platforma pro sdílení básní už několik týdnů nefunguje kvůli platební neschopnosti  a míří do konkursu. Investoři do firmy vložili desítky milionů korun.",
+    "date": "2026-12-02T00:00:00",
+    "author": "Zdeněk Staszek",
+    "category": "zprávy"
   }
 ]

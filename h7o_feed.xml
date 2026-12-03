@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Wed, 02 Dec 2026 01:58:42 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:54:28 +0000</lastBuildDate>
+    <item>
+      <title>Konec básnického instagramu</title>
+      <link>https://www.h7o.cz/clanky/14663-konec-basnickeho-instagramu</link>
+      <description>Sociální síť Poetizer je v insolvenci. Platforma pro sdílení básní už několik týdnů nefunguje kvůli platební neschopnosti  a míří do konkursu. Investoři do firmy vložili desítky milionů korun.</description>
+      <guid isPermaLink="true">https://www.h7o.cz/clanky/14663-konec-basnickeho-instagramu</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Udělej to, i když se bojíš</title>
       <link>https://www.h7o.cz/clanky/14662-udelej-to-i-kdyz-se-bojis</link>
@@ -420,13 +427,6 @@
       <description>O tom, proč musíme stále připomínat ruské zločiny na Ukrajině, o vyrovnávání se s psychickou zátěží i o prostorech zničené paměti hovoří ukrajinská básnířka Daryna Hladun, jejíž sbírka „Rádio Válka“ (Radio Vijna, 2022) letos na jaře vyšla česky.</description>
       <guid isPermaLink="true">https://www.h7o.cz/clanky/14595-zacernene-stranky-jsou-obcas-to-jedine-co-z-minulosti-zustane</guid>
       <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Zemřel Milan Ohnisko</title>
-      <link>https://www.h7o.cz/clanky/14599-zemrel-milan-ohnisko</link>
-      <description>Zemřel básník. Autor čtrnácti básnických sbírek a dalších knih. Poslední sbírku, nazvanou „V nebi“, letos vydalo nakladatelství Aula. Milan Ohnisko zemřel náhle, ve věku 61 let.</description>
-      <guid isPermaLink="true">https://www.h7o.cz/clanky/14599-zemrel-milan-ohnisko</guid>
-      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,53 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-03 06:54:29 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 20
+
+**Tituly nových položek:**
+
+1. Mikrobiom a jeho úloha v lidském organismu
+2. Menopauza
+3. Bolesti hlavy v kazuistikách
+4. Monstrum
+5. Souboj velikánů
+6. Milan Škoda: Šampion
+7. BestCELER
+8. 130 let české atletiky
+9. Chlapec z Boskovic
+10. Rok v kočičí diktatuře
+11. Wednesday: Oficiální omalovánky svítící ve tmě
+12. Wednesday: Oficiální kniha samolepek
+13. Sylvester Stallone: Schody (audiokniha na CD)
+14. SpongeBob - Vtípky a memy ze Zátiší Bikin
+15. Hraničářův učeň - První roky - Turnaj na Gorlanu
+16. Ledové království a Ledové království 2
+17. Harry Potter a vězeň z Azkabanu
+18. Hraničářův učeň - První roky - Bitva na Hackhamské pláni
+19. Nejlepší vína České republiky – Průvodce 2026–2027
+20. Japonské hlavolamy s příběhem
+
+---
+
+## 🕐 2026-12-03 06:54:28 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 1
+
+**Tituly nových položek:**
+
+1. Konec básnického instagramu
+
+---
+
 ## 🕐 2026-12-02 01:58:45 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -259,53 +306,6 @@ Uchovává záznamy za poslední týden.
 **Tituly nových položek:**
 
 1. Poznámky z Ukrajiny V: Snění o Rusalce v Koperníkově ulici
-
----
-
-## 🕐 2026-11-25 17:02:54 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 20
-
-**Tituly nových položek:**
-
-1. Vraždoku box
-2. Velké stroje - Hledej a objevuj
-3. Letadla - Hledej a objevuj
-4. Vlčák Kazan
-5. King Kong - Světová četba pro školáky
-6. Louskáček - Světová četba pro školáky
-7. Knoflíková válka - Světová četba pro školáky
-8. Velká kniha křížovek - Ukažte, co víte
-9. Velká kniha křížovek - Film a slavné osobnosti
-10. XXL Kniha sudoku
-11. Zvířátka - hledej a objevuj
-12. SOUBOR 100 HER Rodinná hra
-13. Království her - Rodinná hra
-14. Dostihy a Sázky
-15. Kamionem po celé Evropě Rodinná hra
-16. Země město - Cestovní hra
-17. Hrady & zámky ČR Pexeso
-18. PRAHA Pexeso
-19. Revizor, Úředníkovo ráno
-20. Salome
-
----
-
-## 🕐 2026-11-25 17:02:52 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 1
-
-**Tituly nových položek:**
-
-1. Věčný zánik
 
 ---
 
