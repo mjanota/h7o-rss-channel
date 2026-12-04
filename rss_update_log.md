@@ -5,6 +5,53 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-04 14:38:45 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 19
+
+**Tituly nových položek:**
+
+1. Nejoblíbenější písničky a říkanky
+2. Pohroma na Novém Zélandu
+3. Pro fanoušky
+4. Britská letadla 1. světové války
+5. Píšu deník o tom, že si píšu deník
+6. Kama sutra  omilovánky
+7. Jiná
+8. Za hranou ticha
+9. Protestant 2026/10
+10. Nikdy neříkej nikdy
+11. Kniha fobií a mánií
+12. Provinilé matky
+13. Fruitisimo -100+ smoothie receptů z barů Fruitisimo
+14. INSIDE
+15. 4 tenoři
+16. Stín větru - limitovaná edice
+17. Ničeho nelituju
+18. Československo nad propastí
+19. Laura a skřítek Kvítek
+
+---
+
+## 🕐 2026-12-04 14:38:43 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 2
+
+**Tituly nových položek:**
+
+1. Debata CLK o prózách 3. čtvrtletí 2026
+2. Ve vlastním čase, vlastním hlasem
+
+---
+
 ## 🕐 2026-12-03 06:54:29 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -259,53 +306,6 @@ Uchovává záznamy za poslední týden.
 **Tituly nových položek:**
 
 1. Kabaret světa v nových textech Jiřího Suchého
-
----
-
-## 🕐 2026-11-26 16:43:46 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 20
-
-**Tituly nových položek:**
-
-1. Můj rok 1960
-2. Můj rok 1968
-3. Můj rok 1951
-4. Speciální jednotka
-5. Přistěhovalci
-6. Stín temné královny - Žoldáci
-7. Žoldačka Darja
-8. Sucho
-9. Šťastné vajíčko
-10. Ve vlastním
-11. Pták Noh a ptáček Nožička - dárkové balení
-12. Česká říkadla, písničky a pohádky
-13. Miluju koně
-14. Pájin Klub mazlíčků: Utajené kotě
-15. Policejní vyjednavačka
-16. Na rok v Londýně
-17. Osmdesátky ve filmu
-18. Projekt vnitřní práce. Kniha druhá
-19. Můj rok 1950
-20. Blaženost Tisíckrát ráno
-
----
-
-## 🕐 2026-11-26 16:43:43 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 1
-
-**Tituly nových položek:**
-
-1. Poznámky z Ukrajiny V: Snění o Rusalce v Koperníkově ulici
 
 ---
 
