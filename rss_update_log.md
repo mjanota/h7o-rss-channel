@@ -5,6 +5,40 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-05 15:28:06 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 11
+
+**Tituly nových položek:**
+
+1. Bílá chodba
+2. Messi legenda
+3. 40 zkušebních otázek z praktické údržby pro žáky autoškol skupin CDE
+4. Jiná
+5. Za očima
+6. Hebrejsko-český česko-hebrejský praktický slovník
+7. Vánoční Amigurumi
+8. Cvičení pro každého
+9. Trash Story
+10. Schrödingerova vačice
+11. Největší bitvy
+
+---
+
+## 🕐 2026-12-05 15:28:05 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 0
+
+---
+
 ## 🕐 2026-12-04 14:38:45 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -230,82 +264,6 @@ Uchovává záznamy za poslední týden.
 **Status:** ✅ Úspěch
 
 **Nové položky:** 0
-
----
-
-## 🕐 2026-11-28 15:22:19 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 6
-
-**Tituly nových položek:**
-
-1. Beton - Syrový otisk modernismu
-2. Údržba silničního kola
-3. Veselé cestopisy ze zemí čtyř kontinentů
-4. Procvičování pravopisu pro 8. ročník
-5. Nová literatura 1 - pracovní sešit
-6. Hravý zeměpis 8 – pracovní sešit
-
----
-
-## 🕐 2026-11-28 15:22:17 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 0
-
----
-
-## 🕐 2026-11-27 16:29:46 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 20
-
-**Tituly nových položek:**
-
-1. Čajovna
-2. Krvavý hejtman
-3. Dědictví portugalských templářů
-4. Putování a dobrodružství Nikodéma staršího
-5. To ještě nevíš
-6. 1991
-7. Až shoří voda
-8. Hravý početník 5 - 2. díl
-9. Procvičování pravopisu pro 2. ročník
-10. Procvičování pravopisu pro 7. ročník
-11. Procvičování pravopisu pro 6. ročník
-12. Procvičování pravopisu pro 5. ročník
-13. Hravá písanka 1-4. díl
-14. Hravá literatura 8 – pracovní sešit
-15. Hravá čeština 6 – pracovní sešit
-16. Hravý dějepis 6 – pracovní sešit
-17. Hravá matematika 5 – pracovní sešit 1.díl
-18. Hravý přírodopis 7 - pracovní sešit
-19. Vraždoku: Po stopách minulosti
-20. Můj rok 1967
-
----
-
-## 🕐 2026-11-27 16:29:44 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 1
-
-**Tituly nových položek:**
-
-1. Kabaret světa v nových textech Jiřího Suchého
 
 ---
 

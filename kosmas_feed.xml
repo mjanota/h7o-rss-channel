@@ -7,7 +7,84 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Fri, 04 Dec 2026 14:38:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:28:06 +0000</lastBuildDate>
+    <item>
+      <title>Bílá chodba</title>
+      <link>https://www.kosmas.cz/knihy/576469/bila-chodba/</link>
+      <description>Bílá chodba - Vladislav Chodasevič</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576469/bila-chodba/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:28:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Messi legenda</title>
+      <link>https://www.kosmas.cz/knihy/576480/messi-legenda/</link>
+      <description>Messi legenda - Luciano Wernicke</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576480/messi-legenda/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:28:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>40 zkušebních otázek z praktické údržby pro žáky autoškol skupin CDE</title>
+      <link>https://www.kosmas.cz/knihy/576657/40-zkusebnich-otazek-z-prakticke-udrzby-pro-zaky-autoskol-skupin-cde/</link>
+      <description>40 zkušebních otázek z praktické údržby pro žáky autoškol skupin CDE - Asociace autoškol ČR</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576657/40-zkusebnich-otazek-z-prakticke-udrzby-pro-zaky-autoskol-skupin-cde/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:28:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Jiná</title>
+      <link>https://www.kosmas.cz/knihy/576785/jina/</link>
+      <description>Jiná - Barbora Dalekorejová</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576785/jina/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:28:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Za očima</title>
+      <link>https://www.kosmas.cz/knihy/576843/za-ocima/</link>
+      <description>Za očima - Lucie Sára Havlíčková</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576843/za-ocima/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:28:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hebrejsko-český česko-hebrejský praktický slovník</title>
+      <link>https://www.kosmas.cz/knihy/577127/hebrejsko-cesky-cesko-hebrejsky-prakticky-slovnik/</link>
+      <description>Hebrejsko-český česko-hebrejský praktický slovník - kol.</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577127/hebrejsko-cesky-cesko-hebrejsky-prakticky-slovnik/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:27:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Vánoční Amigurumi</title>
+      <link>https://www.kosmas.cz/knihy/577144/vanocni-amigurumi/</link>
+      <description>Vánoční Amigurumi</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577144/vanocni-amigurumi/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:27:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cvičení pro každého</title>
+      <link>https://www.kosmas.cz/knihy/577149/cviceni-pro-kazdeho/</link>
+      <description>Cvičení pro každého - kol.</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577149/cviceni-pro-kazdeho/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:27:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Trash Story</title>
+      <link>https://www.kosmas.cz/knihy/577205/trash-story/</link>
+      <description>Trash Story - Mateusz Górniak</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577205/trash-story/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:27:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Schrödingerova vačice</title>
+      <link>https://www.kosmas.cz/knihy/577324/schrodingerova-vacice/</link>
+      <description>Schrödingerova vačice - Susana Monsó</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577324/schrodingerova-vacice/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:27:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Největší bitvy</title>
+      <link>https://www.kosmas.cz/knihy/577349/nejvetsi-bitvy/</link>
+      <description>Největší bitvy - kol.</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577349/nejvetsi-bitvy/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:27:52 +0000</pubDate>
+    </item>
     <item>
       <title>Nejoblíbenější písničky a říkanky</title>
       <link>https://www.kosmas.cz/knihy/574606/nejoblibenejsi-pisnicky-a-rikanky/</link>
@@ -630,83 +707,6 @@
       <description>AI pro každého - Jaromír Fix</description>
       <guid isPermaLink="true">https://www.kosmas.cz/knihy/575891/ai-pro-kazdeho/</guid>
       <pubDate>Sun, 29 Nov 2026 15:24:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Kamarádi na procházce</title>
-      <link>https://www.kosmas.cz/knihy/575961/kamaradi-na-prochazce/</link>
-      <description>Kamarádi na procházce</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/575961/kamaradi-na-prochazce/</guid>
-      <pubDate>Sun, 29 Nov 2026 15:24:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Kamarádi v moři</title>
-      <link>https://www.kosmas.cz/knihy/575962/kamaradi-v-mori/</link>
-      <description>Kamarádi v moři</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/575962/kamaradi-v-mori/</guid>
-      <pubDate>Sun, 29 Nov 2026 15:24:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Trump</title>
-      <link>https://www.kosmas.cz/knihy/576031/trump/</link>
-      <description>Trump - Andrej Duhan</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576031/trump/</guid>
-      <pubDate>Sun, 29 Nov 2026 15:24:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Záhadná zmizení</title>
-      <link>https://www.kosmas.cz/knihy/576032/zahadna-zmizeni/</link>
-      <description>Záhadná zmizení - Rudolf Červenka</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576032/zahadna-zmizeni/</guid>
-      <pubDate>Sun, 29 Nov 2026 15:24:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>Temná aliance</title>
-      <link>https://www.kosmas.cz/knihy/576033/temna-aliance/</link>
-      <description>Temná aliance - Rudolf Červenka</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576033/temna-aliance/</guid>
-      <pubDate>Sun, 29 Nov 2026 15:24:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>Stíny nad raketami</title>
-      <link>https://www.kosmas.cz/knihy/576035/stiny-nad-raketami/</link>
-      <description>Stíny nad raketami - Rudolf Červenka</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576035/stiny-nad-raketami/</guid>
-      <pubDate>Sun, 29 Nov 2026 15:24:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jablonec literární</title>
-      <link>https://www.kosmas.cz/knihy/576036/jablonec-literarni/</link>
-      <description>Jablonec literární - Jitka Nosková</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576036/jablonec-literarni/</guid>
-      <pubDate>Sun, 29 Nov 2026 15:24:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Beton - Syrový otisk modernismu</title>
-      <link>https://www.kosmas.cz/knihy/576652/beton-syrovy-otisk-modernismu/</link>
-      <description>Beton - Syrový otisk modernismu - Perego Stefano</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576652/beton-syrovy-otisk-modernismu/</guid>
-      <pubDate>Sat, 28 Nov 2026 15:22:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Údržba silničního kola</title>
-      <link>https://www.kosmas.cz/knihy/576665/udrzba-silnicniho-kola/</link>
-      <description>Údržba silničního kola - Zinn Lennard</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576665/udrzba-silnicniho-kola/</guid>
-      <pubDate>Sat, 28 Nov 2026 15:22:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Veselé cestopisy ze zemí čtyř kontinentů</title>
-      <link>https://www.kosmas.cz/knihy/576854/vesele-cestopisy-ze-zemi-ctyr-kontinentu/</link>
-      <description>Veselé cestopisy ze zemí čtyř kontinentů - Jiří Spilka</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576854/vesele-cestopisy-ze-zemi-ctyr-kontinentu/</guid>
-      <pubDate>Sat, 28 Nov 2026 15:22:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Procvičování pravopisu pro 8. ročník</title>
-      <link>https://www.kosmas.cz/knihy/577065/procvicovani-pravopisu-pro-8.-rocnik/</link>
-      <description>Procvičování pravopisu pro 8. ročník</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577065/procvicovani-pravopisu-pro-8.-rocnik/</guid>
-      <pubDate>Sat, 28 Nov 2026 15:22:10 +0000</pubDate>
     </item>
   </channel>
 </rss>

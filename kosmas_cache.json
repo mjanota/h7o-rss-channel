@@ -1,5 +1,102 @@
 [
   {
+    "title": "Bílá chodba",
+    "url": "https://www.kosmas.cz/knihy/576469/bila-chodba/",
+    "description": "Bílá chodba - Vladislav Chodasevič",
+    "authors": [
+      "Vladislav Chodasevič"
+    ],
+    "date": "2026-12-05T15:28:06.950491+00:00"
+  },
+  {
+    "title": "Messi legenda",
+    "url": "https://www.kosmas.cz/knihy/576480/messi-legenda/",
+    "description": "Messi legenda - Luciano Wernicke",
+    "authors": [
+      "Luciano Wernicke"
+    ],
+    "date": "2026-12-05T15:28:05.950491+00:00"
+  },
+  {
+    "title": "40 zkušebních otázek z praktické údržby pro žáky autoškol skupin CDE",
+    "url": "https://www.kosmas.cz/knihy/576657/40-zkusebnich-otazek-z-prakticke-udrzby-pro-zaky-autoskol-skupin-cde/",
+    "description": "40 zkušebních otázek z praktické údržby pro žáky autoškol skupin CDE - Asociace autoškol ČR",
+    "authors": [
+      "Asociace autoškol ČR"
+    ],
+    "date": "2026-12-05T15:28:03.950491+00:00"
+  },
+  {
+    "title": "Jiná",
+    "url": "https://www.kosmas.cz/knihy/576785/jina/",
+    "description": "Jiná - Barbora Dalekorejová",
+    "authors": [
+      "Barbora Dalekorejová"
+    ],
+    "date": "2026-12-05T15:28:01.950491+00:00"
+  },
+  {
+    "title": "Za očima",
+    "url": "https://www.kosmas.cz/knihy/576843/za-ocima/",
+    "description": "Za očima - Lucie Sára Havlíčková",
+    "authors": [
+      "Lucie Sára Havlíčková"
+    ],
+    "date": "2026-12-05T15:28:00.950491+00:00"
+  },
+  {
+    "title": "Hebrejsko-český česko-hebrejský praktický slovník",
+    "url": "https://www.kosmas.cz/knihy/577127/hebrejsko-cesky-cesko-hebrejsky-prakticky-slovnik/",
+    "description": "Hebrejsko-český česko-hebrejský praktický slovník - kol.",
+    "authors": [
+      "kol."
+    ],
+    "date": "2026-12-05T15:27:59.950491+00:00"
+  },
+  {
+    "title": "Vánoční Amigurumi",
+    "url": "https://www.kosmas.cz/knihy/577144/vanocni-amigurumi/",
+    "description": "Vánoční Amigurumi",
+    "authors": [],
+    "date": "2026-12-05T15:27:58.950491+00:00"
+  },
+  {
+    "title": "Cvičení pro každého",
+    "url": "https://www.kosmas.cz/knihy/577149/cviceni-pro-kazdeho/",
+    "description": "Cvičení pro každého - kol.",
+    "authors": [
+      "kol."
+    ],
+    "date": "2026-12-05T15:27:57.950491+00:00"
+  },
+  {
+    "title": "Trash Story",
+    "url": "https://www.kosmas.cz/knihy/577205/trash-story/",
+    "description": "Trash Story - Mateusz Górniak",
+    "authors": [
+      "Mateusz Górniak"
+    ],
+    "date": "2026-12-05T15:27:55.950491+00:00"
+  },
+  {
+    "title": "Schrödingerova vačice",
+    "url": "https://www.kosmas.cz/knihy/577324/schrodingerova-vacice/",
+    "description": "Schrödingerova vačice - Susana Monsó",
+    "authors": [
+      "Susana Monsó"
+    ],
+    "date": "2026-12-05T15:27:53.950491+00:00"
+  },
+  {
+    "title": "Největší bitvy",
+    "url": "https://www.kosmas.cz/knihy/577349/nejvetsi-bitvy/",
+    "description": "Největší bitvy - kol.",
+    "authors": [
+      "kol."
+    ],
+    "date": "2026-12-05T15:27:52.950491+00:00"
+  },
+  {
     "title": "Nejoblíbenější písničky a říkanky",
     "url": "https://www.kosmas.cz/knihy/574606/nejoblibenejsi-pisnicky-a-rikanky/",
     "description": "Nejoblíbenější písničky a říkanky - Anna Knauerová",
@@ -1674,107 +1771,5 @@
       "Alojz Písečný"
     ],
     "date": "2026-11-23T17:53:57.092810+00:00"
-  },
-  {
-    "title": "Okna do nebe",
-    "url": "https://www.kosmas.cz/knihy/576935/okna-do-nebe/",
-    "description": "Okna do nebe - Martin Damian",
-    "authors": [
-      "Martin Damian"
-    ],
-    "date": "2026-11-23T17:53:56.092810+00:00"
-  },
-  {
-    "title": "Vzpomeneš si na Trenčín?",
-    "url": "https://www.kosmas.cz/knihy/576941/vzpomenes-si-na-trencin/",
-    "description": "Vzpomeneš si na Trenčín? - Lukáš Cabala",
-    "authors": [
-      "Lukáš Cabala"
-    ],
-    "date": "2026-11-23T17:53:55.092810+00:00"
-  },
-  {
-    "title": "Minecraft - Stavební chuťovky",
-    "url": "https://www.kosmas.cz/knihy/575422/minecraft-stavebni-chutovky/",
-    "description": "Minecraft - Stavební chuťovky - kolektiv",
-    "authors": [
-      "kolektiv"
-    ],
-    "date": "2026-11-23T17:53:54.092810+00:00"
-  },
-  {
-    "title": "Láska jiskří sněhem",
-    "url": "https://www.kosmas.cz/knihy/574663/laska-jiskri-snehem/",
-    "description": "Láska jiskří sněhem - Misty Wilson",
-    "authors": [
-      "Misty Wilson"
-    ],
-    "date": "2026-11-23T17:53:53.092810+00:00"
-  },
-  {
-    "title": "Zootropolis 2: Nick a Judy na stopě - Parádní podfuk",
-    "url": "https://www.kosmas.cz/knihy/576115/zootropolis-2-nick-a-judy-na-stope-paradni-podfuk/",
-    "description": "Zootropolis 2: Nick a Judy na stopě - Parádní podfuk - kolektiv",
-    "authors": [
-      "kolektiv"
-    ],
-    "date": "2026-11-23T17:53:52.092810+00:00"
-  },
-  {
-    "title": "Aviou Jižní Amerikou",
-    "url": "https://www.kosmas.cz/knihy/576118/aviou-jizni-amerikou/",
-    "description": "Aviou Jižní Amerikou - Klára Majvelder Kutačová, Jakub Nosek, Vojtěch Wertich",
-    "authors": [
-      "Klára Majvelder Kutačová",
-      "Jakub Nosek",
-      "Vojtěch Wertich"
-    ],
-    "date": "2026-11-23T17:53:51.092810+00:00"
-  },
-  {
-    "title": "Slova kvetoucí v odlišnostech",
-    "url": "https://www.kosmas.cz/knihy/576121/slova-kvetouci-v-odlisnostech/",
-    "description": "Slova kvetoucí v odlišnostech - Jan Nehyba",
-    "authors": [
-      "Jan Nehyba"
-    ],
-    "date": "2026-11-23T17:53:50.092810+00:00"
-  },
-  {
-    "title": "Anatomie katastrofy",
-    "url": "https://www.kosmas.cz/knihy/576901/anatomie-katastrofy/",
-    "description": "Anatomie katastrofy - Jaroslav V. Mareš",
-    "authors": [
-      "Jaroslav V. Mareš"
-    ],
-    "date": "2026-11-23T17:53:49.092810+00:00"
-  },
-  {
-    "title": "Loď bláznů - antologie domácí fantastiky",
-    "url": "https://www.kosmas.cz/knihy/576909/lod-blaznu-antologie-domaci-fantastiky/",
-    "description": "Loď bláznů - antologie domácí fantastiky - Jela Abasová, Tereza Matoušková",
-    "authors": [
-      "Jela Abasová",
-      "Tereza Matoušková"
-    ],
-    "date": "2026-11-23T17:53:48.092810+00:00"
-  },
-  {
-    "title": "Xylofon pro ufona",
-    "url": "https://www.kosmas.cz/knihy/576916/xylofon-pro-ufona/",
-    "description": "Xylofon pro ufona - Ivona Březinová",
-    "authors": [
-      "Ivona Březinová"
-    ],
-    "date": "2026-11-23T17:53:46.092810+00:00"
-  },
-  {
-    "title": "Den Rozřazení",
-    "url": "https://www.kosmas.cz/knihy/576917/den-rozrazeni/",
-    "description": "Den Rozřazení - Rebecca Yarros",
-    "authors": [
-      "Rebecca Yarros"
-    ],
-    "date": "2026-11-23T17:53:45.092810+00:00"
   }
 ]
