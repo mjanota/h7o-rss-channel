@@ -1,5 +1,60 @@
 [
   {
+    "title": "Válečník 15. století",
+    "url": "https://www.kosmas.cz/knihy/571343/valecnik-15.-stoleti/",
+    "description": "Válečník 15. století - Jan Biederman",
+    "authors": [
+      "Jan Biederman"
+    ],
+    "date": "2026-12-06T15:30:26.755295+00:00"
+  },
+  {
+    "title": "Hrníčky po bábě",
+    "url": "https://www.kosmas.cz/knihy/576184/hrnicky-po-babe/",
+    "description": "Hrníčky po bábě - Renata Berkyová",
+    "authors": [
+      "Renata Berkyová"
+    ],
+    "date": "2026-12-06T15:30:23.755295+00:00"
+  },
+  {
+    "title": "Asterix a Obelix - Království Núbie",
+    "url": "https://www.kosmas.cz/knihy/576191/asterix-a-obelix-kralovstvi-nubie/",
+    "description": "Asterix a Obelix - Království Núbie - kolektiv",
+    "authors": [
+      "kolektiv"
+    ],
+    "date": "2026-12-06T15:30:20.755295+00:00"
+  },
+  {
+    "title": "Šmoulové - Pohádky ze šmoulí vesničky",
+    "url": "https://www.kosmas.cz/knihy/576200/smoulove-pohadky-ze-smouli-vesnicky/",
+    "description": "Šmoulové - Pohádky ze šmoulí vesničky - kolektiv",
+    "authors": [
+      "kolektiv"
+    ],
+    "date": "2026-12-06T15:30:19.755295+00:00"
+  },
+  {
+    "title": "Impulzy k odolnostem, díl I.",
+    "url": "https://www.kosmas.cz/knihy/576207/impulzy-k-odolnostem-dil-i/",
+    "description": "Impulzy k odolnostem, díl I. - Milan Jirsák",
+    "authors": [
+      "Milan Jirsák"
+    ],
+    "date": "2026-12-06T15:30:18.755295+00:00"
+  },
+  {
+    "title": "Proktologie pro praxi",
+    "url": "https://www.kosmas.cz/knihy/576302/proktologie-pro-praxi/",
+    "description": "Proktologie pro praxi - Julius Örhalmi, kolektiv",
+    "authors": [
+      "Julius Örhalmi",
+      "kolektiv"
+    ],
+    "date": "2026-12-06T15:30:17.755295+00:00"
+  },
+  {
     "title": "Bílá chodba",
     "url": "https://www.kosmas.cz/knihy/576469/bila-chodba/",
     "description": "Bílá chodba - Vladislav Chodasevič",
@@ -1715,61 +1770,5 @@
       "Zbyněk Moravec"
     ],
     "date": "2026-11-23T17:54:03.092810+00:00"
-  },
-  {
-    "title": "Černý jazyk",
-    "url": "https://www.kosmas.cz/knihy/576651/cerny-jazyk/",
-    "description": "Černý jazyk - Marko Hautala",
-    "authors": [
-      "Marko Hautala"
-    ],
-    "date": "2026-11-23T17:54:02.092810+00:00"
-  },
-  {
-    "title": "Minecraft - Příručka přežití",
-    "url": "https://www.kosmas.cz/knihy/575663/minecraft-prirucka-preziti/",
-    "description": "Minecraft - Příručka přežití - kolektiv",
-    "authors": [
-      "kolektiv"
-    ],
-    "date": "2026-11-23T17:54:01.092810+00:00"
-  },
-  {
-    "title": "Zapomenutá vražda",
-    "url": "https://www.kosmas.cz/knihy/576907/zapomenuta-vrazda/",
-    "description": "Zapomenutá vražda - Agatha Christie",
-    "authors": [
-      "Agatha Christie"
-    ],
-    "date": "2026-11-23T17:54:00.092810+00:00"
-  },
-  {
-    "title": "Šťastné vajíčko",
-    "url": "https://www.kosmas.cz/knihy/576908/stastne-vajicko/",
-    "description": "Šťastné vajíčko - Lucky Sekhon",
-    "authors": [
-      "Lucky Sekhon"
-    ],
-    "date": "2026-11-23T17:53:59.092810+00:00"
-  },
-  {
-    "title": "Veterinární průvodce pro majitele psů",
-    "url": "https://www.kosmas.cz/knihy/576931/veterinarni-pruvodce-pro-majitele-psu/",
-    "description": "Veterinární průvodce pro majitele psů - Kateřina Veselá",
-    "authors": [
-      "Kateřina Veselá"
-    ],
-    "date": "2026-11-23T17:53:58.092810+00:00"
-  },
-  {
-    "title": "Praktická příručka intenzivní medicíny",
-    "url": "https://www.kosmas.cz/knihy/576932/prakticka-prirucka-intenzivni-mediciny/",
-    "description": "Praktická příručka intenzivní medicíny - Ivana Argayová, Ľudmila Miženková, Alojz Písečný",
-    "authors": [
-      "Ivana Argayová",
-      "Ľudmila Miženková",
-      "Alojz Písečný"
-    ],
-    "date": "2026-11-23T17:53:57.092810+00:00"
   }
 ]

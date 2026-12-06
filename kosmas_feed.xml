@@ -7,7 +7,49 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Sat, 05 Dec 2026 15:28:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:30:26 +0000</lastBuildDate>
+    <item>
+      <title>Válečník 15. století</title>
+      <link>https://www.kosmas.cz/knihy/571343/valecnik-15.-stoleti/</link>
+      <description>Válečník 15. století - Jan Biederman</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/571343/valecnik-15.-stoleti/</guid>
+      <pubDate>Sun, 06 Dec 2026 15:30:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hrníčky po bábě</title>
+      <link>https://www.kosmas.cz/knihy/576184/hrnicky-po-babe/</link>
+      <description>Hrníčky po bábě - Renata Berkyová</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576184/hrnicky-po-babe/</guid>
+      <pubDate>Sun, 06 Dec 2026 15:30:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>Asterix a Obelix - Království Núbie</title>
+      <link>https://www.kosmas.cz/knihy/576191/asterix-a-obelix-kralovstvi-nubie/</link>
+      <description>Asterix a Obelix - Království Núbie - kolektiv</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576191/asterix-a-obelix-kralovstvi-nubie/</guid>
+      <pubDate>Sun, 06 Dec 2026 15:30:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Šmoulové - Pohádky ze šmoulí vesničky</title>
+      <link>https://www.kosmas.cz/knihy/576200/smoulove-pohadky-ze-smouli-vesnicky/</link>
+      <description>Šmoulové - Pohádky ze šmoulí vesničky - kolektiv</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576200/smoulove-pohadky-ze-smouli-vesnicky/</guid>
+      <pubDate>Sun, 06 Dec 2026 15:30:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>Impulzy k odolnostem, díl I.</title>
+      <link>https://www.kosmas.cz/knihy/576207/impulzy-k-odolnostem-dil-i/</link>
+      <description>Impulzy k odolnostem, díl I. - Milan Jirsák</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576207/impulzy-k-odolnostem-dil-i/</guid>
+      <pubDate>Sun, 06 Dec 2026 15:30:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Proktologie pro praxi</title>
+      <link>https://www.kosmas.cz/knihy/576302/proktologie-pro-praxi/</link>
+      <description>Proktologie pro praxi - Julius Örhalmi, kolektiv</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576302/proktologie-pro-praxi/</guid>
+      <pubDate>Sun, 06 Dec 2026 15:30:17 +0000</pubDate>
+    </item>
     <item>
       <title>Bílá chodba</title>
       <link>https://www.kosmas.cz/knihy/576469/bila-chodba/</link>
@@ -665,48 +707,6 @@
       <description>Album G.T. - Lukáš Bártl, Věra Weinerová</description>
       <guid isPermaLink="true">https://www.kosmas.cz/knihy/572855/album-g.t/</guid>
       <pubDate>Sun, 29 Nov 2026 15:24:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Zimní a vánoční pohádky</title>
-      <link>https://www.kosmas.cz/knihy/571535/zimni-a-vanocni-pohadky/</link>
-      <description>Zimní a vánoční pohádky - Hans Christian Andersen, Bratři Grimmové, Božena Němcová, Oscar Wilde</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/571535/zimni-a-vanocni-pohadky/</guid>
-      <pubDate>Sun, 29 Nov 2026 15:24:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Strukturované učení</title>
-      <link>https://www.kosmas.cz/knihy/571649/strukturovane-uceni/</link>
-      <description>Strukturované učení - Věra Čadilová, Zuzana Žampachová</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/571649/strukturovane-uceni/</guid>
-      <pubDate>Sun, 29 Nov 2026 15:24:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jak na Orffovy nástroje</title>
-      <link>https://www.kosmas.cz/knihy/571652/jak-na-orffovy-nastroje/</link>
-      <description>Jak na Orffovy nástroje - Jana Jiřičková</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/571652/jak-na-orffovy-nastroje/</guid>
-      <pubDate>Sun, 29 Nov 2026 15:24:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Odpor v psychoterapii</title>
-      <link>https://www.kosmas.cz/knihy/571653/odpor-v-psychoterapii/</link>
-      <description>Odpor v psychoterapii - Thomas Abel</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/571653/odpor-v-psychoterapii/</guid>
-      <pubDate>Sun, 29 Nov 2026 15:24:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>O dětech, které nechtěly dělat cirkus</title>
-      <link>https://www.kosmas.cz/knihy/575796/o-detech-ktere-nechtely-delat-cirkus/</link>
-      <description>O dětech, které nechtěly dělat cirkus - Lukáš Jůza</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/575796/o-detech-ktere-nechtely-delat-cirkus/</guid>
-      <pubDate>Sun, 29 Nov 2026 15:24:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI pro každého</title>
-      <link>https://www.kosmas.cz/knihy/575891/ai-pro-kazdeho/</link>
-      <description>AI pro každého - Jaromír Fix</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/575891/ai-pro-kazdeho/</guid>
-      <pubDate>Sun, 29 Nov 2026 15:24:39 +0000</pubDate>
     </item>
   </channel>
 </rss>

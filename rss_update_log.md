@@ -5,6 +5,35 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-06 15:30:26 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 6
+
+**Tituly nových položek:**
+
+1. Válečník 15. století
+2. Hrníčky po bábě
+3. Asterix a Obelix - Království Núbie
+4. Šmoulové - Pohádky ze šmoulí vesničky
+5. Impulzy k odolnostem, díl I.
+6. Proktologie pro praxi
+
+---
+
+## 🕐 2026-12-06 15:30:24 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 0
+
+---
+
 ## 🕐 2026-12-05 15:28:06 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -221,49 +250,6 @@ Uchovává záznamy za poslední týden.
 **Tituly nových položek:**
 
 1. O co přicházíme s přesností
-
----
-
-## 🕐 2026-11-29 15:24:51 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 20
-
-**Tituly nových položek:**
-
-1. Iniciace a inspirace
-2. Dialogy s architekturou
-3. Sto stupňů pod nulou
-4. Skromný koláček
-5. Čtyři meče
-6. Bar Sport
-7. Album G.T.
-8. Zimní a vánoční pohádky
-9. Strukturované učení
-10. Jak na Orffovy nástroje
-11. Odpor v psychoterapii
-12. O dětech, které nechtěly dělat cirkus
-13. AI pro každého
-14. Kamarádi na procházce
-15. Kamarádi v moři
-16. Trump
-17. Záhadná zmizení
-18. Temná aliance
-19. Stíny nad raketami
-20. Jablonec literární
-
----
-
-## 🕐 2026-11-29 15:24:49 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 0
 
 ---
 
