@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:30:24 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:59:58 +0000</lastBuildDate>
+    <item>
+      <title>Ten verš z Bible jsem si chtěl vytetovat na srdce</title>
+      <link>https://www.h7o.cz/clanky/14666-ten-vers-z-bible-jsem-si-chtel-vytetovat-na-srdce</link>
+      <description>Oliver Lovrenski, norský spisovatel s chorvatskými kořeny, debutoval před dvěma lety románem „Když nám bylo míň“, který se stal literární senzací. Kniha za pomoci expresivního a freestylového jazyka tematizuje vyrůstání čtyř chlapců z rozvrácených imigrantských rodin v Oslu. Lovrenski do Česka…</description>
+      <guid isPermaLink="true">https://www.h7o.cz/clanky/14666-ten-vers-z-bible-jsem-si-chtel-vytetovat-na-srdce</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Debata CLK o prózách 3. čtvrtletí 2026</title>
       <link>https://www.h7o.cz/clanky/14665-debata-clk-o-prozach-3-ctvrtleti-2026</link>
@@ -427,13 +434,6 @@
       <description>„Demiurgové populárních generátorů přitom očividně došli k tomu, že odkazy dodávají kompilacím na důvěryhodnosti,“ píše Jakub Jetmar v letní glose o podezřelé záplavě linků v internetové tvorbě nejen hybridních novinářů.</description>
       <guid isPermaLink="true">https://www.h7o.cz/clanky/14603-kaufland-premium</guid>
       <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Milane, čoveče</title>
-      <link>https://www.h7o.cz/clanky/14600-milane-covece</link>
-      <description>Ve čtvrtek 3. září zemřel básník Milan Ohnisko. Přinášíme ohlédnutí jeho přítele Martina Reinera.</description>
-      <guid isPermaLink="true">https://www.h7o.cz/clanky/14600-milane-covece</guid>
-      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

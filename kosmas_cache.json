@@ -1,5 +1,177 @@
 [
   {
+    "title": "O hněvu",
+    "url": "https://www.kosmas.cz/knihy/576629/o-hnevu/",
+    "description": "O hněvu - Osho",
+    "authors": [
+      "Osho"
+    ],
+    "date": "2026-12-07T19:00:00.607324+00:00"
+  },
+  {
+    "title": "Provincionalistovo přemyšlování o osudu knih",
+    "url": "https://www.kosmas.cz/knihy/576801/provincionalistovo-premyslovani-o-osudu-knih/",
+    "description": "Provincionalistovo přemyšlování o osudu knih - Petr Bláha",
+    "authors": [
+      "Petr Bláha"
+    ],
+    "date": "2026-12-07T18:59:59.607324+00:00"
+  },
+  {
+    "title": "Spidey a jeho úžasní přátelé - První čtení",
+    "url": "https://www.kosmas.cz/knihy/576190/spidey-a-jeho-uzasni-pratele-prvni-cteni/",
+    "description": "Spidey a jeho úžasní přátelé - První čtení - kolektiv",
+    "authors": [
+      "kolektiv"
+    ],
+    "date": "2026-12-07T18:59:58.607324+00:00"
+  },
+  {
+    "title": "Crusoeova stopa",
+    "url": "https://www.kosmas.cz/knihy/576903/crusoeova-stopa/",
+    "description": "Crusoeova stopa - Patrick Chamoiseau",
+    "authors": [
+      "Patrick Chamoiseau"
+    ],
+    "date": "2026-12-07T18:59:57.607324+00:00"
+  },
+  {
+    "title": "Archivní kolekce Barbar Conan 6: Návrat do Asgalunu",
+    "url": "https://www.kosmas.cz/knihy/577220/archivni-kolekce-barbar-conan-6-navrat-do-asgalunu/",
+    "description": "Archivní kolekce Barbar Conan 6: Návrat do Asgalunu - Roy Thomas",
+    "authors": [
+      "Roy Thomas"
+    ],
+    "date": "2026-12-07T18:59:56.607324+00:00"
+  },
+  {
+    "title": "Barbar Conan 5: V říši Pána mrazu",
+    "url": "https://www.kosmas.cz/knihy/577221/barbar-conan-5-v-risi-pana-mrazu/",
+    "description": "Barbar Conan 5: V říši Pána mrazu - Jim Zub",
+    "authors": [
+      "Jim Zub"
+    ],
+    "date": "2026-12-07T18:59:55.607324+00:00"
+  },
+  {
+    "title": "Dopravní prostředky - Kouzlení s obrázky",
+    "url": "https://www.kosmas.cz/knihy/577222/dopravni-prostredky-kouzleni-s-obrazky/",
+    "description": "Dopravní prostředky - Kouzlení s obrázky - Ema Potužníková",
+    "authors": [
+      "Ema Potužníková"
+    ],
+    "date": "2026-12-07T18:59:54.607324+00:00"
+  },
+  {
+    "title": "Zvířátka - Kouzlení s obrázky",
+    "url": "https://www.kosmas.cz/knihy/577223/zviratka-kouzleni-s-obrazky/",
+    "description": "Zvířátka - Kouzlení s obrázky - Ema Potužníková",
+    "authors": [
+      "Ema Potužníková"
+    ],
+    "date": "2026-12-07T18:59:53.607324+00:00"
+  },
+  {
+    "title": "Kouzelné tepláky aneb co je v kapse Elly a Maxe",
+    "url": "https://www.kosmas.cz/knihy/577224/kouzelne-teplaky-aneb-co-je-v-kapse-elly-a-maxe/",
+    "description": "Kouzelné tepláky aneb co je v kapse Elly a Maxe - Alžběta Janečková",
+    "authors": [
+      "Alžběta Janečková"
+    ],
+    "date": "2026-12-07T18:59:52.607324+00:00"
+  },
+  {
+    "title": "Velká knížka HASIČI - Na cesty",
+    "url": "https://www.kosmas.cz/knihy/577225/velka-knizka-hasici-na-cesty/",
+    "description": "Velká knížka HASIČI - Na cesty - Max Walther",
+    "authors": [
+      "Max Walther"
+    ],
+    "date": "2026-12-07T18:59:51.607324+00:00"
+  },
+  {
+    "title": "Velká knížka ZVÍŘATA - Na cesty",
+    "url": "https://www.kosmas.cz/knihy/577226/velka-knizka-zvirata-na-cesty/",
+    "description": "Velká knížka ZVÍŘATA - Na cesty - Stefan Lohr",
+    "authors": [
+      "Stefan Lohr"
+    ],
+    "date": "2026-12-07T18:59:50.607324+00:00"
+  },
+  {
+    "title": "Velká knížka DINOSAUŘI - Na cesty",
+    "url": "https://www.kosmas.cz/knihy/577227/velka-knizka-dinosauri-na-cesty/",
+    "description": "Velká knížka DINOSAUŘI - Na cesty - Max Walther",
+    "authors": [
+      "Max Walther"
+    ],
+    "date": "2026-12-07T18:59:49.607324+00:00"
+  },
+  {
+    "title": "Velká knížka FARMA - Na cesty",
+    "url": "https://www.kosmas.cz/knihy/577228/velka-knizka-farma-na-cesty/",
+    "description": "Velká knížka FARMA - Na cesty - Alena Viltová",
+    "authors": [
+      "Alena Viltová"
+    ],
+    "date": "2026-12-07T18:59:48.607324+00:00"
+  },
+  {
+    "title": "Velká knížka TRAKTORY - Na cesty",
+    "url": "https://www.kosmas.cz/knihy/577229/velka-knizka-traktory-na-cesty/",
+    "description": "Velká knížka TRAKTORY - Na cesty - Max Walther",
+    "authors": [
+      "Max Walther"
+    ],
+    "date": "2026-12-07T18:59:47.607324+00:00"
+  },
+  {
+    "title": "Mazlíčci - Knížka s pěnovými samolepkami",
+    "url": "https://www.kosmas.cz/knihy/577230/mazlicci-knizka-s-penovymi-samolepkami/",
+    "description": "Mazlíčci - Knížka s pěnovými samolepkami",
+    "authors": [],
+    "date": "2026-12-07T18:59:46.607324+00:00"
+  },
+  {
+    "title": "Na zahradě - Knížka s pěnovými samolepkami",
+    "url": "https://www.kosmas.cz/knihy/577231/na-zahrade-knizka-s-penovymi-samolepkami/",
+    "description": "Na zahradě - Knížka s pěnovými samolepkami",
+    "authors": [],
+    "date": "2026-12-07T18:59:45.607324+00:00"
+  },
+  {
+    "title": "Doprava - Knížka s pěnovými samolepkami",
+    "url": "https://www.kosmas.cz/knihy/577232/doprava-knizka-s-penovymi-samolepkami/",
+    "description": "Doprava - Knížka s pěnovými samolepkami",
+    "authors": [],
+    "date": "2026-12-07T18:59:44.607324+00:00"
+  },
+  {
+    "title": "V divočině - Knížka s pěnovými samolepkami",
+    "url": "https://www.kosmas.cz/knihy/577235/v-divocine-knizka-s-penovymi-samolepkami/",
+    "description": "V divočině - Knížka s pěnovými samolepkami",
+    "authors": [],
+    "date": "2026-12-07T18:59:43.607324+00:00"
+  },
+  {
+    "title": "Jak dělají ZVÍŘÁTKA NA STATKU",
+    "url": "https://www.kosmas.cz/knihy/577237/jak-delaji-zviratka-na-statku/",
+    "description": "Jak dělají ZVÍŘÁTKA NA STATKU - Ema Potužníková",
+    "authors": [
+      "Ema Potužníková"
+    ],
+    "date": "2026-12-07T18:59:42.607324+00:00"
+  },
+  {
+    "title": "Jak dělají DOMÁCÍ MAZLÍČCI",
+    "url": "https://www.kosmas.cz/knihy/577239/jak-delaji-domaci-mazlicci/",
+    "description": "Jak dělají DOMÁCÍ MAZLÍČCI - Ema Potužníková",
+    "authors": [
+      "Ema Potužníková"
+    ],
+    "date": "2026-12-07T18:59:41.607324+00:00"
+  },
+  {
     "title": "Válečník 15. století",
     "url": "https://www.kosmas.cz/knihy/571343/valecnik-15.-stoleti/",
     "description": "Válečník 15. století - Jan Biederman",
@@ -1594,181 +1766,5 @@
       "Wiss Elke"
     ],
     "date": "2026-11-24T17:26:39.431893+00:00"
-  },
-  {
-    "title": "Ve zpětném zrcátku",
-    "url": "https://www.kosmas.cz/knihy/575997/ve-zpetnem-zrcatku/",
-    "description": "Ve zpětném zrcátku - Vladimír Mertlík",
-    "authors": [
-      "Vladimír Mertlík"
-    ],
-    "date": "2026-11-24T17:26:38.431893+00:00"
-  },
-  {
-    "title": "Bezmocná – komplet",
-    "url": "https://www.kosmas.cz/knihy/576012/bezmocna-komplet/",
-    "description": "Bezmocná – komplet - Lauren Roberts",
-    "authors": [
-      "Lauren Roberts"
-    ],
-    "date": "2026-11-24T17:26:37.431893+00:00"
-  },
-  {
-    "title": "Krásné české Vánoce - Josef Lada",
-    "url": "https://www.kosmas.cz/knihy/576042/krasne-ceske-vanoce-josef-lada/",
-    "description": "Krásné české Vánoce - Josef Lada",
-    "authors": [],
-    "date": "2026-11-24T17:26:36.431893+00:00"
-  },
-  {
-    "title": "Star Wars - Za tajemstvím světů a míst",
-    "url": "https://www.kosmas.cz/knihy/576057/star-wars-za-tajemstvim-svetu-a-mist/",
-    "description": "Star Wars - Za tajemstvím světů a míst - Jason Fry",
-    "authors": [
-      "Jason Fry"
-    ],
-    "date": "2026-11-24T17:26:35.431893+00:00"
-  },
-  {
-    "title": "V hlavách sériových vrahů: Děsivý vhled do myslí zabijáků",
-    "url": "https://www.kosmas.cz/knihy/576063/v-hlavach-seriovych-vrahu-desivy-vhled-do-mysli-zabijaku/",
-    "description": "V hlavách sériových vrahů: Děsivý vhled do myslí zabijáků - Jamie King",
-    "authors": [
-      "Jamie King"
-    ],
-    "date": "2026-11-24T17:26:34.431893+00:00"
-  },
-  {
-    "title": "Pat a Mat vymýšlejí zlepšováky",
-    "url": "https://www.kosmas.cz/knihy/576117/pat-a-mat-vymysleji-zlepsovaky/",
-    "description": "Pat a Mat vymýšlejí zlepšováky",
-    "authors": [],
-    "date": "2026-11-24T17:26:33.431893+00:00"
-  },
-  {
-    "title": "Xylofon pro ufona",
-    "url": "https://www.kosmas.cz/knihy/576120/xylofon-pro-ufona/",
-    "description": "Xylofon pro ufona - Ivona Březinová",
-    "authors": [
-      "Ivona Březinová"
-    ],
-    "date": "2026-11-24T17:26:32.431893+00:00"
-  },
-  {
-    "title": "Peppa Pig - Peppa na venkově",
-    "url": "https://www.kosmas.cz/knihy/576160/peppa-pig-peppa-na-venkove/",
-    "description": "Peppa Pig - Peppa na venkově - kolektiv",
-    "authors": [
-      "kolektiv"
-    ],
-    "date": "2026-11-24T17:26:31.431893+00:00"
-  },
-  {
-    "title": "Když pero mění svět",
-    "url": "https://www.kosmas.cz/knihy/576275/kdyz-pero-meni-svet/",
-    "description": "Když pero mění svět - Solomon Schmidt",
-    "authors": [
-      "Solomon Schmidt"
-    ],
-    "date": "2026-11-24T17:26:30.431893+00:00"
-  },
-  {
-    "title": "Biomateriály",
-    "url": "https://www.kosmas.cz/knihy/576299/biomaterialy/",
-    "description": "Biomateriály - Libor Borák, Petr Marcián",
-    "authors": [
-      "Libor Borák",
-      "Petr Marcián"
-    ],
-    "date": "2026-11-24T17:26:29.431893+00:00"
-  },
-  {
-    "title": "Kuchařka pro mladé sportovce",
-    "url": "https://www.kosmas.cz/knihy/576341/kucharka-pro-mlade-sportovce/",
-    "description": "Kuchařka pro mladé sportovce - Ondřej Holinka, Lucie Malá",
-    "authors": [
-      "Ondřej Holinka",
-      "Lucie Malá"
-    ],
-    "date": "2026-11-24T17:26:28.431893+00:00"
-  },
-  {
-    "title": "Pojednání o toleranci",
-    "url": "https://www.kosmas.cz/knihy/576420/pojednani-o-toleranci/",
-    "description": "Pojednání o toleranci - Voltaire",
-    "authors": [
-      "Voltaire"
-    ],
-    "date": "2026-11-24T17:26:27.431893+00:00"
-  },
-  {
-    "title": "Mikulášská hudební besídka",
-    "url": "https://www.kosmas.cz/knihy/576496/mikulasska-hudebni-besidka/",
-    "description": "Mikulášská hudební besídka - Lenka Jakešová",
-    "authors": [
-      "Lenka Jakešová"
-    ],
-    "date": "2026-11-24T17:26:26.431893+00:00"
-  },
-  {
-    "title": "Pokemon Deluxe Character Guide",
-    "url": "https://www.kosmas.cz/knihy/576509/pokemon-deluxe-character-guide/",
-    "description": "Pokemon Deluxe Character Guide",
-    "authors": [],
-    "date": "2026-11-24T17:26:25.431893+00:00"
-  },
-  {
-    "title": "Smutek, láska, otevřenost",
-    "url": "https://www.kosmas.cz/knihy/576620/smutek-laska-otevrenost/",
-    "description": "Smutek, láska, otevřenost - Čhokji Ňima",
-    "authors": [
-      "Čhokji Ňima"
-    ],
-    "date": "2026-11-24T17:26:24.431893+00:00"
-  },
-  {
-    "title": "Agnes Aubert´s Mystical Cat Shelter",
-    "url": "https://www.kosmas.cz/knihy/576630/agnes-aubert-s-mystical-cat-shelter/",
-    "description": "Agnes Aubert´s Mystical Cat Shelter - Heather Fawcett",
-    "authors": [
-      "Heather Fawcett"
-    ],
-    "date": "2026-11-24T17:26:23.431893+00:00"
-  },
-  {
-    "title": "Alice´s Adventures in Wonderland and Through the Looking Glass",
-    "url": "https://www.kosmas.cz/knihy/576631/alice-s-adventures-in-wonderland-and-through-the-looking-glass/",
-    "description": "Alice´s Adventures in Wonderland and Through the Looking Glass - Lewis Carroll",
-    "authors": [
-      "Lewis Carroll"
-    ],
-    "date": "2026-11-24T17:26:22.431893+00:00"
-  },
-  {
-    "title": "496",
-    "url": "https://www.kosmas.cz/knihy/576632/496/",
-    "description": "496 - Elena Armas",
-    "authors": [
-      "Elena Armas"
-    ],
-    "date": "2026-11-24T17:26:21.431893+00:00"
-  },
-  {
-    "title": "Krvavé rubíny",
-    "url": "https://www.kosmas.cz/knihy/576633/krvave-rubiny/",
-    "description": "Krvavé rubíny - Miroslav Komínek",
-    "authors": [
-      "Miroslav Komínek"
-    ],
-    "date": "2026-11-24T17:26:20.431893+00:00"
-  },
-  {
-    "title": "Kroniky Lučných vrchů 4 - Po stopách hadů",
-    "url": "https://www.kosmas.cz/knihy/576649/kroniky-lucnych-vrchu-4-po-stopach-hadu/",
-    "description": "Kroniky Lučných vrchů 4 - Po stopách hadů - Zbyněk Moravec",
-    "authors": [
-      "Zbyněk Moravec"
-    ],
-    "date": "2026-11-23T17:54:03.092810+00:00"
   }
 ]

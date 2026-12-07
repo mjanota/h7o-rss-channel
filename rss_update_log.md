@@ -5,6 +5,53 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-07 19:00:00 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 20
+
+**Tituly nových položek:**
+
+1. O hněvu
+2. Provincionalistovo přemyšlování o osudu knih
+3. Spidey a jeho úžasní přátelé - První čtení
+4. Crusoeova stopa
+5. Archivní kolekce Barbar Conan 6: Návrat do Asgalunu
+6. Barbar Conan 5: V říši Pána mrazu
+7. Dopravní prostředky - Kouzlení s obrázky
+8. Zvířátka - Kouzlení s obrázky
+9. Kouzelné tepláky aneb co je v kapse Elly a Maxe
+10. Velká knížka HASIČI - Na cesty
+11. Velká knížka ZVÍŘATA - Na cesty
+12. Velká knížka DINOSAUŘI - Na cesty
+13. Velká knížka FARMA - Na cesty
+14. Velká knížka TRAKTORY - Na cesty
+15. Mazlíčci - Knížka s pěnovými samolepkami
+16. Na zahradě - Knížka s pěnovými samolepkami
+17. Doprava - Knížka s pěnovými samolepkami
+18. V divočině - Knížka s pěnovými samolepkami
+19. Jak dělají ZVÍŘÁTKA NA STATKU
+20. Jak dělají DOMÁCÍ MAZLÍČCI
+
+---
+
+## 🕐 2026-12-07 18:59:58 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 1
+
+**Tituly nových položek:**
+
+1. Ten verš z Bible jsem si chtěl vytetovat na srdce
+
+---
+
 ## 🕐 2026-12-06 15:30:26 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -206,50 +253,6 @@ Uchovává záznamy za poslední týden.
 **Tituly nových položek:**
 
 1. Udělej to, i když se bojíš
-
----
-
-## 🕐 2026-11-30 18:56:49 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 17
-
-**Tituly nových položek:**
-
-1. Vyprávěj Rodinná hra
-2. Mezi bouří a příbojem
-3. Strašidelné pohádky pro nebojácné děti
-4. (Bez)moc inkluze
-5. Python - architektura GUI
-6. Partnerské vztahy mladých lidí s poruchou autistického spektra
-7. Vyrovnat skóre
-8. Kapitán osudů
-9. Lightfall: Mezi světy
-10. Radim Hladík: Má hra
-11. Totemová zvířata
-12. Týna a míček Nezbedníček
-13. UV aktivní minerály
-14. Vodní svět a neposedný Kuba
-15. Protektorát. Vzestup 1938-1941 - 1. svazek
-16. Generálové z československých legií
-17. Gregor a město pod městem
-
----
-
-## 🕐 2026-11-30 18:56:48 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 1
-
-**Tituly nových položek:**
-
-1. O co přicházíme s přesností
 
 ---
 

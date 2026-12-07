@@ -1,13 +1,5 @@
 [
   {
-    "title": "Milane, čoveče",
-    "url": "https://www.h7o.cz/clanky/14600-milane-covece",
-    "description": "Ve čtvrtek 3. září zemřel básník Milan Ohnisko. Přinášíme ohlédnutí jeho přítele Martina Reinera.",
-    "date": "2026-09-08T00:00:00",
-    "author": "Martin Reiner",
-    "category": ""
-  },
-  {
     "title": "Kaufland premium",
     "url": "https://www.h7o.cz/clanky/14603-kaufland-premium",
     "description": "„Demiurgové populárních generátorů přitom očividně došli k tomu, že odkazy dodávají kompilacím na důvěryhodnosti,“ píše Jakub Jetmar v letní glose o podezřelé záplavě linků v internetové tvorbě nejen hybridních novinářů.",
@@ -486,5 +478,13 @@
     "date": "2026-12-03T00:00:00",
     "author": "Vendula Harmáčková",
     "category": "téma"
+  },
+  {
+    "title": "Ten verš z Bible jsem si chtěl vytetovat na srdce",
+    "url": "https://www.h7o.cz/clanky/14666-ten-vers-z-bible-jsem-si-chtel-vytetovat-na-srdce",
+    "description": "Oliver Lovrenski, norský spisovatel s chorvatskými kořeny, debutoval před dvěma lety románem „Když nám bylo míň“, který se stal literární senzací. Kniha za pomoci expresivního a freestylového jazyka tematizuje vyrůstání čtyř chlapců z rozvrácených imigrantských rodin v Oslu. Lovrenski do Česka…",
+    "date": "2026-12-07T00:00:00",
+    "author": "Václav Křenek",
+    "category": "rozhovor"
   }
 ]
