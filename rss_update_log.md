@@ -5,6 +5,53 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-08 18:02:40 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 20
+
+**Tituly nových položek:**
+
+1. Bacily
+2. Jak vycvičit draka 2 - Začínáme číst: Dračí kamarádi
+3. Zootropolis: Pohádkové čtení
+4. Ráj zbudovaný v pekle
+5. Mácha praktik
+6. Aplikovaná psychologie architektury komplet
+7. Ještě věřím
+8. A Conspiracy of Charming Monsters
+9. Better Than the Movies Deluxe Edition
+10. Deep End
+11. Nexus: A Brief History of Information Networks from the Stone Age to AI
+12. Our Friends at the Convenience Store by the Sea
+13. Rising Thunder
+14. The Cinnamon Bun Book Store
+15. The Fall of the Crowned King
+16. Fires of December
+17. Hobbit
+18. Vow of Deception
+19. Hra na schovávanou
+20. Mušketýři VII: Rozloučení
+
+---
+
+## 🕐 2026-12-08 18:02:39 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 1
+
+**Tituly nových položek:**
+
+1. Přenádherně udělané
+
+---
+
 ## 🕐 2026-12-07 19:00:00 UTC
 
 **Zdroj:** Kosmas.cz - Novinky

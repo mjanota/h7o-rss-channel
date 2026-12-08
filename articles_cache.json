@@ -1,13 +1,5 @@
 [
   {
-    "title": "Kaufland premium",
-    "url": "https://www.h7o.cz/clanky/14603-kaufland-premium",
-    "description": "„Demiurgové populárních generátorů přitom očividně došli k tomu, že odkazy dodávají kompilacím na důvěryhodnosti,“ píše Jakub Jetmar v letní glose o podezřelé záplavě linků v internetové tvorbě nejen hybridních novinářů.",
-    "date": "2026-09-09T00:00:00",
-    "author": "Jakub Jetmar",
-    "category": "sloupek"
-  },
-  {
     "title": "Manuál k Pedru Almodóvarovi",
     "url": "https://www.h7o.cz/clanky/14596-manual-k-pedru-almodovarovi",
     "description": "Na konci léta vstoupil do kin nový film španělského klasika Pedra Almodóvara. Jak naopak vstoupit do jeho obsáhlé filmografie, poradí nejnovější Manuál ze zářijového čísla časopisu Host.",
@@ -486,5 +478,13 @@
     "date": "2026-12-07T00:00:00",
     "author": "Václav Křenek",
     "category": "rozhovor"
+  },
+  {
+    "title": "Přenádherně udělané",
+    "url": "https://www.h7o.cz/clanky/14667-prenadherne-udelane",
+    "description": "Lubomír Tichý ve svém pravidelném sloupku Rabbit Hole zkoumá tajná propadliště TikToku a dalších sociálních sítí a jejich vztah k naší žité realitě. Na závěr své roční série na stránkách časopisu Host se věnuje AI slopu a rezistenci vůči generovanému obsahu.",
+    "date": "2026-12-08T00:00:00",
+    "author": "Lubomír Tichý",
+    "category": "sloupek"
   }
 ]
