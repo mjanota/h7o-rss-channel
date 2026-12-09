@@ -5,6 +5,54 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-09 20:32:19 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 20
+
+**Tituly nových položek:**
+
+1. V noční tramvaji: Čítanka Václava Havla
+2. Duna: Část druhá
+3. Čajovna
+4. Repl(i)ky ze života
+5. One-Punch Man 20: Jdem na to!
+6. Naušika z Větrného údolí 4
+7. Twisted Wonderland: Příběh ze Savanaclaw 1
+8. Avatar - Legenda o Aangovi: Slib, část třetí
+9. Star Wars: Mandalorian 4
+10. Pokémon 21 (Ruby a Sapphire)
+11. Útesy smrti
+12. Totemové karty – 28 zvířat
+13. Masáž reflexních zón na nohou
+14. Jak jsem se reinkarnoval coby sliz 19
+15. Od Dvojníka k Andělovi
+16. TALION
+17. Labsko-vltavská plavba XXXI. & XXXII.
+18. Na plný koule
+19. Maigret. Zločin na lodi Prozřetelnost
+20. Čenda & spol.
+
+---
+
+## 🕐 2026-12-09 20:32:17 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 2
+
+**Tituly nových položek:**
+
+1. Otevřený dopis evropských kulturních časopisů
+2. Nový Houellebecq nebude
+
+---
+
 ## 🕐 2026-12-08 18:02:40 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -253,53 +301,6 @@ Uchovává záznamy za poslední týden.
 **Tituly nových položek:**
 
 1. Konec básnického instagramu
-
----
-
-## 🕐 2026-12-02 01:58:45 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 20
-
-**Tituly nových položek:**
-
-1. Útok
-2. Voda pro slony
-3. Zvěrolékař opět v jednom kole
-4. Ve spárech temnoty
-5. Ničeho nelituju
-6. Rebelie ve stínu čarodějnických procesů
-7. Všechny barvy temnoty
-8. Raketa 49
-9. Roboti Ju a Pí
-10. Jak Raeliana přišla do vévodova paláce 5
-11. Motory touhy: O lásce a jiných hrůzách
-12. Tajemství, která skrýváme
-13. V tropickém ráji
-14. Dvojnásobek, nebo nic
-15. Noc, láska a víno
-16. Pán a kocour 8
-17. Magnetická přitažlivost
-18. Řekla vévodovi ne
-19. Unáhlená svatba
-20. Pod vánočním jmelím
-
----
-
-## 🕐 2026-12-02 01:58:42 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 1
-
-**Tituly nových položek:**
-
-1. Udělej to, i když se bojíš
 
 ---
 

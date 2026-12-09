@@ -7,7 +7,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Tue, 08 Dec 2026 18:02:39 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:32:17 +0000</lastBuildDate>
+    <item>
+      <title>Otevřený dopis evropských kulturních časopisů</title>
+      <link>https://www.h7o.cz/clanky/14669-otevreny-dopis-evropskych-kulturnich-casopisu</link>
+      <description>Síť evropských kulturních časopisů Eurozine adresovala českému ministru kultury Oto Klempířovi otevřený dopis týkající se svobody projevu. Dopis přinášíme v plném znění včetně signatářů.</description>
+      <guid isPermaLink="true">https://www.h7o.cz/clanky/14669-otevreny-dopis-evropskych-kulturnich-casopisu</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nový Houellebecq nebude</title>
+      <link>https://www.h7o.cz/clanky/14668-novy-houellebecq-nebude</link>
+      <description>Nový román Michela Houellebecqa se ke čtenářům nedostane. Nakladatelství Flammarion zastavilo jeho vydání, patrně kvůli vyšetřování znásilnění.</description>
+      <guid isPermaLink="true">https://www.h7o.cz/clanky/14668-novy-houellebecq-nebude</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Přenádherně udělané</title>
       <link>https://www.h7o.cz/clanky/14667-prenadherne-udelane</link>
@@ -427,13 +441,6 @@
       <description>Daří se Petru Borkovcovi v jeho nové knize „Malé lodě“ stírat věkové rozdíly mezi čtenáři? V čem se sbírka Lucie Kubalíkové „Horní hranicí lesa“ liší od klasické environmentální poezie? A obstála by kniha Ivana Motýla „Eins Zwei“ i v jiném než undergroundovém nakladatelství?</description>
       <guid isPermaLink="true">https://www.h7o.cz/clanky/14604-cena-literarni-kritiky-na-ostravske-inverzi</guid>
       <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Manuál k Pedru Almodóvarovi</title>
-      <link>https://www.h7o.cz/clanky/14596-manual-k-pedru-almodovarovi</link>
-      <description>Na konci léta vstoupil do kin nový film španělského klasika Pedra Almodóvara. Jak naopak vstoupit do jeho obsáhlé filmografie, poradí nejnovější Manuál ze zářijového čísla časopisu Host.</description>
-      <guid isPermaLink="true">https://www.h7o.cz/clanky/14596-manual-k-pedru-almodovarovi</guid>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,13 +1,5 @@
 [
   {
-    "title": "Manuál k Pedru Almodóvarovi",
-    "url": "https://www.h7o.cz/clanky/14596-manual-k-pedru-almodovarovi",
-    "description": "Na konci léta vstoupil do kin nový film španělského klasika Pedra Almodóvara. Jak naopak vstoupit do jeho obsáhlé filmografie, poradí nejnovější Manuál ze zářijového čísla časopisu Host.",
-    "date": "2026-09-10T00:00:00",
-    "author": "Václav Maxmilián",
-    "category": "sloupek"
-  },
-  {
     "title": "Cena literární kritiky na ostravské Inverzi",
     "url": "https://www.h7o.cz/clanky/14604-cena-literarni-kritiky-na-ostravske-inverzi",
     "description": "Daří se Petru Borkovcovi v jeho nové knize „Malé lodě“ stírat věkové rozdíly mezi čtenáři? V čem se sbírka Lucie Kubalíkové „Horní hranicí lesa“ liší od klasické environmentální poezie? A obstála by kniha Ivana Motýla „Eins Zwei“ i v jiném než undergroundovém nakladatelství?",
@@ -486,5 +478,21 @@
     "date": "2026-12-08T00:00:00",
     "author": "Lubomír Tichý",
     "category": "sloupek"
+  },
+  {
+    "title": "Otevřený dopis evropských kulturních časopisů",
+    "url": "https://www.h7o.cz/clanky/14669-otevreny-dopis-evropskych-kulturnich-casopisu",
+    "description": "Síť evropských kulturních časopisů Eurozine adresovala českému ministru kultury Oto Klempířovi otevřený dopis týkající se svobody projevu. Dopis přinášíme v plném znění včetně signatářů.",
+    "date": "2026-12-09T00:00:00",
+    "author": "",
+    "category": "téma"
+  },
+  {
+    "title": "Nový Houellebecq nebude",
+    "url": "https://www.h7o.cz/clanky/14668-novy-houellebecq-nebude",
+    "description": "Nový román Michela Houellebecqa se ke čtenářům nedostane. Nakladatelství Flammarion zastavilo jeho vydání, patrně kvůli vyšetřování znásilnění.",
+    "date": "2026-12-09T00:00:00",
+    "author": "Zdeněk Staszek",
+    "category": "zprávy"
   }
 ]
