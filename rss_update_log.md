@@ -5,6 +5,52 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-10 22:21:00 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 19
+
+**Tituly nových položek:**
+
+1. Art & Antiques 12/2026 — 1/2027
+2. Ukrývaní aneb Já vás nedám!
+3. Monstrum
+4. Nebyli jsme prodáni
+5. Provinilé matky
+6. Super mluvící kniha. Více než 750 namluvených slov
+7. Pacient č. 136
+8. Akupunktura pro začátečníky
+9. Mojí ambicí je být čarodějnice
+10. Lázár
+11. Wintonovy děti - Trudy Bandler Scaramuzzi
+12. Doteky domova a moudrosti 2
+13. Mýty, báje a pověsti Slavkovského lesa (2. díl)
+14. Město mrtvých
+15. Pastýřská koruna
+16. Svatý Tomáš Akvinský, učitel duchovního života
+17. Noční bistro
+18. Dysgrafie! Nebo ne? Měli byste zájem?
+19. Živé terče
+
+---
+
+## 🕐 2026-12-10 22:20:58 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 1
+
+**Tituly nových položek:**
+
+1. Rozbořte vězeňské zdi! Chcete svobodu — berte ji!
+
+---
+
 ## 🕐 2026-12-09 20:32:19 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -254,53 +300,6 @@ Uchovává záznamy za poslední týden.
 
 1. Debata CLK o prózách 3. čtvrtletí 2026
 2. Ve vlastním čase, vlastním hlasem
-
----
-
-## 🕐 2026-12-03 06:54:29 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 20
-
-**Tituly nových položek:**
-
-1. Mikrobiom a jeho úloha v lidském organismu
-2. Menopauza
-3. Bolesti hlavy v kazuistikách
-4. Monstrum
-5. Souboj velikánů
-6. Milan Škoda: Šampion
-7. BestCELER
-8. 130 let české atletiky
-9. Chlapec z Boskovic
-10. Rok v kočičí diktatuře
-11. Wednesday: Oficiální omalovánky svítící ve tmě
-12. Wednesday: Oficiální kniha samolepek
-13. Sylvester Stallone: Schody (audiokniha na CD)
-14. SpongeBob - Vtípky a memy ze Zátiší Bikin
-15. Hraničářův učeň - První roky - Turnaj na Gorlanu
-16. Ledové království a Ledové království 2
-17. Harry Potter a vězeň z Azkabanu
-18. Hraničářův učeň - První roky - Bitva na Hackhamské pláni
-19. Nejlepší vína České republiky – Průvodce 2026–2027
-20. Japonské hlavolamy s příběhem
-
----
-
-## 🕐 2026-12-03 06:54:28 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 1
-
-**Tituly nových položek:**
-
-1. Konec básnického instagramu
 
 ---
 

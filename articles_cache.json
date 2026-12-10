@@ -1,13 +1,5 @@
 [
   {
-    "title": "Cena literární kritiky na ostravské Inverzi",
-    "url": "https://www.h7o.cz/clanky/14604-cena-literarni-kritiky-na-ostravske-inverzi",
-    "description": "Daří se Petru Borkovcovi v jeho nové knize „Malé lodě“ stírat věkové rozdíly mezi čtenáři? V čem se sbírka Lucie Kubalíkové „Horní hranicí lesa“ liší od klasické environmentální poezie? A obstála by kniha Ivana Motýla „Eins Zwei“ i v jiném než undergroundovém nakladatelství?",
-    "date": "2026-09-11T00:00:00",
-    "author": "",
-    "category": "zprávy"
-  },
-  {
     "title": "Čtení knih jako útočiště před rozhodovací únavou",
     "url": "https://www.h7o.cz/clanky/14605-cteni-knih-jako-utociste-pred-rozhodovaci-unavou",
     "description": "Česká literatura v říjnu tohoto roku zamíří na veletrh do Frankfurtu. V sérii článků věnovaných českému hostování pokračujeme esejí Jana Jindřicha Karáska o tom, že kniha je přirozeným lékem na roztěkanou mysl.",
@@ -494,5 +486,13 @@
     "date": "2026-12-09T00:00:00",
     "author": "Zdeněk Staszek",
     "category": "zprávy"
+  },
+  {
+    "title": "Rozbořte vězeňské zdi! Chcete svobodu — berte ji!",
+    "url": "https://www.h7o.cz/clanky/14670-rozborte-vezenske-zdi-chcete-svobodu-berte-ji",
+    "description": "Tématem listopadového čísla je to, jak se běloruská kultura a literatura obzvlášť naučily od roku 2020 existovat v exilu i ve stísněných domácích podmínkách. Jako bonusový materiál přinášíme rozhovor k inscenaci „Uražení. Bělo(R)usko“ brněnského Studia Marta.",
+    "date": "2026-12-10T00:00:00",
+    "author": "Marko Kacvinský",
+    "category": "rozhovor"
   }
 ]

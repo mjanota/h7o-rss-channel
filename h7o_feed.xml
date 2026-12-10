@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:32:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:20:58 +0000</lastBuildDate>
+    <item>
+      <title>Rozbořte vězeňské zdi! Chcete svobodu — berte ji!</title>
+      <link>https://www.h7o.cz/clanky/14670-rozborte-vezenske-zdi-chcete-svobodu-berte-ji</link>
+      <description>Tématem listopadového čísla je to, jak se běloruská kultura a literatura obzvlášť naučily od roku 2020 existovat v exilu i ve stísněných domácích podmínkách. Jako bonusový materiál přinášíme rozhovor k inscenaci „Uražení. Bělo(R)usko“ brněnského Studia Marta.</description>
+      <guid isPermaLink="true">https://www.h7o.cz/clanky/14670-rozborte-vezenske-zdi-chcete-svobodu-berte-ji</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Otevřený dopis evropských kulturních časopisů</title>
       <link>https://www.h7o.cz/clanky/14669-otevreny-dopis-evropskych-kulturnich-casopisu</link>
@@ -434,13 +441,6 @@
       <description>Česká literatura v říjnu tohoto roku zamíří na veletrh do Frankfurtu. V sérii článků věnovaných českému hostování pokračujeme esejí Jana Jindřicha Karáska o tom, že kniha je přirozeným lékem na roztěkanou mysl.</description>
       <guid isPermaLink="true">https://www.h7o.cz/clanky/14605-cteni-knih-jako-utociste-pred-rozhodovaci-unavou</guid>
       <pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cena literární kritiky na ostravské Inverzi</title>
-      <link>https://www.h7o.cz/clanky/14604-cena-literarni-kritiky-na-ostravske-inverzi</link>
-      <description>Daří se Petru Borkovcovi v jeho nové knize „Malé lodě“ stírat věkové rozdíly mezi čtenáři? V čem se sbírka Lucie Kubalíkové „Horní hranicí lesa“ liší od klasické environmentální poezie? A obstála by kniha Ivana Motýla „Eins Zwei“ i v jiném než undergroundovém nakladatelství?</description>
-      <guid isPermaLink="true">https://www.h7o.cz/clanky/14604-cena-literarni-kritiky-na-ostravske-inverzi</guid>
-      <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
