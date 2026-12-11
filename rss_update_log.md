@@ -5,6 +5,53 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-11 23:12:37 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 20
+
+**Tituly nových položek:**
+
+1. Ztroskotanci
+2. Luštění pro děti - Lidské tělo
+3. Na minutku o mašinkách
+4. Luštění pro děti - Křížem krážem po Evropě
+5. Vše o dinosaurech
+6. Spolu pak v peřinách schováváme pláč
+7. Když ve Fryštáku ukradli oběšence
+8. Vtipy - výběr toho nejlepšího, co život dal
+9. Iveta Fabešová: Signature
+10. Město na Marsu: Zvládneme osídlit vesmír, měli bychom a promysleli jsme to pořádně?
+11. Sto receptů pod sto korun
+12. Můj rok 1967
+13. Bez konce
+14. Baňa, Mela a Prťa
+15. Kimi - Zrození šampiona
+16. Bluey - Přespávačka - Knížka s odklápěcími okénky
+17. Psáno životem
+18. Arnošt Lustig a jeho Dita Saxová
+19. Ve znamení lva a orlice
+20. Horňácké zpívání
+
+---
+
+## 🕐 2026-12-11 23:12:36 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 1
+
+**Tituly nových položek:**
+
+1. Péče je morální dilema
+
+---
+
 ## 🕐 2026-12-10 22:21:00 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -253,53 +300,6 @@ Uchovává záznamy za poslední týden.
 **Status:** ✅ Úspěch
 
 **Nové položky:** 0
-
----
-
-## 🕐 2026-12-04 14:38:45 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 19
-
-**Tituly nových položek:**
-
-1. Nejoblíbenější písničky a říkanky
-2. Pohroma na Novém Zélandu
-3. Pro fanoušky
-4. Britská letadla 1. světové války
-5. Píšu deník o tom, že si píšu deník
-6. Kama sutra  omilovánky
-7. Jiná
-8. Za hranou ticha
-9. Protestant 2026/10
-10. Nikdy neříkej nikdy
-11. Kniha fobií a mánií
-12. Provinilé matky
-13. Fruitisimo -100+ smoothie receptů z barů Fruitisimo
-14. INSIDE
-15. 4 tenoři
-16. Stín větru - limitovaná edice
-17. Ničeho nelituju
-18. Československo nad propastí
-19. Laura a skřítek Kvítek
-
----
-
-## 🕐 2026-12-04 14:38:43 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 2
-
-**Tituly nových položek:**
-
-1. Debata CLK o prózách 3. čtvrtletí 2026
-2. Ve vlastním čase, vlastním hlasem
 
 ---
 

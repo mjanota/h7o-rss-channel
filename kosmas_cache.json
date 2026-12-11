@@ -1,5 +1,189 @@
 [
   {
+    "title": "Ztroskotanci",
+    "url": "https://www.kosmas.cz/knihy/576376/ztroskotanci/",
+    "description": "Ztroskotanci - Eva Veselá",
+    "authors": [
+      "Eva Veselá"
+    ],
+    "date": "2026-12-11T23:12:37.567434+00:00"
+  },
+  {
+    "title": "Luštění pro děti - Lidské tělo",
+    "url": "https://www.kosmas.cz/knihy/576378/lusteni-pro-deti-lidske-telo/",
+    "description": "Luštění pro děti - Lidské tělo",
+    "authors": [],
+    "date": "2026-12-11T23:12:36.567434+00:00"
+  },
+  {
+    "title": "Na minutku o mašinkách",
+    "url": "https://www.kosmas.cz/knihy/576383/na-minutku-o-masinkach/",
+    "description": "Na minutku o mašinkách - Veronika Zajícová",
+    "authors": [
+      "Veronika Zajícová"
+    ],
+    "date": "2026-12-11T23:12:35.567434+00:00"
+  },
+  {
+    "title": "Luštění pro děti - Křížem krážem po Evropě",
+    "url": "https://www.kosmas.cz/knihy/576384/lusteni-pro-deti-krizem-krazem-po-evrope/",
+    "description": "Luštění pro děti - Křížem krážem po Evropě - kolektiv",
+    "authors": [
+      "kolektiv"
+    ],
+    "date": "2026-12-11T23:12:34.567434+00:00"
+  },
+  {
+    "title": "Vše o dinosaurech",
+    "url": "https://www.kosmas.cz/knihy/576387/vse-o-dinosaurech/",
+    "description": "Vše o dinosaurech - Angela Weinhold",
+    "authors": [
+      "Angela Weinhold"
+    ],
+    "date": "2026-12-11T23:12:33.567434+00:00"
+  },
+  {
+    "title": "Spolu pak v peřinách schováváme pláč",
+    "url": "https://www.kosmas.cz/knihy/576848/spolu-pak-v-perinach-schovavame-plac/",
+    "description": "Spolu pak v peřinách schováváme pláč - Viktorie Štědrá",
+    "authors": [
+      "Viktorie Štědrá"
+    ],
+    "date": "2026-12-11T23:12:32.567434+00:00"
+  },
+  {
+    "title": "Když ve Fryštáku ukradli oběšence",
+    "url": "https://www.kosmas.cz/knihy/577061/kdyz-ve-frystaku-ukradli-obesence/",
+    "description": "Když ve Fryštáku ukradli oběšence - Milan Krajča",
+    "authors": [
+      "Milan Krajča"
+    ],
+    "date": "2026-12-11T23:12:31.567434+00:00"
+  },
+  {
+    "title": "Vtipy - výběr toho nejlepšího, co život dal",
+    "url": "https://www.kosmas.cz/knihy/577062/vtipy-vyber-toho-nejlepsiho-co-zivot-dal/",
+    "description": "Vtipy - výběr toho nejlepšího, co život dal - Jiří Tocháček",
+    "authors": [
+      "Jiří Tocháček"
+    ],
+    "date": "2026-12-11T23:12:30.567434+00:00"
+  },
+  {
+    "title": "Iveta Fabešová: Signature",
+    "url": "https://www.kosmas.cz/knihy/575412/iveta-fabesova-signature/",
+    "description": "Iveta Fabešová: Signature - Iveta Fabešová",
+    "authors": [
+      "Iveta Fabešová"
+    ],
+    "date": "2026-12-11T23:12:29.567434+00:00"
+  },
+  {
+    "title": "Město na Marsu: Zvládneme osídlit vesmír, měli bychom a promysleli jsme to pořádně?",
+    "url": "https://www.kosmas.cz/knihy/574133/mesto-na-marsu-zvladneme-osidlit-vesmir-meli-bychom-a-promysleli-jsme-to-poradne/",
+    "description": "Město na Marsu: Zvládneme osídlit vesmír, měli bychom a promysleli jsme to pořádně? - Kelly Weinersmith, Zach Weinersmith",
+    "authors": [
+      "Kelly Weinersmith",
+      "Zach Weinersmith"
+    ],
+    "date": "2026-12-11T23:12:28.567434+00:00"
+  },
+  {
+    "title": "Sto receptů pod sto korun",
+    "url": "https://www.kosmas.cz/knihy/574137/sto-receptu-pod-sto-korun/",
+    "description": "Sto receptů pod sto korun - Magdalena Kader Aghová",
+    "authors": [
+      "Magdalena Kader Aghová"
+    ],
+    "date": "2026-12-11T23:12:27.567434+00:00"
+  },
+  {
+    "title": "Můj rok 1967",
+    "url": "https://www.kosmas.cz/knihy/574609/muj-rok-1967/",
+    "description": "Můj rok 1967 - Jarmila Frejtichová",
+    "authors": [
+      "Jarmila Frejtichová"
+    ],
+    "date": "2026-12-11T23:12:26.567434+00:00"
+  },
+  {
+    "title": "Bez konce",
+    "url": "https://www.kosmas.cz/knihy/573730/bez-konce/",
+    "description": "Bez konce - Neal Shusterman",
+    "authors": [
+      "Neal Shusterman"
+    ],
+    "date": "2026-12-11T23:12:25.567434+00:00"
+  },
+  {
+    "title": "Baňa, Mela a Prťa",
+    "url": "https://www.kosmas.cz/knihy/574121/bana-mela-a-prta/",
+    "description": "Baňa, Mela a Prťa - Petr Geisler, Aňa Geislerová",
+    "authors": [
+      "Petr Geisler",
+      "Aňa Geislerová"
+    ],
+    "date": "2026-12-11T23:12:24.567434+00:00"
+  },
+  {
+    "title": "Kimi - Zrození šampiona",
+    "url": "https://www.kosmas.cz/knihy/576747/kimi-zrozeni-sampiona/",
+    "description": "Kimi - Zrození šampiona - Maurizijo Zoja",
+    "authors": [
+      "Maurizijo Zoja"
+    ],
+    "date": "2026-12-11T23:12:23.567434+00:00"
+  },
+  {
+    "title": "Bluey - Přespávačka - Knížka s odklápěcími okénky",
+    "url": "https://www.kosmas.cz/knihy/576818/bluey-prespavacka-knizka-s-odklapecimi-okenky/",
+    "description": "Bluey - Přespávačka - Knížka s odklápěcími okénky - kolektiv",
+    "authors": [
+      "kolektiv"
+    ],
+    "date": "2026-12-11T23:12:22.567434+00:00"
+  },
+  {
+    "title": "Psáno životem",
+    "url": "https://www.kosmas.cz/knihy/577244/psano-zivotem/",
+    "description": "Psáno životem - Dana Emingerová, Václav Havel, Arnošt Lustig",
+    "authors": [
+      "Dana Emingerová",
+      "Václav Havel",
+      "Arnošt Lustig"
+    ],
+    "date": "2026-12-11T23:12:21.567434+00:00"
+  },
+  {
+    "title": "Arnošt Lustig a jeho Dita Saxová",
+    "url": "https://www.kosmas.cz/knihy/577245/arnost-lustig-a-jeho-dita-saxova/",
+    "description": "Arnošt Lustig a jeho Dita Saxová - Arnošt Lustig, Eva Lustigová",
+    "authors": [
+      "Arnošt Lustig",
+      "Eva Lustigová"
+    ],
+    "date": "2026-12-11T23:12:20.567434+00:00"
+  },
+  {
+    "title": "Ve znamení lva a orlice",
+    "url": "https://www.kosmas.cz/knihy/577403/ve-znameni-lva-a-orlice/",
+    "description": "Ve znamení lva a orlice - Stanislav Bárta, Petr Elbel, Ludmila Luňáková, Ondřej Schmidt",
+    "authors": [
+      "Stanislav Bárta",
+      "Petr Elbel",
+      "Ludmila Luňáková",
+      "Ondřej Schmidt"
+    ],
+    "date": "2026-12-11T23:12:19.567434+00:00"
+  },
+  {
+    "title": "Horňácké zpívání",
+    "url": "https://www.kosmas.cz/knihy/577416/hornacke-zpivani/",
+    "description": "Horňácké zpívání",
+    "authors": [],
+    "date": "2026-12-11T23:12:18.567434+00:00"
+  },
+  {
     "title": "Art & Antiques 12/2026 — 1/2027",
     "url": "https://www.kosmas.cz/knihy/563304/art-antiques-12-2026-1-2027/",
     "description": "Art & Antiques 12/2026 — 1/2027",
@@ -1626,176 +1810,5 @@
       "Oscar Wilde"
     ],
     "date": "2026-11-29T15:24:44.367220+00:00"
-  },
-  {
-    "title": "Strukturované učení",
-    "url": "https://www.kosmas.cz/knihy/571649/strukturovane-uceni/",
-    "description": "Strukturované učení - Věra Čadilová, Zuzana Žampachová",
-    "authors": [
-      "Věra Čadilová",
-      "Zuzana Žampachová"
-    ],
-    "date": "2026-11-29T15:24:43.367220+00:00"
-  },
-  {
-    "title": "Jak na Orffovy nástroje",
-    "url": "https://www.kosmas.cz/knihy/571652/jak-na-orffovy-nastroje/",
-    "description": "Jak na Orffovy nástroje - Jana Jiřičková",
-    "authors": [
-      "Jana Jiřičková"
-    ],
-    "date": "2026-11-29T15:24:42.367220+00:00"
-  },
-  {
-    "title": "Odpor v psychoterapii",
-    "url": "https://www.kosmas.cz/knihy/571653/odpor-v-psychoterapii/",
-    "description": "Odpor v psychoterapii - Thomas Abel",
-    "authors": [
-      "Thomas Abel"
-    ],
-    "date": "2026-11-29T15:24:41.367220+00:00"
-  },
-  {
-    "title": "O dětech, které nechtěly dělat cirkus",
-    "url": "https://www.kosmas.cz/knihy/575796/o-detech-ktere-nechtely-delat-cirkus/",
-    "description": "O dětech, které nechtěly dělat cirkus - Lukáš Jůza",
-    "authors": [
-      "Lukáš Jůza"
-    ],
-    "date": "2026-11-29T15:24:40.367220+00:00"
-  },
-  {
-    "title": "AI pro každého",
-    "url": "https://www.kosmas.cz/knihy/575891/ai-pro-kazdeho/",
-    "description": "AI pro každého - Jaromír Fix",
-    "authors": [
-      "Jaromír Fix"
-    ],
-    "date": "2026-11-29T15:24:39.367220+00:00"
-  },
-  {
-    "title": "Kamarádi na procházce",
-    "url": "https://www.kosmas.cz/knihy/575961/kamaradi-na-prochazce/",
-    "description": "Kamarádi na procházce",
-    "authors": [],
-    "date": "2026-11-29T15:24:38.367220+00:00"
-  },
-  {
-    "title": "Kamarádi v moři",
-    "url": "https://www.kosmas.cz/knihy/575962/kamaradi-v-mori/",
-    "description": "Kamarádi v moři",
-    "authors": [],
-    "date": "2026-11-29T15:24:37.367220+00:00"
-  },
-  {
-    "title": "Trump",
-    "url": "https://www.kosmas.cz/knihy/576031/trump/",
-    "description": "Trump - Andrej Duhan",
-    "authors": [
-      "Andrej Duhan"
-    ],
-    "date": "2026-11-29T15:24:36.367220+00:00"
-  },
-  {
-    "title": "Záhadná zmizení",
-    "url": "https://www.kosmas.cz/knihy/576032/zahadna-zmizeni/",
-    "description": "Záhadná zmizení - Rudolf Červenka",
-    "authors": [
-      "Rudolf Červenka"
-    ],
-    "date": "2026-11-29T15:24:35.367220+00:00"
-  },
-  {
-    "title": "Temná aliance",
-    "url": "https://www.kosmas.cz/knihy/576033/temna-aliance/",
-    "description": "Temná aliance - Rudolf Červenka",
-    "authors": [
-      "Rudolf Červenka"
-    ],
-    "date": "2026-11-29T15:24:34.367220+00:00"
-  },
-  {
-    "title": "Stíny nad raketami",
-    "url": "https://www.kosmas.cz/knihy/576035/stiny-nad-raketami/",
-    "description": "Stíny nad raketami - Rudolf Červenka",
-    "authors": [
-      "Rudolf Červenka"
-    ],
-    "date": "2026-11-29T15:24:33.367220+00:00"
-  },
-  {
-    "title": "Jablonec literární",
-    "url": "https://www.kosmas.cz/knihy/576036/jablonec-literarni/",
-    "description": "Jablonec literární - Jitka Nosková",
-    "authors": [
-      "Jitka Nosková"
-    ],
-    "date": "2026-11-29T15:24:32.367220+00:00"
-  },
-  {
-    "title": "Beton - Syrový otisk modernismu",
-    "url": "https://www.kosmas.cz/knihy/576652/beton-syrovy-otisk-modernismu/",
-    "description": "Beton - Syrový otisk modernismu - Perego Stefano",
-    "authors": [
-      "Perego Stefano"
-    ],
-    "date": "2026-11-28T15:22:19.356737+00:00"
-  },
-  {
-    "title": "Údržba silničního kola",
-    "url": "https://www.kosmas.cz/knihy/576665/udrzba-silnicniho-kola/",
-    "description": "Údržba silničního kola - Zinn Lennard",
-    "authors": [
-      "Zinn Lennard"
-    ],
-    "date": "2026-11-28T15:22:18.356737+00:00"
-  },
-  {
-    "title": "Veselé cestopisy ze zemí čtyř kontinentů",
-    "url": "https://www.kosmas.cz/knihy/576854/vesele-cestopisy-ze-zemi-ctyr-kontinentu/",
-    "description": "Veselé cestopisy ze zemí čtyř kontinentů - Jiří Spilka",
-    "authors": [
-      "Jiří Spilka"
-    ],
-    "date": "2026-11-28T15:22:17.356737+00:00"
-  },
-  {
-    "title": "Procvičování pravopisu pro 8. ročník",
-    "url": "https://www.kosmas.cz/knihy/577065/procvicovani-pravopisu-pro-8.-rocnik/",
-    "description": "Procvičování pravopisu pro 8. ročník",
-    "authors": [],
-    "date": "2026-11-28T15:22:10.356737+00:00"
-  },
-  {
-    "title": "Nová literatura 1 - pracovní sešit",
-    "url": "https://www.kosmas.cz/knihy/577071/nova-literatura-1-pracovni-sesit/",
-    "description": "Nová literatura 1 - pracovní sešit",
-    "authors": [],
-    "date": "2026-11-28T15:22:05.356737+00:00"
-  },
-  {
-    "title": "Hravý zeměpis 8 – pracovní sešit",
-    "url": "https://www.kosmas.cz/knihy/577073/hravy-zemepis-8-pracovni-sesit/",
-    "description": "Hravý zeměpis 8 – pracovní sešit",
-    "authors": [],
-    "date": "2026-11-28T15:22:03.356737+00:00"
-  },
-  {
-    "title": "Čajovna",
-    "url": "https://www.kosmas.cz/knihy/576359/cajovna/",
-    "description": "Čajovna - Radim Hladík",
-    "authors": [
-      "Radim Hladík"
-    ],
-    "date": "2026-11-27T16:29:46.422283+00:00"
-  },
-  {
-    "title": "Krvavý hejtman",
-    "url": "https://www.kosmas.cz/knihy/576454/krvavy-hejtman/",
-    "description": "Krvavý hejtman - Vlastimil Vondruška",
-    "authors": [
-      "Vlastimil Vondruška"
-    ],
-    "date": "2026-11-27T16:29:45.422283+00:00"
   }
 ]
