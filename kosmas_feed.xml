@@ -7,7 +7,84 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Fri, 11 Dec 2026 23:12:37 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 21:56:47 +0000</lastBuildDate>
+    <item>
+      <title>Traktor</title>
+      <link>https://www.kosmas.cz/knihy/576822/traktor/</link>
+      <description>Traktor - Andrea Erne</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576822/traktor/</guid>
+      <pubDate>Sat, 12 Dec 2026 21:56:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sága o mořských pannách 1</title>
+      <link>https://www.kosmas.cz/knihy/577142/saga-o-morskych-pannach-1/</link>
+      <description>Sága o mořských pannách 1 - Rumiko Takahaši</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577142/saga-o-morskych-pannach-1/</guid>
+      <pubDate>Sat, 12 Dec 2026 21:56:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Primarchové</title>
+      <link>https://www.kosmas.cz/knihy/577372/primarchove/</link>
+      <description>Primarchové - Nick Kyme, Graham McNeill, Rob Sanders, Gav Thorpe</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577372/primarchove/</guid>
+      <pubDate>Sat, 12 Dec 2026 21:56:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Všechny cesty, kam jsem vzal rodinu</title>
+      <link>https://www.kosmas.cz/knihy/577485/vsechny-cesty-kam-jsem-vzal-rodinu/</link>
+      <description>Všechny cesty, kam jsem vzal rodinu - Ladislav Zibura</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577485/vsechny-cesty-kam-jsem-vzal-rodinu/</guid>
+      <pubDate>Sat, 12 Dec 2026 21:56:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Záchranářská vozidla</title>
+      <link>https://www.kosmas.cz/knihy/576389/zachranarska-vozidla/</link>
+      <description>Záchranářská vozidla - Andrea Erne</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576389/zachranarska-vozidla/</guid>
+      <pubDate>Sat, 12 Dec 2026 21:56:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Jeřáb</title>
+      <link>https://www.kosmas.cz/knihy/576390/jerab/</link>
+      <description>Jeřáb - Andrea Erne</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576390/jerab/</guid>
+      <pubDate>Sat, 12 Dec 2026 21:56:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>Minecraft - Výzvy k přežití</title>
+      <link>https://www.kosmas.cz/knihy/575432/minecraft-vyzvy-k-preziti/</link>
+      <description>Minecraft - Výzvy k přežití - Tom Stone, kolektiv</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/575432/minecraft-vyzvy-k-preziti/</guid>
+      <pubDate>Sat, 12 Dec 2026 21:56:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nápadníček 3</title>
+      <link>https://www.kosmas.cz/knihy/571647/napadnicek-3/</link>
+      <description>Nápadníček 3 - Marcela Trantinová, kolektiv</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/571647/napadnicek-3/</guid>
+      <pubDate>Sat, 12 Dec 2026 21:56:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pečetní praxe na předbělohorské Moravě</title>
+      <link>https://www.kosmas.cz/knihy/577576/pecetni-praxe-na-predbelohorske-morave/</link>
+      <description>Pečetní praxe na předbělohorské Moravě - Tereza Dlesková</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577576/pecetni-praxe-na-predbelohorske-morave/</guid>
+      <pubDate>Sat, 12 Dec 2026 21:56:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Poslední naživu</title>
+      <link>https://www.kosmas.cz/knihy/577605/posledni-nazivu/</link>
+      <description>Poslední naživu - Helen Phifer</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577605/posledni-nazivu/</guid>
+      <pubDate>Sat, 12 Dec 2026 21:56:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nelítostný lovec</title>
+      <link>https://www.kosmas.cz/knihy/577610/nelitostny-lovec/</link>
+      <description>Nelítostný lovec - Kristen Ciccarelli</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577610/nelitostny-lovec/</guid>
+      <pubDate>Sat, 12 Dec 2026 21:56:28 +0000</pubDate>
+    </item>
     <item>
       <title>Ztroskotanci</title>
       <link>https://www.kosmas.cz/knihy/576376/ztroskotanci/</link>
@@ -630,83 +707,6 @@
       <description>Velká knížka HASIČI - Na cesty - Max Walther</description>
       <guid isPermaLink="true">https://www.kosmas.cz/knihy/577225/velka-knizka-hasici-na-cesty/</guid>
       <pubDate>Mon, 07 Dec 2026 18:59:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Velká knížka ZVÍŘATA - Na cesty</title>
-      <link>https://www.kosmas.cz/knihy/577226/velka-knizka-zvirata-na-cesty/</link>
-      <description>Velká knížka ZVÍŘATA - Na cesty - Stefan Lohr</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577226/velka-knizka-zvirata-na-cesty/</guid>
-      <pubDate>Mon, 07 Dec 2026 18:59:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>Velká knížka DINOSAUŘI - Na cesty</title>
-      <link>https://www.kosmas.cz/knihy/577227/velka-knizka-dinosauri-na-cesty/</link>
-      <description>Velká knížka DINOSAUŘI - Na cesty - Max Walther</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577227/velka-knizka-dinosauri-na-cesty/</guid>
-      <pubDate>Mon, 07 Dec 2026 18:59:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Velká knížka FARMA - Na cesty</title>
-      <link>https://www.kosmas.cz/knihy/577228/velka-knizka-farma-na-cesty/</link>
-      <description>Velká knížka FARMA - Na cesty - Alena Viltová</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577228/velka-knizka-farma-na-cesty/</guid>
-      <pubDate>Mon, 07 Dec 2026 18:59:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>Velká knížka TRAKTORY - Na cesty</title>
-      <link>https://www.kosmas.cz/knihy/577229/velka-knizka-traktory-na-cesty/</link>
-      <description>Velká knížka TRAKTORY - Na cesty - Max Walther</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577229/velka-knizka-traktory-na-cesty/</guid>
-      <pubDate>Mon, 07 Dec 2026 18:59:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mazlíčci - Knížka s pěnovými samolepkami</title>
-      <link>https://www.kosmas.cz/knihy/577230/mazlicci-knizka-s-penovymi-samolepkami/</link>
-      <description>Mazlíčci - Knížka s pěnovými samolepkami</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577230/mazlicci-knizka-s-penovymi-samolepkami/</guid>
-      <pubDate>Mon, 07 Dec 2026 18:59:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>Na zahradě - Knížka s pěnovými samolepkami</title>
-      <link>https://www.kosmas.cz/knihy/577231/na-zahrade-knizka-s-penovymi-samolepkami/</link>
-      <description>Na zahradě - Knížka s pěnovými samolepkami</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577231/na-zahrade-knizka-s-penovymi-samolepkami/</guid>
-      <pubDate>Mon, 07 Dec 2026 18:59:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Doprava - Knížka s pěnovými samolepkami</title>
-      <link>https://www.kosmas.cz/knihy/577232/doprava-knizka-s-penovymi-samolepkami/</link>
-      <description>Doprava - Knížka s pěnovými samolepkami</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577232/doprava-knizka-s-penovymi-samolepkami/</guid>
-      <pubDate>Mon, 07 Dec 2026 18:59:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>V divočině - Knížka s pěnovými samolepkami</title>
-      <link>https://www.kosmas.cz/knihy/577235/v-divocine-knizka-s-penovymi-samolepkami/</link>
-      <description>V divočině - Knížka s pěnovými samolepkami</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577235/v-divocine-knizka-s-penovymi-samolepkami/</guid>
-      <pubDate>Mon, 07 Dec 2026 18:59:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jak dělají ZVÍŘÁTKA NA STATKU</title>
-      <link>https://www.kosmas.cz/knihy/577237/jak-delaji-zviratka-na-statku/</link>
-      <description>Jak dělají ZVÍŘÁTKA NA STATKU - Ema Potužníková</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577237/jak-delaji-zviratka-na-statku/</guid>
-      <pubDate>Mon, 07 Dec 2026 18:59:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jak dělají DOMÁCÍ MAZLÍČCI</title>
-      <link>https://www.kosmas.cz/knihy/577239/jak-delaji-domaci-mazlicci/</link>
-      <description>Jak dělají DOMÁCÍ MAZLÍČCI - Ema Potužníková</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577239/jak-delaji-domaci-mazlicci/</guid>
-      <pubDate>Mon, 07 Dec 2026 18:59:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Válečník 15. století</title>
-      <link>https://www.kosmas.cz/knihy/571343/valecnik-15.-stoleti/</link>
-      <description>Válečník 15. století - Jan Biederman</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/571343/valecnik-15.-stoleti/</guid>
-      <pubDate>Sun, 06 Dec 2026 15:30:26 +0000</pubDate>
     </item>
   </channel>
 </rss>

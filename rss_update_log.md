@@ -5,6 +5,40 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-12 21:56:47 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 11
+
+**Tituly nových položek:**
+
+1. Traktor
+2. Sága o mořských pannách 1
+3. Primarchové
+4. Všechny cesty, kam jsem vzal rodinu
+5. Záchranářská vozidla
+6. Jeřáb
+7. Minecraft - Výzvy k přežití
+8. Nápadníček 3
+9. Pečetní praxe na předbělohorské Moravě
+10. Poslední naživu
+11. Nelítostný lovec
+
+---
+
+## 🕐 2026-12-12 21:56:44 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 0
+
+---
+
 ## 🕐 2026-12-11 23:12:37 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -260,40 +294,6 @@ Uchovává záznamy za poslední týden.
 ---
 
 ## 🕐 2026-12-06 15:30:24 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 0
-
----
-
-## 🕐 2026-12-05 15:28:06 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 11
-
-**Tituly nových položek:**
-
-1. Bílá chodba
-2. Messi legenda
-3. 40 zkušebních otázek z praktické údržby pro žáky autoškol skupin CDE
-4. Jiná
-5. Za očima
-6. Hebrejsko-český česko-hebrejský praktický slovník
-7. Vánoční Amigurumi
-8. Cvičení pro každého
-9. Trash Story
-10. Schrödingerova vačice
-11. Největší bitvy
-
----
-
-## 🕐 2026-12-05 15:28:05 UTC
 
 **Zdroj:** H7O - Časopis Host
 
