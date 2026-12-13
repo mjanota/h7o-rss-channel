@@ -5,6 +5,32 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-13 21:16:12 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 3
+
+**Tituly nových položek:**
+
+1. Dětské osudy z doby poválečné
+2. Host 2026/9
+3. Uni 12/2026
+
+---
+
+## 🕐 2026-12-13 21:16:10 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 0
+
+---
+
 ## 🕐 2026-12-12 21:56:47 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -271,35 +297,6 @@ Uchovává záznamy za poslední týden.
 **Tituly nových položek:**
 
 1. Ten verš z Bible jsem si chtěl vytetovat na srdce
-
----
-
-## 🕐 2026-12-06 15:30:26 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 6
-
-**Tituly nových položek:**
-
-1. Válečník 15. století
-2. Hrníčky po bábě
-3. Asterix a Obelix - Království Núbie
-4. Šmoulové - Pohádky ze šmoulí vesničky
-5. Impulzy k odolnostem, díl I.
-6. Proktologie pro praxi
-
----
-
-## 🕐 2026-12-06 15:30:24 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 0
 
 ---
 

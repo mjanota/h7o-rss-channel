@@ -1,5 +1,28 @@
 [
   {
+    "title": "Dětské osudy z doby poválečné",
+    "url": "https://www.kosmas.cz/knihy/577541/detske-osudy-z-doby-povalecne/",
+    "description": "Dětské osudy z doby poválečné - Olga Fierzová",
+    "authors": [
+      "Olga Fierzová"
+    ],
+    "date": "2026-12-13T21:16:12.481656+00:00"
+  },
+  {
+    "title": "Host 2026/9",
+    "url": "https://www.kosmas.cz/knihy/568657/host-2026-9/",
+    "description": "Host 2026/9",
+    "authors": [],
+    "date": "2026-12-13T21:16:11.481656+00:00"
+  },
+  {
+    "title": "Uni 12/2026",
+    "url": "https://www.kosmas.cz/knihy/575226/uni-12-2026/",
+    "description": "Uni 12/2026",
+    "authors": [],
+    "date": "2026-12-13T21:16:10.481656+00:00"
+  },
+  {
     "title": "Traktor",
     "url": "https://www.kosmas.cz/knihy/576822/traktor/",
     "description": "Traktor - Andrea Erne",
@@ -1779,35 +1802,5 @@
       "Jolana Housnarová"
     ],
     "date": "2026-11-30T18:56:37.925230+00:00"
-  },
-  {
-    "title": "Týna a míček Nezbedníček",
-    "url": "https://www.kosmas.cz/knihy/575205/tyna-a-micek-nezbednicek/",
-    "description": "Týna a míček Nezbedníček - Renata Špačková",
-    "authors": [
-      "Renata Špačková"
-    ],
-    "date": "2026-11-30T18:56:36.925230+00:00"
-  },
-  {
-    "title": "UV aktivní minerály",
-    "url": "https://www.kosmas.cz/knihy/577146/uv-aktivni-mineraly/",
-    "description": "UV aktivní minerály - Petr Bogusch, Lukáš Gubanec, Kamil Sobek, kol.",
-    "authors": [
-      "Petr Bogusch",
-      "Lukáš Gubanec",
-      "Kamil Sobek",
-      "kol."
-    ],
-    "date": "2026-11-30T18:56:35.925230+00:00"
-  },
-  {
-    "title": "Vodní svět a neposedný Kuba",
-    "url": "https://www.kosmas.cz/knihy/577148/vodni-svet-a-neposedny-kuba/",
-    "description": "Vodní svět a neposedný Kuba - Vladimír Dyk",
-    "authors": [
-      "Vladimír Dyk"
-    ],
-    "date": "2026-11-30T18:56:34.925230+00:00"
   }
 ]

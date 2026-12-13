@@ -7,7 +7,28 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Sat, 12 Dec 2026 21:56:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 21:16:12 +0000</lastBuildDate>
+    <item>
+      <title>Dětské osudy z doby poválečné</title>
+      <link>https://www.kosmas.cz/knihy/577541/detske-osudy-z-doby-povalecne/</link>
+      <description>Dětské osudy z doby poválečné - Olga Fierzová</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577541/detske-osudy-z-doby-povalecne/</guid>
+      <pubDate>Sun, 13 Dec 2026 21:16:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Host 2026/9</title>
+      <link>https://www.kosmas.cz/knihy/568657/host-2026-9/</link>
+      <description>Host 2026/9</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/568657/host-2026-9/</guid>
+      <pubDate>Sun, 13 Dec 2026 21:16:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>Uni 12/2026</title>
+      <link>https://www.kosmas.cz/knihy/575226/uni-12-2026/</link>
+      <description>Uni 12/2026</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/575226/uni-12-2026/</guid>
+      <pubDate>Sun, 13 Dec 2026 21:16:10 +0000</pubDate>
+    </item>
     <item>
       <title>Traktor</title>
       <link>https://www.kosmas.cz/knihy/576822/traktor/</link>
@@ -686,27 +707,6 @@
       <description>Dopravní prostředky - Kouzlení s obrázky - Ema Potužníková</description>
       <guid isPermaLink="true">https://www.kosmas.cz/knihy/577222/dopravni-prostredky-kouzleni-s-obrazky/</guid>
       <pubDate>Mon, 07 Dec 2026 18:59:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Zvířátka - Kouzlení s obrázky</title>
-      <link>https://www.kosmas.cz/knihy/577223/zviratka-kouzleni-s-obrazky/</link>
-      <description>Zvířátka - Kouzlení s obrázky - Ema Potužníková</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577223/zviratka-kouzleni-s-obrazky/</guid>
-      <pubDate>Mon, 07 Dec 2026 18:59:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Kouzelné tepláky aneb co je v kapse Elly a Maxe</title>
-      <link>https://www.kosmas.cz/knihy/577224/kouzelne-teplaky-aneb-co-je-v-kapse-elly-a-maxe/</link>
-      <description>Kouzelné tepláky aneb co je v kapse Elly a Maxe - Alžběta Janečková</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577224/kouzelne-teplaky-aneb-co-je-v-kapse-elly-a-maxe/</guid>
-      <pubDate>Mon, 07 Dec 2026 18:59:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Velká knížka HASIČI - Na cesty</title>
-      <link>https://www.kosmas.cz/knihy/577225/velka-knizka-hasici-na-cesty/</link>
-      <description>Velká knížka HASIČI - Na cesty - Max Walther</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577225/velka-knizka-hasici-na-cesty/</guid>
-      <pubDate>Mon, 07 Dec 2026 18:59:51 +0000</pubDate>
     </item>
   </channel>
 </rss>
