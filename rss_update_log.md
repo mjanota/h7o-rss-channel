@@ -5,6 +5,51 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-15 01:19:08 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 18
+
+**Tituly nových položek:**
+
+1. Odvážná Vaiana - Hravá knížka
+2. Stitch - Hravá knížka
+3. Nemohu přestat proklínat 4
+4. Jednoho dne princeznou 9
+5. Jednoho dne princeznou 8
+6. Bachařina
+7. Kalina - Zachránce z Buchenwaldu
+8. Procvičuji si - slovní druhy
+9. Hravá čeština 8 - pracovní sešit
+10. Iohannes Aquensis. Locustarius
+11. Horalova anglická nevěsta
+12. Průvodce světem čokolády
+13. Hravý průvodce vánoční Prahou
+14. Víc než jen korejská kuchařka
+15. Mánie
+16. Disney - 5minutové vánoční pohádky
+17. Disney Princezna - Vaříme s princeznou
+18. Sám doma - Příběh podle filmu
+
+---
+
+## 🕐 2026-12-15 01:19:06 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 1
+
+**Tituly nových položek:**
+
+1. Několik slov k překládání veršů a slok
+
+---
+
 ## 🕐 2026-12-13 21:16:12 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -250,53 +295,6 @@ Uchovává záznamy za poslední týden.
 **Tituly nových položek:**
 
 1. Přenádherně udělané
-
----
-
-## 🕐 2026-12-07 19:00:00 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 20
-
-**Tituly nových položek:**
-
-1. O hněvu
-2. Provincionalistovo přemyšlování o osudu knih
-3. Spidey a jeho úžasní přátelé - První čtení
-4. Crusoeova stopa
-5. Archivní kolekce Barbar Conan 6: Návrat do Asgalunu
-6. Barbar Conan 5: V říši Pána mrazu
-7. Dopravní prostředky - Kouzlení s obrázky
-8. Zvířátka - Kouzlení s obrázky
-9. Kouzelné tepláky aneb co je v kapse Elly a Maxe
-10. Velká knížka HASIČI - Na cesty
-11. Velká knížka ZVÍŘATA - Na cesty
-12. Velká knížka DINOSAUŘI - Na cesty
-13. Velká knížka FARMA - Na cesty
-14. Velká knížka TRAKTORY - Na cesty
-15. Mazlíčci - Knížka s pěnovými samolepkami
-16. Na zahradě - Knížka s pěnovými samolepkami
-17. Doprava - Knížka s pěnovými samolepkami
-18. V divočině - Knížka s pěnovými samolepkami
-19. Jak dělají ZVÍŘÁTKA NA STATKU
-20. Jak dělají DOMÁCÍ MAZLÍČCI
-
----
-
-## 🕐 2026-12-07 18:59:58 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 1
-
-**Tituly nových položek:**
-
-1. Ten verš z Bible jsem si chtěl vytetovat na srdce
 
 ---
 

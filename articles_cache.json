@@ -1,21 +1,5 @@
 [
   {
-    "title": "Země, která roste před očima",
-    "url": "https://www.h7o.cz/clanky/14606-zeme-ktera-roste-pred-ocima",
-    "description": "Sbírka „Stop.Ua“ Natalky Marynčak, jež vyšla v nakladatelství Větrné mlýny, odráží ukrajinskou realitu mezi lety 2005 a 2011. Z dnešního pohledu se problémy, s nimiž se země tehdy potýkala, zdají poněkud malicherné, a její poezie tak nevyvolává skleslost ani deprese. Autorka vystoupí v rámci Noci…",
-    "date": "2026-09-15T00:00:00",
-    "author": "Jiřina Dvořáková",
-    "category": "rozhovor"
-  },
-  {
-    "title": "Knihkupecký terorismus",
-    "url": "https://www.h7o.cz/clanky/14607-knihkupecky-terorismus",
-    "description": "Nezávislí američtí knihkupci varují před politickým násilím ze strany administrativy Donalda Trumpa. Jeho legislativa má kriminalizovat část názorového spektra.",
-    "date": "2026-09-16T00:00:00",
-    "author": "Zdeněk Staszek",
-    "category": "zprávy"
-  },
-  {
     "title": "Praha, hlavní město 20. století",
     "url": "https://www.h7o.cz/clanky/14608-praha-hlavni-mesto-20-stoleti",
     "description": "V létě v Praze proběhl velký kongres zahraničních bohemistů. K rozhovorům, které jsme přinesli v předstihu, přidáváme nyní ten závěrečný, a sice s britsko-kanadským sociologem Derekem Sayerem, známým svými interdisciplinárními přesahy a trilogií o české kultuře.",
@@ -494,5 +478,13 @@
     "date": "2026-12-11T00:00:00",
     "author": "Olga Pavlova",
     "category": "rozhovor"
+  },
+  {
+    "title": "Několik slov k překládání veršů a slok",
+    "url": "https://www.h7o.cz/clanky/14672-nekolik-slov-k-prekladani-versu-a-slok",
+    "description": "Tématem prosincového Hosta je poezie v překladu. Vedle Jana Musila či Vlasty Dufkové, sloupků a ankety jsme o text požádali také Petra Borkovce. „Překládám — a dole v jídelně se hlasitě obědvá. Už dávno bych měl sedět u svého talíře,“ píše.",
+    "date": "2026-12-14T00:00:00",
+    "author": "Petr Borkovec",
+    "category": "sloupek"
   }
 ]
