@@ -5,6 +5,53 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-16 02:09:59 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 20
+
+**Tituly nových položek:**
+
+1. Pohádky z 1. nástupiště
+2. Saevus Corax se zabývá mrtvými
+3. Stavebně technické průzkumy pevností z 30. let 20. století a technická řešení jejich obnovy
+4. Kouzlo ticha
+5. Atlas noční oblohy
+6. Deskové hry. Bylinky, květiny, stromy a keře
+7. Deskové hry pro předškoláky
+8. Logopedické deskové hry
+9. Jak jsme se učili řídit
+10. Spasitel Duny - filmové vydání
+11. Mraky nad Vysočinou
+12. Mrazivé světlo
+13. Kavárna s vůní perníčků
+14. Prvotní hřích
+15. Kulíšek a Bobísek na cestě po Česku
+16. Černá kapradina
+17. Magické pouto
+18. Diagnóza Závislost
+19. Vánoce v srdci Londýna – limitovaná edice
+20. Sběratel knih
+
+---
+
+## 🕐 2026-12-16 02:09:58 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 1
+
+**Tituly nových položek:**
+
+1. Whitman se cítil být součástí andělského řádu
+
+---
+
 ## 🕐 2026-12-15 01:19:08 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -248,53 +295,6 @@ Uchovává záznamy za poslední týden.
 
 1. Otevřený dopis evropských kulturních časopisů
 2. Nový Houellebecq nebude
-
----
-
-## 🕐 2026-12-08 18:02:40 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 20
-
-**Tituly nových položek:**
-
-1. Bacily
-2. Jak vycvičit draka 2 - Začínáme číst: Dračí kamarádi
-3. Zootropolis: Pohádkové čtení
-4. Ráj zbudovaný v pekle
-5. Mácha praktik
-6. Aplikovaná psychologie architektury komplet
-7. Ještě věřím
-8. A Conspiracy of Charming Monsters
-9. Better Than the Movies Deluxe Edition
-10. Deep End
-11. Nexus: A Brief History of Information Networks from the Stone Age to AI
-12. Our Friends at the Convenience Store by the Sea
-13. Rising Thunder
-14. The Cinnamon Bun Book Store
-15. The Fall of the Crowned King
-16. Fires of December
-17. Hobbit
-18. Vow of Deception
-19. Hra na schovávanou
-20. Mušketýři VII: Rozloučení
-
----
-
-## 🕐 2026-12-08 18:02:39 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 1
-
-**Tituly nových položek:**
-
-1. Přenádherně udělané
 
 ---
 

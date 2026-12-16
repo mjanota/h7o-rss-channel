@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Tue, 15 Dec 2026 01:19:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:09:58 +0000</lastBuildDate>
+    <item>
+      <title>Whitman se cítil být součástí andělského řádu</title>
+      <link>https://www.h7o.cz/clanky/14673-whitman-se-citil-byt-soucasti-andelskeho-radu</link>
+      <description>„Namísto překonávání utrpení, jako by šlo o nějakého protivníka, bych se chtěl naučit, jak mu naslouchat dostatečně dlouho na to, aby si mohlo odpočinout,“ říká britský básník Matthew Siegel, jehož sbírka „Pokrevnosti“ vyšla v nakladatelství JT’s v roce 2021 a který na konci léta vystoupil na čtení…</description>
+      <guid isPermaLink="true">https://www.h7o.cz/clanky/14673-whitman-se-citil-byt-soucasti-andelskeho-radu</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Několik slov k překládání veršů a slok</title>
       <link>https://www.h7o.cz/clanky/14672-nekolik-slov-k-prekladani-versu-a-slok</link>
@@ -427,13 +434,6 @@
       <description>Česká literatura v říjnu tohoto roku zamíří na veletrh do Frankfurtu. V sérii článků věnovaných českému hostování pokračujeme textem Jana Jindřicha Karáska o tom, jak literární trh mění algoritmy.</description>
       <guid isPermaLink="true">https://www.h7o.cz/clanky/14609-kdyz-o-osudu-knih-rozhoduji-algoritmy-a-influenceri</guid>
       <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Praha, hlavní město 20. století</title>
-      <link>https://www.h7o.cz/clanky/14608-praha-hlavni-mesto-20-stoleti</link>
-      <description>V létě v Praze proběhl velký kongres zahraničních bohemistů. K rozhovorům, které jsme přinesli v předstihu, přidáváme nyní ten závěrečný, a sice s britsko-kanadským sociologem Derekem Sayerem, známým svými interdisciplinárními přesahy a trilogií o české kultuře.</description>
-      <guid isPermaLink="true">https://www.h7o.cz/clanky/14608-praha-hlavni-mesto-20-stoleti</guid>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
