@@ -5,6 +5,51 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-17 12:47:49 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 18
+
+**Tituly nových položek:**
+
+1. Securitas Imperii 48
+2. Úhory
+3. Květinové hroby
+4. Kráľ samurajov
+5. Jsou tam
+6. AEGIS
+7. Jižní Korea bez filtru
+8. Tajemství a výklad pohádek: Princ Bajaja
+9. Bezejmenná: Havran
+10. Čisté, modré, prázdné nebe
+11. Sedm odstínů temna
+12. Mezi nimi
+13. Svět literárních směrů
+14. Kosti na mysu
+15. Solo Leveling: Deluxe Kasaka Box
+16. Praxe světla
+17. Divoká zelenina
+18. Čistá
+
+---
+
+## 🕐 2026-12-17 12:47:47 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 1
+
+**Tituly nových položek:**
+
+1. Každá městská tkáň se poddá
+
+---
+
 ## 🕐 2026-12-16 16:59:34 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -294,54 +339,6 @@ Uchovává záznamy za poslední týden.
 **Tituly nových položek:**
 
 1. Rozbořte vězeňské zdi! Chcete svobodu — berte ji!
-
----
-
-## 🕐 2026-12-09 20:32:19 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 20
-
-**Tituly nových položek:**
-
-1. V noční tramvaji: Čítanka Václava Havla
-2. Duna: Část druhá
-3. Čajovna
-4. Repl(i)ky ze života
-5. One-Punch Man 20: Jdem na to!
-6. Naušika z Větrného údolí 4
-7. Twisted Wonderland: Příběh ze Savanaclaw 1
-8. Avatar - Legenda o Aangovi: Slib, část třetí
-9. Star Wars: Mandalorian 4
-10. Pokémon 21 (Ruby a Sapphire)
-11. Útesy smrti
-12. Totemové karty – 28 zvířat
-13. Masáž reflexních zón na nohou
-14. Jak jsem se reinkarnoval coby sliz 19
-15. Od Dvojníka k Andělovi
-16. TALION
-17. Labsko-vltavská plavba XXXI. & XXXII.
-18. Na plný koule
-19. Maigret. Zločin na lodi Prozřetelnost
-20. Čenda & spol.
-
----
-
-## 🕐 2026-12-09 20:32:17 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 2
-
-**Tituly nových položek:**
-
-1. Otevřený dopis evropských kulturních časopisů
-2. Nový Houellebecq nebude
 
 ---
 
