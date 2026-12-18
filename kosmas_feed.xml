@@ -7,7 +7,112 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:47:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:26:17 +0000</lastBuildDate>
+    <item>
+      <title>Černý Žleb</title>
+      <link>https://www.kosmas.cz/knihy/577736/cerny-zleb/</link>
+      <description>Černý Žleb - Jakub Drkal</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577736/cerny-zleb/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:26:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>Zakázaná strana světa</title>
+      <link>https://www.kosmas.cz/knihy/577738/zakazana-strana-sveta/</link>
+      <description>Zakázaná strana světa - Edgar Rice Burroughs</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577738/zakazana-strana-sveta/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:26:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kacíři Duny</title>
+      <link>https://www.kosmas.cz/knihy/577785/kaciri-duny/</link>
+      <description>Kacíři Duny - Frank Herbert</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577785/kaciri-duny/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:26:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>V jiné lize</title>
+      <link>https://www.kosmas.cz/knihy/577833/v-jine-lize/</link>
+      <description>V jiné lize - Liz Tomforde</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577833/v-jine-lize/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:26:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Útulek záhad</title>
+      <link>https://www.kosmas.cz/knihy/577850/utulek-zahad/</link>
+      <description>Útulek záhad - Petr Hugo Šlik</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577850/utulek-zahad/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:26:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Modrá laguna</title>
+      <link>https://www.kosmas.cz/knihy/577851/modra-laguna/</link>
+      <description>Modrá laguna - Henry de Vere Stacpoole</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577851/modra-laguna/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:26:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Podezřelý ticho</title>
+      <link>https://www.kosmas.cz/knihy/577856/podezrely-ticho/</link>
+      <description>Podezřelý ticho - Zuzana Bergrová</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577856/podezrely-ticho/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:26:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>Rudý podzim</title>
+      <link>https://www.kosmas.cz/knihy/577859/rudy-podzim/</link>
+      <description>Rudý podzim - Tereza Kadečková</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577859/rudy-podzim/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:26:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>Vražda v Sunset Hall</title>
+      <link>https://www.kosmas.cz/knihy/577860/vrazda-v-sunset-hall/</link>
+      <description>Vražda v Sunset Hall - Leonie Swannová</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577860/vrazda-v-sunset-hall/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:26:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Putování do Svaté země</title>
+      <link>https://www.kosmas.cz/knihy/563646/putovani-do-svate-zeme/</link>
+      <description>Putování do Svaté země - Bernard z Breydenbachu, Jaroslav Svátek</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/563646/putovani-do-svate-zeme/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:26:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>ORBIS PICTUS</title>
+      <link>https://www.kosmas.cz/knihy/576805/orbis-pictus/</link>
+      <description>ORBIS PICTUS - David Böhm, Jiří Franta</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576805/orbis-pictus/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:26:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Proměny</title>
+      <link>https://www.kosmas.cz/knihy/577256/promeny/</link>
+      <description>Proměny - Publius Naso Ovidius</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577256/promeny/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:26:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Medúza</title>
+      <link>https://www.kosmas.cz/knihy/573225/meduza/</link>
+      <description>Medúza - Lars Kepler</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/573225/meduza/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:26:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Colette, dívka z Antverp</title>
+      <link>https://www.kosmas.cz/knihy/577786/colette-divka-z-antverp/</link>
+      <description>Colette, dívka z Antverp - Arnošt Lustig</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577786/colette-divka-z-antverp/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:26:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>Císařské fialky</title>
+      <link>https://www.kosmas.cz/knihy/577787/cisarske-fialky/</link>
+      <description>Císařské fialky - Vladimír Neff</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577787/cisarske-fialky/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:26:03 +0000</pubDate>
+    </item>
     <item>
       <title>Securitas Imperii 48</title>
       <link>https://www.kosmas.cz/knihy/577430/securitas-imperii-48/</link>
@@ -602,111 +707,6 @@
       <description>Jeřáb - Andrea Erne</description>
       <guid isPermaLink="true">https://www.kosmas.cz/knihy/576390/jerab/</guid>
       <pubDate>Sat, 12 Dec 2026 21:56:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Minecraft - Výzvy k přežití</title>
-      <link>https://www.kosmas.cz/knihy/575432/minecraft-vyzvy-k-preziti/</link>
-      <description>Minecraft - Výzvy k přežití - Tom Stone, kolektiv</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/575432/minecraft-vyzvy-k-preziti/</guid>
-      <pubDate>Sat, 12 Dec 2026 21:56:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nápadníček 3</title>
-      <link>https://www.kosmas.cz/knihy/571647/napadnicek-3/</link>
-      <description>Nápadníček 3 - Marcela Trantinová, kolektiv</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/571647/napadnicek-3/</guid>
-      <pubDate>Sat, 12 Dec 2026 21:56:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pečetní praxe na předbělohorské Moravě</title>
-      <link>https://www.kosmas.cz/knihy/577576/pecetni-praxe-na-predbelohorske-morave/</link>
-      <description>Pečetní praxe na předbělohorské Moravě - Tereza Dlesková</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577576/pecetni-praxe-na-predbelohorske-morave/</guid>
-      <pubDate>Sat, 12 Dec 2026 21:56:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Poslední naživu</title>
-      <link>https://www.kosmas.cz/knihy/577605/posledni-nazivu/</link>
-      <description>Poslední naživu - Helen Phifer</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577605/posledni-nazivu/</guid>
-      <pubDate>Sat, 12 Dec 2026 21:56:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nelítostný lovec</title>
-      <link>https://www.kosmas.cz/knihy/577610/nelitostny-lovec/</link>
-      <description>Nelítostný lovec - Kristen Ciccarelli</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577610/nelitostny-lovec/</guid>
-      <pubDate>Sat, 12 Dec 2026 21:56:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ztroskotanci</title>
-      <link>https://www.kosmas.cz/knihy/576376/ztroskotanci/</link>
-      <description>Ztroskotanci - Eva Veselá</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576376/ztroskotanci/</guid>
-      <pubDate>Fri, 11 Dec 2026 23:12:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Luštění pro děti - Lidské tělo</title>
-      <link>https://www.kosmas.cz/knihy/576378/lusteni-pro-deti-lidske-telo/</link>
-      <description>Luštění pro děti - Lidské tělo</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576378/lusteni-pro-deti-lidske-telo/</guid>
-      <pubDate>Fri, 11 Dec 2026 23:12:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Na minutku o mašinkách</title>
-      <link>https://www.kosmas.cz/knihy/576383/na-minutku-o-masinkach/</link>
-      <description>Na minutku o mašinkách - Veronika Zajícová</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576383/na-minutku-o-masinkach/</guid>
-      <pubDate>Fri, 11 Dec 2026 23:12:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>Luštění pro děti - Křížem krážem po Evropě</title>
-      <link>https://www.kosmas.cz/knihy/576384/lusteni-pro-deti-krizem-krazem-po-evrope/</link>
-      <description>Luštění pro děti - Křížem krážem po Evropě - kolektiv</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576384/lusteni-pro-deti-krizem-krazem-po-evrope/</guid>
-      <pubDate>Fri, 11 Dec 2026 23:12:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>Vše o dinosaurech</title>
-      <link>https://www.kosmas.cz/knihy/576387/vse-o-dinosaurech/</link>
-      <description>Vše o dinosaurech - Angela Weinhold</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576387/vse-o-dinosaurech/</guid>
-      <pubDate>Fri, 11 Dec 2026 23:12:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Spolu pak v peřinách schováváme pláč</title>
-      <link>https://www.kosmas.cz/knihy/576848/spolu-pak-v-perinach-schovavame-plac/</link>
-      <description>Spolu pak v peřinách schováváme pláč - Viktorie Štědrá</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576848/spolu-pak-v-perinach-schovavame-plac/</guid>
-      <pubDate>Fri, 11 Dec 2026 23:12:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Když ve Fryštáku ukradli oběšence</title>
-      <link>https://www.kosmas.cz/knihy/577061/kdyz-ve-frystaku-ukradli-obesence/</link>
-      <description>Když ve Fryštáku ukradli oběšence - Milan Krajča</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577061/kdyz-ve-frystaku-ukradli-obesence/</guid>
-      <pubDate>Fri, 11 Dec 2026 23:12:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Vtipy - výběr toho nejlepšího, co život dal</title>
-      <link>https://www.kosmas.cz/knihy/577062/vtipy-vyber-toho-nejlepsiho-co-zivot-dal/</link>
-      <description>Vtipy - výběr toho nejlepšího, co život dal - Jiří Tocháček</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577062/vtipy-vyber-toho-nejlepsiho-co-zivot-dal/</guid>
-      <pubDate>Fri, 11 Dec 2026 23:12:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Iveta Fabešová: Signature</title>
-      <link>https://www.kosmas.cz/knihy/575412/iveta-fabesova-signature/</link>
-      <description>Iveta Fabešová: Signature - Iveta Fabešová</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/575412/iveta-fabesova-signature/</guid>
-      <pubDate>Fri, 11 Dec 2026 23:12:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Město na Marsu: Zvládneme osídlit vesmír, měli bychom a promysleli jsme to pořádně?</title>
-      <link>https://www.kosmas.cz/knihy/574133/mesto-na-marsu-zvladneme-osidlit-vesmir-meli-bychom-a-promysleli-jsme-to-poradne/</link>
-      <description>Město na Marsu: Zvládneme osídlit vesmír, měli bychom a promysleli jsme to pořádně? - Kelly Weinersmith, Zach Weinersmith</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/574133/mesto-na-marsu-zvladneme-osidlit-vesmir-meli-bychom-a-promysleli-jsme-to-poradne/</guid>
-      <pubDate>Fri, 11 Dec 2026 23:12:28 +0000</pubDate>
     </item>
   </channel>
 </rss>

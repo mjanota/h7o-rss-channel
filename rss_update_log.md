@@ -5,6 +5,48 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-18 12:26:17 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 15
+
+**Tituly nových položek:**
+
+1. Černý Žleb
+2. Zakázaná strana světa
+3. Kacíři Duny
+4. V jiné lize
+5. Útulek záhad
+6. Modrá laguna
+7. Podezřelý ticho
+8. Rudý podzim
+9. Vražda v Sunset Hall
+10. Putování do Svaté země
+11. ORBIS PICTUS
+12. Proměny
+13. Medúza
+14. Colette, dívka z Antverp
+15. Císařské fialky
+
+---
+
+## 🕐 2026-12-18 12:26:15 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 1
+
+**Tituly nových položek:**
+
+1. Tohle není anketa. Vánoční tipy 2026
+
+---
+
 ## 🕐 2026-12-17 12:47:49 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -293,52 +335,6 @@ Uchovává záznamy za poslední týden.
 **Tituly nových položek:**
 
 1. Péče je morální dilema
-
----
-
-## 🕐 2026-12-10 22:21:00 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 19
-
-**Tituly nových položek:**
-
-1. Art & Antiques 12/2026 — 1/2027
-2. Ukrývaní aneb Já vás nedám!
-3. Monstrum
-4. Nebyli jsme prodáni
-5. Provinilé matky
-6. Super mluvící kniha. Více než 750 namluvených slov
-7. Pacient č. 136
-8. Akupunktura pro začátečníky
-9. Mojí ambicí je být čarodějnice
-10. Lázár
-11. Wintonovy děti - Trudy Bandler Scaramuzzi
-12. Doteky domova a moudrosti 2
-13. Mýty, báje a pověsti Slavkovského lesa (2. díl)
-14. Město mrtvých
-15. Pastýřská koruna
-16. Svatý Tomáš Akvinský, učitel duchovního života
-17. Noční bistro
-18. Dysgrafie! Nebo ne? Měli byste zájem?
-19. Živé terče
-
----
-
-## 🕐 2026-12-10 22:20:58 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 1
-
-**Tituly nových položek:**
-
-1. Rozbořte vězeňské zdi! Chcete svobodu — berte ji!
 
 ---
 

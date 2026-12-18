@@ -1,5 +1,142 @@
 [
   {
+    "title": "Černý Žleb",
+    "url": "https://www.kosmas.cz/knihy/577736/cerny-zleb/",
+    "description": "Černý Žleb - Jakub Drkal",
+    "authors": [
+      "Jakub Drkal"
+    ],
+    "date": "2026-12-18T12:26:17.147752+00:00"
+  },
+  {
+    "title": "Zakázaná strana světa",
+    "url": "https://www.kosmas.cz/knihy/577738/zakazana-strana-sveta/",
+    "description": "Zakázaná strana světa - Edgar Rice Burroughs",
+    "authors": [
+      "Edgar Rice Burroughs"
+    ],
+    "date": "2026-12-18T12:26:16.147752+00:00"
+  },
+  {
+    "title": "Kacíři Duny",
+    "url": "https://www.kosmas.cz/knihy/577785/kaciri-duny/",
+    "description": "Kacíři Duny - Frank Herbert",
+    "authors": [
+      "Frank Herbert"
+    ],
+    "date": "2026-12-18T12:26:15.147752+00:00"
+  },
+  {
+    "title": "V jiné lize",
+    "url": "https://www.kosmas.cz/knihy/577833/v-jine-lize/",
+    "description": "V jiné lize - Liz Tomforde",
+    "authors": [
+      "Liz Tomforde"
+    ],
+    "date": "2026-12-18T12:26:14.147752+00:00"
+  },
+  {
+    "title": "Útulek záhad",
+    "url": "https://www.kosmas.cz/knihy/577850/utulek-zahad/",
+    "description": "Útulek záhad - Petr Hugo Šlik",
+    "authors": [
+      "Petr Hugo Šlik"
+    ],
+    "date": "2026-12-18T12:26:13.147752+00:00"
+  },
+  {
+    "title": "Modrá laguna",
+    "url": "https://www.kosmas.cz/knihy/577851/modra-laguna/",
+    "description": "Modrá laguna - Henry de Vere Stacpoole",
+    "authors": [
+      "Henry de Vere Stacpoole"
+    ],
+    "date": "2026-12-18T12:26:12.147752+00:00"
+  },
+  {
+    "title": "Podezřelý ticho",
+    "url": "https://www.kosmas.cz/knihy/577856/podezrely-ticho/",
+    "description": "Podezřelý ticho - Zuzana Bergrová",
+    "authors": [
+      "Zuzana Bergrová"
+    ],
+    "date": "2026-12-18T12:26:11.147752+00:00"
+  },
+  {
+    "title": "Rudý podzim",
+    "url": "https://www.kosmas.cz/knihy/577859/rudy-podzim/",
+    "description": "Rudý podzim - Tereza Kadečková",
+    "authors": [
+      "Tereza Kadečková"
+    ],
+    "date": "2026-12-18T12:26:10.147752+00:00"
+  },
+  {
+    "title": "Vražda v Sunset Hall",
+    "url": "https://www.kosmas.cz/knihy/577860/vrazda-v-sunset-hall/",
+    "description": "Vražda v Sunset Hall - Leonie Swannová",
+    "authors": [
+      "Leonie Swannová"
+    ],
+    "date": "2026-12-18T12:26:09.147752+00:00"
+  },
+  {
+    "title": "Putování do Svaté země",
+    "url": "https://www.kosmas.cz/knihy/563646/putovani-do-svate-zeme/",
+    "description": "Putování do Svaté země - Bernard z Breydenbachu, Jaroslav Svátek",
+    "authors": [
+      "Bernard z Breydenbachu",
+      "Jaroslav Svátek"
+    ],
+    "date": "2026-12-18T12:26:08.147752+00:00"
+  },
+  {
+    "title": "ORBIS PICTUS",
+    "url": "https://www.kosmas.cz/knihy/576805/orbis-pictus/",
+    "description": "ORBIS PICTUS - David Böhm, Jiří Franta",
+    "authors": [
+      "David Böhm",
+      "Jiří Franta"
+    ],
+    "date": "2026-12-18T12:26:07.147752+00:00"
+  },
+  {
+    "title": "Proměny",
+    "url": "https://www.kosmas.cz/knihy/577256/promeny/",
+    "description": "Proměny - Publius Naso Ovidius",
+    "authors": [
+      "Publius Naso Ovidius"
+    ],
+    "date": "2026-12-18T12:26:06.147752+00:00"
+  },
+  {
+    "title": "Medúza",
+    "url": "https://www.kosmas.cz/knihy/573225/meduza/",
+    "description": "Medúza - Lars Kepler",
+    "authors": [
+      "Lars Kepler"
+    ],
+    "date": "2026-12-18T12:26:05.147752+00:00"
+  },
+  {
+    "title": "Colette, dívka z Antverp",
+    "url": "https://www.kosmas.cz/knihy/577786/colette-divka-z-antverp/",
+    "description": "Colette, dívka z Antverp - Arnošt Lustig",
+    "authors": [
+      "Arnošt Lustig"
+    ],
+    "date": "2026-12-18T12:26:04.147752+00:00"
+  },
+  {
+    "title": "Císařské fialky",
+    "url": "https://www.kosmas.cz/knihy/577787/cisarske-fialky/",
+    "description": "Císařské fialky - Vladimír Neff",
+    "authors": [
+      "Vladimír Neff"
+    ],
+    "date": "2026-12-18T12:26:03.147752+00:00"
+  },
+  {
     "title": "Securitas Imperii 48",
     "url": "https://www.kosmas.cz/knihy/577430/securitas-imperii-48/",
     "description": "Securitas Imperii 48",
@@ -1660,137 +1797,5 @@
     "description": "Na zahradě - Knížka s pěnovými samolepkami",
     "authors": [],
     "date": "2026-12-07T18:59:45.607324+00:00"
-  },
-  {
-    "title": "Doprava - Knížka s pěnovými samolepkami",
-    "url": "https://www.kosmas.cz/knihy/577232/doprava-knizka-s-penovymi-samolepkami/",
-    "description": "Doprava - Knížka s pěnovými samolepkami",
-    "authors": [],
-    "date": "2026-12-07T18:59:44.607324+00:00"
-  },
-  {
-    "title": "V divočině - Knížka s pěnovými samolepkami",
-    "url": "https://www.kosmas.cz/knihy/577235/v-divocine-knizka-s-penovymi-samolepkami/",
-    "description": "V divočině - Knížka s pěnovými samolepkami",
-    "authors": [],
-    "date": "2026-12-07T18:59:43.607324+00:00"
-  },
-  {
-    "title": "Jak dělají ZVÍŘÁTKA NA STATKU",
-    "url": "https://www.kosmas.cz/knihy/577237/jak-delaji-zviratka-na-statku/",
-    "description": "Jak dělají ZVÍŘÁTKA NA STATKU - Ema Potužníková",
-    "authors": [
-      "Ema Potužníková"
-    ],
-    "date": "2026-12-07T18:59:42.607324+00:00"
-  },
-  {
-    "title": "Jak dělají DOMÁCÍ MAZLÍČCI",
-    "url": "https://www.kosmas.cz/knihy/577239/jak-delaji-domaci-mazlicci/",
-    "description": "Jak dělají DOMÁCÍ MAZLÍČCI - Ema Potužníková",
-    "authors": [
-      "Ema Potužníková"
-    ],
-    "date": "2026-12-07T18:59:41.607324+00:00"
-  },
-  {
-    "title": "Válečník 15. století",
-    "url": "https://www.kosmas.cz/knihy/571343/valecnik-15.-stoleti/",
-    "description": "Válečník 15. století - Jan Biederman",
-    "authors": [
-      "Jan Biederman"
-    ],
-    "date": "2026-12-06T15:30:26.755295+00:00"
-  },
-  {
-    "title": "Hrníčky po bábě",
-    "url": "https://www.kosmas.cz/knihy/576184/hrnicky-po-babe/",
-    "description": "Hrníčky po bábě - Renata Berkyová",
-    "authors": [
-      "Renata Berkyová"
-    ],
-    "date": "2026-12-06T15:30:23.755295+00:00"
-  },
-  {
-    "title": "Asterix a Obelix - Království Núbie",
-    "url": "https://www.kosmas.cz/knihy/576191/asterix-a-obelix-kralovstvi-nubie/",
-    "description": "Asterix a Obelix - Království Núbie - kolektiv",
-    "authors": [
-      "kolektiv"
-    ],
-    "date": "2026-12-06T15:30:20.755295+00:00"
-  },
-  {
-    "title": "Šmoulové - Pohádky ze šmoulí vesničky",
-    "url": "https://www.kosmas.cz/knihy/576200/smoulove-pohadky-ze-smouli-vesnicky/",
-    "description": "Šmoulové - Pohádky ze šmoulí vesničky - kolektiv",
-    "authors": [
-      "kolektiv"
-    ],
-    "date": "2026-12-06T15:30:19.755295+00:00"
-  },
-  {
-    "title": "Impulzy k odolnostem, díl I.",
-    "url": "https://www.kosmas.cz/knihy/576207/impulzy-k-odolnostem-dil-i/",
-    "description": "Impulzy k odolnostem, díl I. - Milan Jirsák",
-    "authors": [
-      "Milan Jirsák"
-    ],
-    "date": "2026-12-06T15:30:18.755295+00:00"
-  },
-  {
-    "title": "Proktologie pro praxi",
-    "url": "https://www.kosmas.cz/knihy/576302/proktologie-pro-praxi/",
-    "description": "Proktologie pro praxi - Julius Örhalmi, kolektiv",
-    "authors": [
-      "Julius Örhalmi",
-      "kolektiv"
-    ],
-    "date": "2026-12-06T15:30:17.755295+00:00"
-  },
-  {
-    "title": "Bílá chodba",
-    "url": "https://www.kosmas.cz/knihy/576469/bila-chodba/",
-    "description": "Bílá chodba - Vladislav Chodasevič",
-    "authors": [
-      "Vladislav Chodasevič"
-    ],
-    "date": "2026-12-05T15:28:06.950491+00:00"
-  },
-  {
-    "title": "Messi legenda",
-    "url": "https://www.kosmas.cz/knihy/576480/messi-legenda/",
-    "description": "Messi legenda - Luciano Wernicke",
-    "authors": [
-      "Luciano Wernicke"
-    ],
-    "date": "2026-12-05T15:28:05.950491+00:00"
-  },
-  {
-    "title": "40 zkušebních otázek z praktické údržby pro žáky autoškol skupin CDE",
-    "url": "https://www.kosmas.cz/knihy/576657/40-zkusebnich-otazek-z-prakticke-udrzby-pro-zaky-autoskol-skupin-cde/",
-    "description": "40 zkušebních otázek z praktické údržby pro žáky autoškol skupin CDE - Asociace autoškol ČR",
-    "authors": [
-      "Asociace autoškol ČR"
-    ],
-    "date": "2026-12-05T15:28:03.950491+00:00"
-  },
-  {
-    "title": "Jiná",
-    "url": "https://www.kosmas.cz/knihy/576785/jina/",
-    "description": "Jiná - Barbora Dalekorejová",
-    "authors": [
-      "Barbora Dalekorejová"
-    ],
-    "date": "2026-12-05T15:28:01.950491+00:00"
-  },
-  {
-    "title": "Za očima",
-    "url": "https://www.kosmas.cz/knihy/576843/za-ocima/",
-    "description": "Za očima - Lucie Sára Havlíčková",
-    "authors": [
-      "Lucie Sára Havlíčková"
-    ],
-    "date": "2026-12-05T15:28:00.950491+00:00"
   }
 ]
