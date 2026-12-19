@@ -1,5 +1,79 @@
 [
   {
+    "title": "Děs",
+    "url": "https://www.kosmas.cz/knihy/577832/des/",
+    "description": "Děs - Robert Bryndza",
+    "authors": [
+      "Robert Bryndza"
+    ],
+    "date": "2026-12-19T11:49:18.231356+00:00"
+  },
+  {
+    "title": "Last",
+    "url": "https://www.kosmas.cz/knihy/576291/last/",
+    "description": "Last - Ozzy Osbourne",
+    "authors": [
+      "Ozzy Osbourne"
+    ],
+    "date": "2026-12-19T11:49:17.231356+00:00"
+  },
+  {
+    "title": "Praktická příručka intenzivní medicíny",
+    "url": "https://www.kosmas.cz/knihy/576297/prakticka-prirucka-intenzivni-mediciny/",
+    "description": "Praktická příručka intenzivní medicíny - Ivana Argayová, Ľudmila Miženková, Alojz Písečný",
+    "authors": [
+      "Ivana Argayová",
+      "Ľudmila Miženková",
+      "Alojz Písečný"
+    ],
+    "date": "2026-12-19T11:49:16.231356+00:00"
+  },
+  {
+    "title": "Stařec a moře",
+    "url": "https://www.kosmas.cz/knihy/566879/starec-a-more/",
+    "description": "Stařec a moře - Ernest Hemingway",
+    "authors": [
+      "Ernest Hemingway"
+    ],
+    "date": "2026-12-19T11:49:15.231356+00:00"
+  },
+  {
+    "title": "Debaty bez cenzury 6",
+    "url": "https://www.kosmas.cz/knihy/577769/debaty-bez-cenzury-6/",
+    "description": "Debaty bez cenzury 6 - Petra Hátlová, Štěpán Svačina, Roman Šmucler",
+    "authors": [
+      "Petra Hátlová",
+      "Štěpán Svačina",
+      "Roman Šmucler"
+    ],
+    "date": "2026-12-19T11:49:13.231356+00:00"
+  },
+  {
+    "title": "100 českých léčivých rostlin",
+    "url": "https://www.kosmas.cz/knihy/577866/100-ceskych-lecivych-rostlin/",
+    "description": "100 českých léčivých rostlin - František Hermann",
+    "authors": [
+      "František Hermann"
+    ],
+    "date": "2026-12-19T11:49:02.231356+00:00"
+  },
+  {
+    "title": "Sherlock Holmes: Zapomenutá vražda",
+    "url": "https://www.kosmas.cz/knihy/577868/sherlock-holmes-zapomenuta-vrazda/",
+    "description": "Sherlock Holmes: Zapomenutá vražda - René Rony",
+    "authors": [
+      "René Rony"
+    ],
+    "date": "2026-12-19T11:49:01.231356+00:00"
+  },
+  {
+    "title": "Kontexty 6/2026",
+    "url": "https://www.kosmas.cz/knihy/577872/kontexty-6-2026/",
+    "description": "Kontexty 6/2026",
+    "authors": [],
+    "date": "2026-12-19T11:48:59.231356+00:00"
+  },
+  {
     "title": "Černý Žleb",
     "url": "https://www.kosmas.cz/knihy/577736/cerny-zleb/",
     "description": "Černý Žleb - Jakub Drkal",
@@ -1729,73 +1803,5 @@
       "Ema Potužníková"
     ],
     "date": "2026-12-07T18:59:53.607324+00:00"
-  },
-  {
-    "title": "Kouzelné tepláky aneb co je v kapse Elly a Maxe",
-    "url": "https://www.kosmas.cz/knihy/577224/kouzelne-teplaky-aneb-co-je-v-kapse-elly-a-maxe/",
-    "description": "Kouzelné tepláky aneb co je v kapse Elly a Maxe - Alžběta Janečková",
-    "authors": [
-      "Alžběta Janečková"
-    ],
-    "date": "2026-12-07T18:59:52.607324+00:00"
-  },
-  {
-    "title": "Velká knížka HASIČI - Na cesty",
-    "url": "https://www.kosmas.cz/knihy/577225/velka-knizka-hasici-na-cesty/",
-    "description": "Velká knížka HASIČI - Na cesty - Max Walther",
-    "authors": [
-      "Max Walther"
-    ],
-    "date": "2026-12-07T18:59:51.607324+00:00"
-  },
-  {
-    "title": "Velká knížka ZVÍŘATA - Na cesty",
-    "url": "https://www.kosmas.cz/knihy/577226/velka-knizka-zvirata-na-cesty/",
-    "description": "Velká knížka ZVÍŘATA - Na cesty - Stefan Lohr",
-    "authors": [
-      "Stefan Lohr"
-    ],
-    "date": "2026-12-07T18:59:50.607324+00:00"
-  },
-  {
-    "title": "Velká knížka DINOSAUŘI - Na cesty",
-    "url": "https://www.kosmas.cz/knihy/577227/velka-knizka-dinosauri-na-cesty/",
-    "description": "Velká knížka DINOSAUŘI - Na cesty - Max Walther",
-    "authors": [
-      "Max Walther"
-    ],
-    "date": "2026-12-07T18:59:49.607324+00:00"
-  },
-  {
-    "title": "Velká knížka FARMA - Na cesty",
-    "url": "https://www.kosmas.cz/knihy/577228/velka-knizka-farma-na-cesty/",
-    "description": "Velká knížka FARMA - Na cesty - Alena Viltová",
-    "authors": [
-      "Alena Viltová"
-    ],
-    "date": "2026-12-07T18:59:48.607324+00:00"
-  },
-  {
-    "title": "Velká knížka TRAKTORY - Na cesty",
-    "url": "https://www.kosmas.cz/knihy/577229/velka-knizka-traktory-na-cesty/",
-    "description": "Velká knížka TRAKTORY - Na cesty - Max Walther",
-    "authors": [
-      "Max Walther"
-    ],
-    "date": "2026-12-07T18:59:47.607324+00:00"
-  },
-  {
-    "title": "Mazlíčci - Knížka s pěnovými samolepkami",
-    "url": "https://www.kosmas.cz/knihy/577230/mazlicci-knizka-s-penovymi-samolepkami/",
-    "description": "Mazlíčci - Knížka s pěnovými samolepkami",
-    "authors": [],
-    "date": "2026-12-07T18:59:46.607324+00:00"
-  },
-  {
-    "title": "Na zahradě - Knížka s pěnovými samolepkami",
-    "url": "https://www.kosmas.cz/knihy/577231/na-zahrade-knizka-s-penovymi-samolepkami/",
-    "description": "Na zahradě - Knížka s pěnovými samolepkami",
-    "authors": [],
-    "date": "2026-12-07T18:59:45.607324+00:00"
   }
 ]

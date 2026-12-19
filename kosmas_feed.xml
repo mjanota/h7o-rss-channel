@@ -7,7 +7,63 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:26:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:49:18 +0000</lastBuildDate>
+    <item>
+      <title>Děs</title>
+      <link>https://www.kosmas.cz/knihy/577832/des/</link>
+      <description>Děs - Robert Bryndza</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577832/des/</guid>
+      <pubDate>Sat, 19 Dec 2026 11:49:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Last</title>
+      <link>https://www.kosmas.cz/knihy/576291/last/</link>
+      <description>Last - Ozzy Osbourne</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576291/last/</guid>
+      <pubDate>Sat, 19 Dec 2026 11:49:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>Praktická příručka intenzivní medicíny</title>
+      <link>https://www.kosmas.cz/knihy/576297/prakticka-prirucka-intenzivni-mediciny/</link>
+      <description>Praktická příručka intenzivní medicíny - Ivana Argayová, Ľudmila Miženková, Alojz Písečný</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576297/prakticka-prirucka-intenzivni-mediciny/</guid>
+      <pubDate>Sat, 19 Dec 2026 11:49:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>Stařec a moře</title>
+      <link>https://www.kosmas.cz/knihy/566879/starec-a-more/</link>
+      <description>Stařec a moře - Ernest Hemingway</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/566879/starec-a-more/</guid>
+      <pubDate>Sat, 19 Dec 2026 11:49:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Debaty bez cenzury 6</title>
+      <link>https://www.kosmas.cz/knihy/577769/debaty-bez-cenzury-6/</link>
+      <description>Debaty bez cenzury 6 - Petra Hátlová, Štěpán Svačina, Roman Šmucler</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577769/debaty-bez-cenzury-6/</guid>
+      <pubDate>Sat, 19 Dec 2026 11:49:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>100 českých léčivých rostlin</title>
+      <link>https://www.kosmas.cz/knihy/577866/100-ceskych-lecivych-rostlin/</link>
+      <description>100 českých léčivých rostlin - František Hermann</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577866/100-ceskych-lecivych-rostlin/</guid>
+      <pubDate>Sat, 19 Dec 2026 11:49:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sherlock Holmes: Zapomenutá vražda</title>
+      <link>https://www.kosmas.cz/knihy/577868/sherlock-holmes-zapomenuta-vrazda/</link>
+      <description>Sherlock Holmes: Zapomenutá vražda - René Rony</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577868/sherlock-holmes-zapomenuta-vrazda/</guid>
+      <pubDate>Sat, 19 Dec 2026 11:49:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kontexty 6/2026</title>
+      <link>https://www.kosmas.cz/knihy/577872/kontexty-6-2026/</link>
+      <description>Kontexty 6/2026</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577872/kontexty-6-2026/</guid>
+      <pubDate>Sat, 19 Dec 2026 11:48:59 +0000</pubDate>
+    </item>
     <item>
       <title>Černý Žleb</title>
       <link>https://www.kosmas.cz/knihy/577736/cerny-zleb/</link>
@@ -651,62 +707,6 @@
       <description>Dětské osudy z doby poválečné - Olga Fierzová</description>
       <guid isPermaLink="true">https://www.kosmas.cz/knihy/577541/detske-osudy-z-doby-povalecne/</guid>
       <pubDate>Sun, 13 Dec 2026 21:16:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Host 2026/9</title>
-      <link>https://www.kosmas.cz/knihy/568657/host-2026-9/</link>
-      <description>Host 2026/9</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/568657/host-2026-9/</guid>
-      <pubDate>Sun, 13 Dec 2026 21:16:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Uni 12/2026</title>
-      <link>https://www.kosmas.cz/knihy/575226/uni-12-2026/</link>
-      <description>Uni 12/2026</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/575226/uni-12-2026/</guid>
-      <pubDate>Sun, 13 Dec 2026 21:16:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>Traktor</title>
-      <link>https://www.kosmas.cz/knihy/576822/traktor/</link>
-      <description>Traktor - Andrea Erne</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576822/traktor/</guid>
-      <pubDate>Sat, 12 Dec 2026 21:56:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sága o mořských pannách 1</title>
-      <link>https://www.kosmas.cz/knihy/577142/saga-o-morskych-pannach-1/</link>
-      <description>Sága o mořských pannách 1 - Rumiko Takahaši</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577142/saga-o-morskych-pannach-1/</guid>
-      <pubDate>Sat, 12 Dec 2026 21:56:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>Primarchové</title>
-      <link>https://www.kosmas.cz/knihy/577372/primarchove/</link>
-      <description>Primarchové - Nick Kyme, Graham McNeill, Rob Sanders, Gav Thorpe</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577372/primarchove/</guid>
-      <pubDate>Sat, 12 Dec 2026 21:56:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Všechny cesty, kam jsem vzal rodinu</title>
-      <link>https://www.kosmas.cz/knihy/577485/vsechny-cesty-kam-jsem-vzal-rodinu/</link>
-      <description>Všechny cesty, kam jsem vzal rodinu - Ladislav Zibura</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577485/vsechny-cesty-kam-jsem-vzal-rodinu/</guid>
-      <pubDate>Sat, 12 Dec 2026 21:56:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Záchranářská vozidla</title>
-      <link>https://www.kosmas.cz/knihy/576389/zachranarska-vozidla/</link>
-      <description>Záchranářská vozidla - Andrea Erne</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576389/zachranarska-vozidla/</guid>
-      <pubDate>Sat, 12 Dec 2026 21:56:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jeřáb</title>
-      <link>https://www.kosmas.cz/knihy/576390/jerab/</link>
-      <description>Jeřáb - Andrea Erne</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576390/jerab/</guid>
-      <pubDate>Sat, 12 Dec 2026 21:56:42 +0000</pubDate>
     </item>
   </channel>
 </rss>

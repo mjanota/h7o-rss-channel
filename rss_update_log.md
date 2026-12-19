@@ -5,6 +5,37 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-19 11:49:18 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 8
+
+**Tituly nových položek:**
+
+1. Děs
+2. Last
+3. Praktická příručka intenzivní medicíny
+4. Stařec a moře
+5. Debaty bez cenzury 6
+6. 100 českých léčivých rostlin
+7. Sherlock Holmes: Zapomenutá vražda
+8. Kontexty 6/2026
+
+---
+
+## 🕐 2026-12-19 11:49:16 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 0
+
+---
+
 ## 🕐 2026-12-18 12:26:17 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -288,53 +319,6 @@ Uchovává záznamy za poslední týden.
 **Status:** ✅ Úspěch
 
 **Nové položky:** 0
-
----
-
-## 🕐 2026-12-11 23:12:37 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 20
-
-**Tituly nových položek:**
-
-1. Ztroskotanci
-2. Luštění pro děti - Lidské tělo
-3. Na minutku o mašinkách
-4. Luštění pro děti - Křížem krážem po Evropě
-5. Vše o dinosaurech
-6. Spolu pak v peřinách schováváme pláč
-7. Když ve Fryštáku ukradli oběšence
-8. Vtipy - výběr toho nejlepšího, co život dal
-9. Iveta Fabešová: Signature
-10. Město na Marsu: Zvládneme osídlit vesmír, měli bychom a promysleli jsme to pořádně?
-11. Sto receptů pod sto korun
-12. Můj rok 1967
-13. Bez konce
-14. Baňa, Mela a Prťa
-15. Kimi - Zrození šampiona
-16. Bluey - Přespávačka - Knížka s odklápěcími okénky
-17. Psáno životem
-18. Arnošt Lustig a jeho Dita Saxová
-19. Ve znamení lva a orlice
-20. Horňácké zpívání
-
----
-
-## 🕐 2026-12-11 23:12:36 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 1
-
-**Tituly nových položek:**
-
-1. Péče je morální dilema
 
 ---
 
