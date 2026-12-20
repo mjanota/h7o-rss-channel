@@ -1,5 +1,50 @@
 [
   {
+    "title": "Hrbáč",
+    "url": "https://www.kosmas.cz/knihy/572964/hrbac/",
+    "description": "Hrbáč - Paul Féval",
+    "authors": [
+      "Paul Féval"
+    ],
+    "date": "2026-12-20T11:55:41.749242+00:00"
+  },
+  {
+    "title": "Nejvyšší nabídka",
+    "url": "https://www.kosmas.cz/knihy/572998/nejvyssi-nabidka/",
+    "description": "Nejvyšší nabídka - Sara Cate",
+    "authors": [
+      "Sara Cate"
+    ],
+    "date": "2026-12-20T11:55:40.749242+00:00"
+  },
+  {
+    "title": "Medový stát",
+    "url": "https://www.kosmas.cz/knihy/573000/medovy-stat/",
+    "description": "Medový stát - Hanni Münzer",
+    "authors": [
+      "Hanni Münzer"
+    ],
+    "date": "2026-12-20T11:55:39.749242+00:00"
+  },
+  {
+    "title": "Železný květ",
+    "url": "https://www.kosmas.cz/knihy/573004/zelezny-kvet/",
+    "description": "Železný květ - Frida Skybäck",
+    "authors": [
+      "Frida Skybäck"
+    ],
+    "date": "2026-12-20T11:55:38.749242+00:00"
+  },
+  {
+    "title": "Druhá vlast",
+    "url": "https://www.kosmas.cz/knihy/573014/druha-vlast/",
+    "description": "Druhá vlast - Jules Verne",
+    "authors": [
+      "Jules Verne"
+    ],
+    "date": "2026-12-20T11:55:37.749242+00:00"
+  },
+  {
     "title": "Děs",
     "url": "https://www.kosmas.cz/knihy/577832/des/",
     "description": "Děs - Robert Bryndza",
@@ -1758,50 +1803,5 @@
       "kolektiv"
     ],
     "date": "2026-12-07T18:59:58.607324+00:00"
-  },
-  {
-    "title": "Crusoeova stopa",
-    "url": "https://www.kosmas.cz/knihy/576903/crusoeova-stopa/",
-    "description": "Crusoeova stopa - Patrick Chamoiseau",
-    "authors": [
-      "Patrick Chamoiseau"
-    ],
-    "date": "2026-12-07T18:59:57.607324+00:00"
-  },
-  {
-    "title": "Archivní kolekce Barbar Conan 6: Návrat do Asgalunu",
-    "url": "https://www.kosmas.cz/knihy/577220/archivni-kolekce-barbar-conan-6-navrat-do-asgalunu/",
-    "description": "Archivní kolekce Barbar Conan 6: Návrat do Asgalunu - Roy Thomas",
-    "authors": [
-      "Roy Thomas"
-    ],
-    "date": "2026-12-07T18:59:56.607324+00:00"
-  },
-  {
-    "title": "Barbar Conan 5: V říši Pána mrazu",
-    "url": "https://www.kosmas.cz/knihy/577221/barbar-conan-5-v-risi-pana-mrazu/",
-    "description": "Barbar Conan 5: V říši Pána mrazu - Jim Zub",
-    "authors": [
-      "Jim Zub"
-    ],
-    "date": "2026-12-07T18:59:55.607324+00:00"
-  },
-  {
-    "title": "Dopravní prostředky - Kouzlení s obrázky",
-    "url": "https://www.kosmas.cz/knihy/577222/dopravni-prostredky-kouzleni-s-obrazky/",
-    "description": "Dopravní prostředky - Kouzlení s obrázky - Ema Potužníková",
-    "authors": [
-      "Ema Potužníková"
-    ],
-    "date": "2026-12-07T18:59:54.607324+00:00"
-  },
-  {
-    "title": "Zvířátka - Kouzlení s obrázky",
-    "url": "https://www.kosmas.cz/knihy/577223/zviratka-kouzleni-s-obrazky/",
-    "description": "Zvířátka - Kouzlení s obrázky - Ema Potužníková",
-    "authors": [
-      "Ema Potužníková"
-    ],
-    "date": "2026-12-07T18:59:53.607324+00:00"
   }
 ]

@@ -5,6 +5,34 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-20 11:55:41 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 5
+
+**Tituly nových položek:**
+
+1. Hrbáč
+2. Nejvyšší nabídka
+3. Medový stát
+4. Železný květ
+5. Druhá vlast
+
+---
+
+## 🕐 2026-12-20 11:55:39 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 0
+
+---
+
 ## 🕐 2026-12-19 11:49:18 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -279,40 +307,6 @@ Uchovává záznamy za poslední týden.
 ---
 
 ## 🕐 2026-12-13 21:16:10 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 0
-
----
-
-## 🕐 2026-12-12 21:56:47 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 11
-
-**Tituly nových položek:**
-
-1. Traktor
-2. Sága o mořských pannách 1
-3. Primarchové
-4. Všechny cesty, kam jsem vzal rodinu
-5. Záchranářská vozidla
-6. Jeřáb
-7. Minecraft - Výzvy k přežití
-8. Nápadníček 3
-9. Pečetní praxe na předbělohorské Moravě
-10. Poslední naživu
-11. Nelítostný lovec
-
----
-
-## 🕐 2026-12-12 21:56:44 UTC
 
 **Zdroj:** H7O - Časopis Host
 

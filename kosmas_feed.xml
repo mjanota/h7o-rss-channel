@@ -7,7 +7,42 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:49:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:55:41 +0000</lastBuildDate>
+    <item>
+      <title>Hrbáč</title>
+      <link>https://www.kosmas.cz/knihy/572964/hrbac/</link>
+      <description>Hrbáč - Paul Féval</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/572964/hrbac/</guid>
+      <pubDate>Sun, 20 Dec 2026 11:55:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nejvyšší nabídka</title>
+      <link>https://www.kosmas.cz/knihy/572998/nejvyssi-nabidka/</link>
+      <description>Nejvyšší nabídka - Sara Cate</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/572998/nejvyssi-nabidka/</guid>
+      <pubDate>Sun, 20 Dec 2026 11:55:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Medový stát</title>
+      <link>https://www.kosmas.cz/knihy/573000/medovy-stat/</link>
+      <description>Medový stát - Hanni Münzer</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/573000/medovy-stat/</guid>
+      <pubDate>Sun, 20 Dec 2026 11:55:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Železný květ</title>
+      <link>https://www.kosmas.cz/knihy/573004/zelezny-kvet/</link>
+      <description>Železný květ - Frida Skybäck</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/573004/zelezny-kvet/</guid>
+      <pubDate>Sun, 20 Dec 2026 11:55:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>Druhá vlast</title>
+      <link>https://www.kosmas.cz/knihy/573014/druha-vlast/</link>
+      <description>Druhá vlast - Jules Verne</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/573014/druha-vlast/</guid>
+      <pubDate>Sun, 20 Dec 2026 11:55:37 +0000</pubDate>
+    </item>
     <item>
       <title>Děs</title>
       <link>https://www.kosmas.cz/knihy/577832/des/</link>
@@ -672,41 +707,6 @@
       <description>Víc než jen korejská kuchařka - Thuy Nguyen</description>
       <guid isPermaLink="true">https://www.kosmas.cz/knihy/577679/vic-nez-jen-korejska-kucharka/</guid>
       <pubDate>Tue, 15 Dec 2026 01:18:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mánie</title>
-      <link>https://www.kosmas.cz/knihy/577681/manie/</link>
-      <description>Mánie - Lionel Shriver</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577681/manie/</guid>
-      <pubDate>Tue, 15 Dec 2026 01:18:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Disney - 5minutové vánoční pohádky</title>
-      <link>https://www.kosmas.cz/knihy/577682/disney-5minutove-vanocni-pohadky/</link>
-      <description>Disney - 5minutové vánoční pohádky - kolektiv</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577682/disney-5minutove-vanocni-pohadky/</guid>
-      <pubDate>Tue, 15 Dec 2026 01:18:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Disney Princezna - Vaříme s princeznou</title>
-      <link>https://www.kosmas.cz/knihy/577683/disney-princezna-varime-s-princeznou/</link>
-      <description>Disney Princezna - Vaříme s princeznou - kolektiv</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577683/disney-princezna-varime-s-princeznou/</guid>
-      <pubDate>Tue, 15 Dec 2026 01:18:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sám doma - Příběh podle filmu</title>
-      <link>https://www.kosmas.cz/knihy/577684/sam-doma-pribeh-podle-filmu/</link>
-      <description>Sám doma - Příběh podle filmu - kolektiv</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577684/sam-doma-pribeh-podle-filmu/</guid>
-      <pubDate>Tue, 15 Dec 2026 01:18:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Dětské osudy z doby poválečné</title>
-      <link>https://www.kosmas.cz/knihy/577541/detske-osudy-z-doby-povalecne/</link>
-      <description>Dětské osudy z doby poválečné - Olga Fierzová</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577541/detske-osudy-z-doby-povalecne/</guid>
-      <pubDate>Sun, 13 Dec 2026 21:16:12 +0000</pubDate>
     </item>
   </channel>
 </rss>
