@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Sun, 20 Dec 2026 11:55:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:52:09 +0000</lastBuildDate>
+    <item>
+      <title>Jaké vejce chceš, takové ti snesu</title>
+      <link>https://www.h7o.cz/clanky/14679-jake-vejce-chces-takove-ti-snesu</link>
+      <description>V přehledech nejlepších knih letošního roku se několikrát objevila sbírka „Srdce je levou věcí“ autorky skryté pod pseudonymem Sráč Sam. Přinášíme recenzi Libora Staňka II.</description>
+      <guid isPermaLink="true">https://www.h7o.cz/clanky/14679-jake-vejce-chces-takove-ti-snesu</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Tohle není anketa. Vánoční tipy 2026</title>
       <link>https://www.h7o.cz/clanky/14678-tohle-neni-anketa-vanocni-tipy-2026</link>
@@ -441,13 +448,6 @@
       <description>Singapurská vláda bojuje s poklesem gramotnosti a „doomscrollingem“. Nabízí svým občanům finanční odměny za patnáct minut s knihou denně.</description>
       <guid isPermaLink="true">https://www.h7o.cz/clanky/14612-singapur-plati-za-cteni</guid>
       <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pravdu je třeba vynést z ohně</title>
-      <link>https://www.h7o.cz/clanky/14610-pravdu-je-treba-vynest-z-ohne</link>
-      <description>„Město přece nejsou jen budovy, jsou to především lidé. Mariupol vnímám jako živou bytost, kde ulice a náměstí tvoří tělo a lidé duši,“ říká v rozhovoru ukrajinská básnířka Oksana Stomina, jejíž kniha „Volací znak Ukrajina“ vyšla česky v nakladatelství Větrné mlýny.</description>
-      <guid isPermaLink="true">https://www.h7o.cz/clanky/14610-pravdu-je-treba-vynest-z-ohne</guid>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

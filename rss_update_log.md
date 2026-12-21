@@ -5,6 +5,43 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-21 14:52:10 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 10
+
+**Tituly nových položek:**
+
+1. O Vendulce z kukly
+2. Fotbal, to je hra - Minilexikon pro malé i velké
+3. Nebezpečné hry - Grafický román
+4. Medvídek Pú - Vánoční pohádky
+5. Ledové království - Pohádky před usnutím
+6. Disney - Zvířátka - První čtení
+7. Cizí život
+8. Jeden z nás lže
+9. Pomstě zaslíbení
+10. Jeden z nás je na řadě
+
+---
+
+## 🕐 2026-12-21 14:52:09 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 1
+
+**Tituly nových položek:**
+
+1. Jaké vejce chceš, takové ti snesu
+
+---
+
 ## 🕐 2026-12-20 11:55:41 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -287,32 +324,6 @@ Uchovává záznamy za poslední týden.
 **Tituly nových položek:**
 
 1. Několik slov k překládání veršů a slok
-
----
-
-## 🕐 2026-12-13 21:16:12 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 3
-
-**Tituly nových položek:**
-
-1. Dětské osudy z doby poválečné
-2. Host 2026/9
-3. Uni 12/2026
-
----
-
-## 🕐 2026-12-13 21:16:10 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 0
 
 ---
 

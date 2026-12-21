@@ -1,13 +1,5 @@
 [
   {
-    "title": "Pravdu je třeba vynést z ohně",
-    "url": "https://www.h7o.cz/clanky/14610-pravdu-je-treba-vynest-z-ohne",
-    "description": "„Město přece nejsou jen budovy, jsou to především lidé. Mariupol vnímám jako živou bytost, kde ulice a náměstí tvoří tělo a lidé duši,“ říká v rozhovoru ukrajinská básnířka Oksana Stomina, jejíž kniha „Volací znak Ukrajina“ vyšla česky v nakladatelství Větrné mlýny.",
-    "date": "2026-09-22T00:00:00",
-    "author": "Lucie Řehoříková",
-    "category": "rozhovor"
-  },
-  {
     "title": "Singapur platí za čtení",
     "url": "https://www.h7o.cz/clanky/14612-singapur-plati-za-cteni",
     "description": "Singapurská vláda bojuje s poklesem gramotnosti a „doomscrollingem“. Nabízí svým občanům finanční odměny za patnáct minut s knihou denně.",
@@ -502,5 +494,13 @@
     "date": "2026-12-18T00:00:00",
     "author": "",
     "category": "beletrie"
+  },
+  {
+    "title": "Jaké vejce chceš, takové ti snesu",
+    "url": "https://www.h7o.cz/clanky/14679-jake-vejce-chces-takove-ti-snesu",
+    "description": "V přehledech nejlepších knih letošního roku se několikrát objevila sbírka „Srdce je levou věcí“ autorky skryté pod pseudonymem Sráč Sam. Přinášíme recenzi Libora Staňka II.",
+    "date": "2026-12-21T00:00:00",
+    "author": "Libor Staněk II.",
+    "category": "recenze"
   }
 ]

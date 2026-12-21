@@ -7,7 +7,77 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Sun, 20 Dec 2026 11:55:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:52:10 +0000</lastBuildDate>
+    <item>
+      <title>O Vendulce z kukly</title>
+      <link>https://www.kosmas.cz/knihy/577449/o-vendulce-z-kukly/</link>
+      <description>O Vendulce z kukly - Lucie Lechnýřová</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577449/o-vendulce-z-kukly/</guid>
+      <pubDate>Mon, 21 Dec 2026 14:52:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fotbal, to je hra - Minilexikon pro malé i velké</title>
+      <link>https://www.kosmas.cz/knihy/577725/fotbal-to-je-hra-minilexikon-pro-male-i-velke/</link>
+      <description>Fotbal, to je hra - Minilexikon pro malé i velké - Ladislav Harsányi</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577725/fotbal-to-je-hra-minilexikon-pro-male-i-velke/</guid>
+      <pubDate>Mon, 21 Dec 2026 14:52:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nebezpečné hry - Grafický román</title>
+      <link>https://www.kosmas.cz/knihy/577730/nebezpecne-hry-graficky-roman/</link>
+      <description>Nebezpečné hry - Grafický román - MrBeast, James Patterson</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577730/nebezpecne-hry-graficky-roman/</guid>
+      <pubDate>Mon, 21 Dec 2026 14:52:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Medvídek Pú - Vánoční pohádky</title>
+      <link>https://www.kosmas.cz/knihy/577902/medvidek-pu-vanocni-pohadky/</link>
+      <description>Medvídek Pú - Vánoční pohádky - kolektiv</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577902/medvidek-pu-vanocni-pohadky/</guid>
+      <pubDate>Mon, 21 Dec 2026 14:52:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ledové království - Pohádky před usnutím</title>
+      <link>https://www.kosmas.cz/knihy/577903/ledove-kralovstvi-pohadky-pred-usnutim/</link>
+      <description>Ledové království - Pohádky před usnutím - kolektiv</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577903/ledove-kralovstvi-pohadky-pred-usnutim/</guid>
+      <pubDate>Mon, 21 Dec 2026 14:52:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Disney - Zvířátka - První čtení</title>
+      <link>https://www.kosmas.cz/knihy/577904/disney-zviratka-prvni-cteni/</link>
+      <description>Disney - Zvířátka - První čtení - kolektiv</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577904/disney-zviratka-prvni-cteni/</guid>
+      <pubDate>Mon, 21 Dec 2026 14:52:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cizí život</title>
+      <link>https://www.kosmas.cz/knihy/577905/cizi-zivot/</link>
+      <description>Cizí život - Faycal Berrouche</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577905/cizi-zivot/</guid>
+      <pubDate>Mon, 21 Dec 2026 14:52:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>Jeden z nás lže</title>
+      <link>https://www.kosmas.cz/knihy/575989/jeden-z-nas-lze/</link>
+      <description>Jeden z nás lže - Karen M. McManusová</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/575989/jeden-z-nas-lze/</guid>
+      <pubDate>Mon, 21 Dec 2026 14:52:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pomstě zaslíbení</title>
+      <link>https://www.kosmas.cz/knihy/574134/pomste-zaslibeni/</link>
+      <description>Pomstě zaslíbení - Jaclyn Rodriguez</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/574134/pomste-zaslibeni/</guid>
+      <pubDate>Mon, 21 Dec 2026 14:52:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Jeden z nás je na řadě</title>
+      <link>https://www.kosmas.cz/knihy/555492/jeden-z-nas-je-na-rade/</link>
+      <description>Jeden z nás je na řadě - Karen M. McManusová</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/555492/jeden-z-nas-je-na-rade/</guid>
+      <pubDate>Mon, 21 Dec 2026 14:51:56 +0000</pubDate>
+    </item>
     <item>
       <title>Hrbáč</title>
       <link>https://www.kosmas.cz/knihy/572964/hrbac/</link>
@@ -637,76 +707,6 @@
       <description>Jednoho dne princeznou 9 - Plutus</description>
       <guid isPermaLink="true">https://www.kosmas.cz/knihy/576949/jednoho-dne-princeznou-9/</guid>
       <pubDate>Tue, 15 Dec 2026 01:19:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jednoho dne princeznou 8</title>
-      <link>https://www.kosmas.cz/knihy/576950/jednoho-dne-princeznou-8/</link>
-      <description>Jednoho dne princeznou 8 - Plutus</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576950/jednoho-dne-princeznou-8/</guid>
-      <pubDate>Tue, 15 Dec 2026 01:19:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bachařina</title>
-      <link>https://www.kosmas.cz/knihy/577140/bacharina/</link>
-      <description>Bachařina - Daria Lemesheva</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577140/bacharina/</guid>
-      <pubDate>Tue, 15 Dec 2026 01:19:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Kalina - Zachránce z Buchenwaldu</title>
-      <link>https://www.kosmas.cz/knihy/577472/kalina-zachrance-z-buchenwaldu/</link>
-      <description>Kalina - Zachránce z Buchenwaldu - Limor Regev</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577472/kalina-zachrance-z-buchenwaldu/</guid>
-      <pubDate>Tue, 15 Dec 2026 01:19:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Procvičuji si - slovní druhy</title>
-      <link>https://www.kosmas.cz/knihy/577629/procvicuji-si-slovni-druhy/</link>
-      <description>Procvičuji si - slovní druhy</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577629/procvicuji-si-slovni-druhy/</guid>
-      <pubDate>Tue, 15 Dec 2026 01:19:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hravá čeština 8 - pracovní sešit</title>
-      <link>https://www.kosmas.cz/knihy/577630/hrava-cestina-8-pracovni-sesit/</link>
-      <description>Hravá čeština 8 - pracovní sešit</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577630/hrava-cestina-8-pracovni-sesit/</guid>
-      <pubDate>Tue, 15 Dec 2026 01:18:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Iohannes Aquensis. Locustarius</title>
-      <link>https://www.kosmas.cz/knihy/577631/iohannes-aquensis.-locustarius/</link>
-      <description>Iohannes Aquensis. Locustarius - Pavlína Cermanová, Adéla Ebersonová, Pavel Soukup</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577631/iohannes-aquensis.-locustarius/</guid>
-      <pubDate>Tue, 15 Dec 2026 01:18:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>Horalova anglická nevěsta</title>
-      <link>https://www.kosmas.cz/knihy/576767/horalova-anglicka-nevesta/</link>
-      <description>Horalova anglická nevěsta - Vanessa Kelly</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576767/horalova-anglicka-nevesta/</guid>
-      <pubDate>Tue, 15 Dec 2026 01:18:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Průvodce světem čokolády</title>
-      <link>https://www.kosmas.cz/knihy/577677/pruvodce-svetem-cokolady/</link>
-      <description>Průvodce světem čokolády - Šárka Robinson Pomahačová</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577677/pruvodce-svetem-cokolady/</guid>
-      <pubDate>Tue, 15 Dec 2026 01:18:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hravý průvodce vánoční Prahou</title>
-      <link>https://www.kosmas.cz/knihy/577678/hravy-pruvodce-vanocni-prahou/</link>
-      <description>Hravý průvodce vánoční Prahou - Iva Petřinová</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577678/hravy-pruvodce-vanocni-prahou/</guid>
-      <pubDate>Tue, 15 Dec 2026 01:18:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>Víc než jen korejská kuchařka</title>
-      <link>https://www.kosmas.cz/knihy/577679/vic-nez-jen-korejska-kucharka/</link>
-      <description>Víc než jen korejská kuchařka - Thuy Nguyen</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577679/vic-nez-jen-korejska-kucharka/</guid>
-      <pubDate>Tue, 15 Dec 2026 01:18:54 +0000</pubDate>
     </item>
   </channel>
 </rss>

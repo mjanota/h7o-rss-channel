@@ -1,5 +1,96 @@
 [
   {
+    "title": "O Vendulce z kukly",
+    "url": "https://www.kosmas.cz/knihy/577449/o-vendulce-z-kukly/",
+    "description": "O Vendulce z kukly - Lucie Lechnýřová",
+    "authors": [
+      "Lucie Lechnýřová"
+    ],
+    "date": "2026-12-21T14:52:10.225770+00:00"
+  },
+  {
+    "title": "Fotbal, to je hra - Minilexikon pro malé i velké",
+    "url": "https://www.kosmas.cz/knihy/577725/fotbal-to-je-hra-minilexikon-pro-male-i-velke/",
+    "description": "Fotbal, to je hra - Minilexikon pro malé i velké - Ladislav Harsányi",
+    "authors": [
+      "Ladislav Harsányi"
+    ],
+    "date": "2026-12-21T14:52:09.225770+00:00"
+  },
+  {
+    "title": "Nebezpečné hry - Grafický román",
+    "url": "https://www.kosmas.cz/knihy/577730/nebezpecne-hry-graficky-roman/",
+    "description": "Nebezpečné hry - Grafický román - MrBeast, James Patterson",
+    "authors": [
+      "MrBeast",
+      "James Patterson"
+    ],
+    "date": "2026-12-21T14:52:08.225770+00:00"
+  },
+  {
+    "title": "Medvídek Pú - Vánoční pohádky",
+    "url": "https://www.kosmas.cz/knihy/577902/medvidek-pu-vanocni-pohadky/",
+    "description": "Medvídek Pú - Vánoční pohádky - kolektiv",
+    "authors": [
+      "kolektiv"
+    ],
+    "date": "2026-12-21T14:52:07.225770+00:00"
+  },
+  {
+    "title": "Ledové království - Pohádky před usnutím",
+    "url": "https://www.kosmas.cz/knihy/577903/ledove-kralovstvi-pohadky-pred-usnutim/",
+    "description": "Ledové království - Pohádky před usnutím - kolektiv",
+    "authors": [
+      "kolektiv"
+    ],
+    "date": "2026-12-21T14:52:06.225770+00:00"
+  },
+  {
+    "title": "Disney - Zvířátka - První čtení",
+    "url": "https://www.kosmas.cz/knihy/577904/disney-zviratka-prvni-cteni/",
+    "description": "Disney - Zvířátka - První čtení - kolektiv",
+    "authors": [
+      "kolektiv"
+    ],
+    "date": "2026-12-21T14:52:05.225770+00:00"
+  },
+  {
+    "title": "Cizí život",
+    "url": "https://www.kosmas.cz/knihy/577905/cizi-zivot/",
+    "description": "Cizí život - Faycal Berrouche",
+    "authors": [
+      "Faycal Berrouche"
+    ],
+    "date": "2026-12-21T14:52:04.225770+00:00"
+  },
+  {
+    "title": "Jeden z nás lže",
+    "url": "https://www.kosmas.cz/knihy/575989/jeden-z-nas-lze/",
+    "description": "Jeden z nás lže - Karen M. McManusová",
+    "authors": [
+      "Karen M. McManusová"
+    ],
+    "date": "2026-12-21T14:52:03.225770+00:00"
+  },
+  {
+    "title": "Pomstě zaslíbení",
+    "url": "https://www.kosmas.cz/knihy/574134/pomste-zaslibeni/",
+    "description": "Pomstě zaslíbení - Jaclyn Rodriguez",
+    "authors": [
+      "Jaclyn Rodriguez"
+    ],
+    "date": "2026-12-21T14:52:02.225770+00:00"
+  },
+  {
+    "title": "Jeden z nás je na řadě",
+    "url": "https://www.kosmas.cz/knihy/555492/jeden-z-nas-je-na-rade/",
+    "description": "Jeden z nás je na řadě - Karen M. McManusová",
+    "authors": [
+      "Karen M. McManusová"
+    ],
+    "date": "2026-12-21T14:51:56.225770+00:00"
+  },
+  {
     "title": "Hrbáč",
     "url": "https://www.kosmas.cz/knihy/572964/hrbac/",
     "description": "Hrbáč - Paul Féval",
@@ -1713,95 +1804,5 @@
       "Neal Shusterman"
     ],
     "date": "2026-12-08T18:02:28.442654+00:00"
-  },
-  {
-    "title": "The Cinnamon Bun Book Store",
-    "url": "https://www.kosmas.cz/knihy/577441/the-cinnamon-bun-book-store/",
-    "description": "The Cinnamon Bun Book Store - Laurie Gilmore",
-    "authors": [
-      "Laurie Gilmore"
-    ],
-    "date": "2026-12-08T18:02:27.442654+00:00"
-  },
-  {
-    "title": "The Fall of the Crowned King",
-    "url": "https://www.kosmas.cz/knihy/577447/the-fall-of-the-crowned-king/",
-    "description": "The Fall of the Crowned King - Amber V. Nicole",
-    "authors": [
-      "Amber V. Nicole"
-    ],
-    "date": "2026-12-08T18:02:26.442654+00:00"
-  },
-  {
-    "title": "Fires of December",
-    "url": "https://www.kosmas.cz/knihy/577448/fires-of-december/",
-    "description": "Fires of December - Brandon Sanderson",
-    "authors": [
-      "Brandon Sanderson"
-    ],
-    "date": "2026-12-08T18:02:25.442654+00:00"
-  },
-  {
-    "title": "Hobbit",
-    "url": "https://www.kosmas.cz/knihy/577450/hobbit/",
-    "description": "Hobbit - J. R. R. Tolkien",
-    "authors": [
-      "J. R. R. Tolkien"
-    ],
-    "date": "2026-12-08T18:02:24.442654+00:00"
-  },
-  {
-    "title": "Vow of Deception",
-    "url": "https://www.kosmas.cz/knihy/577454/vow-of-deception/",
-    "description": "Vow of Deception - Rina Kent",
-    "authors": [
-      "Rina Kent"
-    ],
-    "date": "2026-12-08T18:02:23.442654+00:00"
-  },
-  {
-    "title": "Hra na schovávanou",
-    "url": "https://www.kosmas.cz/knihy/577504/hra-na-schovavanou/",
-    "description": "Hra na schovávanou - Chris Carter",
-    "authors": [
-      "Chris Carter"
-    ],
-    "date": "2026-12-08T18:02:22.442654+00:00"
-  },
-  {
-    "title": "Mušketýři VII: Rozloučení",
-    "url": "https://www.kosmas.cz/knihy/577507/musketyri-vii-rozlouceni/",
-    "description": "Mušketýři VII: Rozloučení - Joe Garcia",
-    "authors": [
-      "Joe Garcia"
-    ],
-    "date": "2026-12-08T18:02:21.442654+00:00"
-  },
-  {
-    "title": "O hněvu",
-    "url": "https://www.kosmas.cz/knihy/576629/o-hnevu/",
-    "description": "O hněvu - Osho",
-    "authors": [
-      "Osho"
-    ],
-    "date": "2026-12-07T19:00:00.607324+00:00"
-  },
-  {
-    "title": "Provincionalistovo přemyšlování o osudu knih",
-    "url": "https://www.kosmas.cz/knihy/576801/provincionalistovo-premyslovani-o-osudu-knih/",
-    "description": "Provincionalistovo přemyšlování o osudu knih - Petr Bláha",
-    "authors": [
-      "Petr Bláha"
-    ],
-    "date": "2026-12-07T18:59:59.607324+00:00"
-  },
-  {
-    "title": "Spidey a jeho úžasní přátelé - První čtení",
-    "url": "https://www.kosmas.cz/knihy/576190/spidey-a-jeho-uzasni-pratele-prvni-cteni/",
-    "description": "Spidey a jeho úžasní přátelé - První čtení - kolektiv",
-    "authors": [
-      "kolektiv"
-    ],
-    "date": "2026-12-07T18:59:58.607324+00:00"
   }
 ]
