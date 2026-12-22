@@ -1,13 +1,5 @@
 [
   {
-    "title": "Singapur platí za čtení",
-    "url": "https://www.h7o.cz/clanky/14612-singapur-plati-za-cteni",
-    "description": "Singapurská vláda bojuje s poklesem gramotnosti a „doomscrollingem“. Nabízí svým občanům finanční odměny za patnáct minut s knihou denně.",
-    "date": "2026-09-23T00:00:00",
-    "author": "Zdeněk Staszek",
-    "category": "zprávy"
-  },
-  {
     "title": "Román, ručně kolorováno",
     "url": "https://www.h7o.cz/clanky/14611-roman-rucne-kolorovano",
     "description": "Rodinná historická sága „Lázár“ maďarského spisovatele Nelia Biedermanna je literární senzací. Jenže se ukazuje, že mezinárodní bestseller je spíš jen soubor kolorovaných pohlednic, v nichž barvy působí trošku nepřirozeně.",
@@ -502,5 +494,13 @@
     "date": "2026-12-21T00:00:00",
     "author": "Libor Staněk II.",
     "category": "recenze"
+  },
+  {
+    "title": "Ukryt v chuchvalcích lidí",
+    "url": "https://www.h7o.cz/clanky/14680-ukryt-v-chuchvalcich-lidi",
+    "description": "V předvánočním čase publikujeme beletrii z aktuálního čísla, několik z nových básní Pavla Novotného. Zbylé texty najdete v aktuálním čísle časopisu Host.",
+    "date": "2026-12-22T00:00:00",
+    "author": "Pavel Novotný",
+    "category": "beletrie"
   }
 ]

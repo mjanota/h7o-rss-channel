@@ -5,6 +5,42 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-22 13:49:37 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 9
+
+**Tituly nových položek:**
+
+1. Prokletá Veselka
+2. Sběratelka písní
+3. Křesťanství ve víru kulturních válek
+4. Vražda ve Večernici
+5. Může monstrum mluvit?
+6. Vůle ke změně
+7. Drive - Memoáry
+8. Civilizace na křižovatce
+9. Etikoterapie s Vladimírem Červenákem - Emoce
+
+---
+
+## 🕐 2026-12-22 13:49:36 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 1
+
+**Tituly nových položek:**
+
+1. Ukryt v chuchvalcích lidí
+
+---
+
 ## 🕐 2026-12-21 14:52:10 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -279,51 +315,6 @@ Uchovává záznamy za poslední týden.
 **Tituly nových položek:**
 
 1. Whitman se cítil být součástí andělského řádu
-
----
-
-## 🕐 2026-12-15 01:19:08 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 18
-
-**Tituly nových položek:**
-
-1. Odvážná Vaiana - Hravá knížka
-2. Stitch - Hravá knížka
-3. Nemohu přestat proklínat 4
-4. Jednoho dne princeznou 9
-5. Jednoho dne princeznou 8
-6. Bachařina
-7. Kalina - Zachránce z Buchenwaldu
-8. Procvičuji si - slovní druhy
-9. Hravá čeština 8 - pracovní sešit
-10. Iohannes Aquensis. Locustarius
-11. Horalova anglická nevěsta
-12. Průvodce světem čokolády
-13. Hravý průvodce vánoční Prahou
-14. Víc než jen korejská kuchařka
-15. Mánie
-16. Disney - 5minutové vánoční pohádky
-17. Disney Princezna - Vaříme s princeznou
-18. Sám doma - Příběh podle filmu
-
----
-
-## 🕐 2026-12-15 01:19:06 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 1
-
-**Tituly nových položek:**
-
-1. Několik slov k překládání veršů a slok
 
 ---
 

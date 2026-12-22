@@ -7,7 +7,70 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:52:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:49:37 +0000</lastBuildDate>
+    <item>
+      <title>Prokletá Veselka</title>
+      <link>https://www.kosmas.cz/knihy/577906/prokleta-veselka/</link>
+      <description>Prokletá Veselka - Jaroslava Veselá</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577906/prokleta-veselka/</guid>
+      <pubDate>Tue, 22 Dec 2026 13:49:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sběratelka písní</title>
+      <link>https://www.kosmas.cz/knihy/577907/sberatelka-pisni/</link>
+      <description>Sběratelka písní - Karolína Meixnerová</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577907/sberatelka-pisni/</guid>
+      <pubDate>Tue, 22 Dec 2026 13:49:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>Křesťanství ve víru kulturních válek</title>
+      <link>https://www.kosmas.cz/knihy/577908/krestanstvi-ve-viru-kulturnich-valek/</link>
+      <description>Křesťanství ve víru kulturních válek - Tomáš Petráček</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577908/krestanstvi-ve-viru-kulturnich-valek/</guid>
+      <pubDate>Tue, 22 Dec 2026 13:49:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>Vražda ve Večernici</title>
+      <link>https://www.kosmas.cz/knihy/577909/vrazda-ve-vecernici/</link>
+      <description>Vražda ve Večernici - Anthony Horowitz</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577909/vrazda-ve-vecernici/</guid>
+      <pubDate>Tue, 22 Dec 2026 13:49:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Může monstrum mluvit?</title>
+      <link>https://www.kosmas.cz/knihy/576934/muze-monstrum-mluvit/</link>
+      <description>Může monstrum mluvit? - Paul B. Preciado</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576934/muze-monstrum-mluvit/</guid>
+      <pubDate>Tue, 22 Dec 2026 13:49:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>Vůle ke změně</title>
+      <link>https://www.kosmas.cz/knihy/576937/vule-ke-zmene/</link>
+      <description>Vůle ke změně - bell hooks, František Fekete</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576937/vule-ke-zmene/</guid>
+      <pubDate>Tue, 22 Dec 2026 13:49:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Drive - Memoáry</title>
+      <link>https://www.kosmas.cz/knihy/577315/drive-memoary/</link>
+      <description>Drive - Memoáry - Christian Horner</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577315/drive-memoary/</guid>
+      <pubDate>Tue, 22 Dec 2026 13:49:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Civilizace na křižovatce</title>
+      <link>https://www.kosmas.cz/knihy/577320/civilizace-na-krizovatce/</link>
+      <description>Civilizace na křižovatce - Vladimír Lobotka</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577320/civilizace-na-krizovatce/</guid>
+      <pubDate>Tue, 22 Dec 2026 13:49:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Etikoterapie s Vladimírem Červenákem - Emoce</title>
+      <link>https://www.kosmas.cz/knihy/577361/etikoterapie-s-vladimirem-cervenakem-emoce/</link>
+      <description>Etikoterapie s Vladimírem Červenákem - Emoce - DagmaRA Sarita Poliaková</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577361/etikoterapie-s-vladimirem-cervenakem-emoce/</guid>
+      <pubDate>Tue, 22 Dec 2026 13:49:29 +0000</pubDate>
+    </item>
     <item>
       <title>O Vendulce z kukly</title>
       <link>https://www.kosmas.cz/knihy/577449/o-vendulce-z-kukly/</link>
@@ -644,69 +707,6 @@
       <description>Kulíšek a Bobísek na cestě po Česku - Sandra Dražilová-Zlámalová</description>
       <guid isPermaLink="true">https://www.kosmas.cz/knihy/577724/kulisek-a-bobisek-na-ceste-po-cesku/</guid>
       <pubDate>Wed, 16 Dec 2026 02:09:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Černá kapradina</title>
-      <link>https://www.kosmas.cz/knihy/577728/cerna-kapradina/</link>
-      <description>Černá kapradina - M. K. Hardy</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577728/cerna-kapradina/</guid>
-      <pubDate>Wed, 16 Dec 2026 02:09:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Magické pouto</title>
-      <link>https://www.kosmas.cz/knihy/577732/magicke-pouto/</link>
-      <description>Magické pouto - Larry Correia</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577732/magicke-pouto/</guid>
-      <pubDate>Wed, 16 Dec 2026 02:09:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Diagnóza Závislost</title>
-      <link>https://www.kosmas.cz/knihy/577742/diagnoza-zavislost/</link>
-      <description>Diagnóza Závislost - RyVen</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577742/diagnoza-zavislost/</guid>
-      <pubDate>Wed, 16 Dec 2026 02:09:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Vánoce v srdci Londýna – limitovaná edice</title>
-      <link>https://www.kosmas.cz/knihy/576296/vanoce-v-srdci-londyna-limitovana-edice/</link>
-      <description>Vánoce v srdci Londýna – limitovaná edice - Julie Caplinová</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576296/vanoce-v-srdci-londyna-limitovana-edice/</guid>
-      <pubDate>Wed, 16 Dec 2026 02:09:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sběratel knih</title>
-      <link>https://www.kosmas.cz/knihy/577770/sberatel-knih/</link>
-      <description>Sběratel knih - René Decastelo</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577770/sberatel-knih/</guid>
-      <pubDate>Wed, 16 Dec 2026 02:09:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Odvážná Vaiana - Hravá knížka</title>
-      <link>https://www.kosmas.cz/knihy/576404/odvazna-vaiana-hrava-knizka/</link>
-      <description>Odvážná Vaiana - Hravá knížka - kolektiv</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576404/odvazna-vaiana-hrava-knizka/</guid>
-      <pubDate>Tue, 15 Dec 2026 01:19:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Stitch - Hravá knížka</title>
-      <link>https://www.kosmas.cz/knihy/576526/stitch-hrava-knizka/</link>
-      <description>Stitch - Hravá knížka - kolektiv</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576526/stitch-hrava-knizka/</guid>
-      <pubDate>Tue, 15 Dec 2026 01:19:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nemohu přestat proklínat 4</title>
-      <link>https://www.kosmas.cz/knihy/576948/nemohu-prestat-proklinat-4/</link>
-      <description>Nemohu přestat proklínat 4 - Kensuke Koba, Nacuko Uruma</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576948/nemohu-prestat-proklinat-4/</guid>
-      <pubDate>Tue, 15 Dec 2026 01:19:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jednoho dne princeznou 9</title>
-      <link>https://www.kosmas.cz/knihy/576949/jednoho-dne-princeznou-9/</link>
-      <description>Jednoho dne princeznou 9 - Plutus</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/576949/jednoho-dne-princeznou-9/</guid>
-      <pubDate>Tue, 15 Dec 2026 01:19:05 +0000</pubDate>
     </item>
   </channel>
 </rss>

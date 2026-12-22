@@ -1,5 +1,87 @@
 [
   {
+    "title": "Prokletá Veselka",
+    "url": "https://www.kosmas.cz/knihy/577906/prokleta-veselka/",
+    "description": "Prokletá Veselka - Jaroslava Veselá",
+    "authors": [
+      "Jaroslava Veselá"
+    ],
+    "date": "2026-12-22T13:49:37.716441+00:00"
+  },
+  {
+    "title": "Sběratelka písní",
+    "url": "https://www.kosmas.cz/knihy/577907/sberatelka-pisni/",
+    "description": "Sběratelka písní - Karolína Meixnerová",
+    "authors": [
+      "Karolína Meixnerová"
+    ],
+    "date": "2026-12-22T13:49:36.716441+00:00"
+  },
+  {
+    "title": "Křesťanství ve víru kulturních válek",
+    "url": "https://www.kosmas.cz/knihy/577908/krestanstvi-ve-viru-kulturnich-valek/",
+    "description": "Křesťanství ve víru kulturních válek - Tomáš Petráček",
+    "authors": [
+      "Tomáš Petráček"
+    ],
+    "date": "2026-12-22T13:49:35.716441+00:00"
+  },
+  {
+    "title": "Vražda ve Večernici",
+    "url": "https://www.kosmas.cz/knihy/577909/vrazda-ve-vecernici/",
+    "description": "Vražda ve Večernici - Anthony Horowitz",
+    "authors": [
+      "Anthony Horowitz"
+    ],
+    "date": "2026-12-22T13:49:34.716441+00:00"
+  },
+  {
+    "title": "Může monstrum mluvit?",
+    "url": "https://www.kosmas.cz/knihy/576934/muze-monstrum-mluvit/",
+    "description": "Může monstrum mluvit? - Paul B. Preciado",
+    "authors": [
+      "Paul B. Preciado"
+    ],
+    "date": "2026-12-22T13:49:33.716441+00:00"
+  },
+  {
+    "title": "Vůle ke změně",
+    "url": "https://www.kosmas.cz/knihy/576937/vule-ke-zmene/",
+    "description": "Vůle ke změně - bell hooks, František Fekete",
+    "authors": [
+      "bell hooks",
+      "František Fekete"
+    ],
+    "date": "2026-12-22T13:49:32.716441+00:00"
+  },
+  {
+    "title": "Drive - Memoáry",
+    "url": "https://www.kosmas.cz/knihy/577315/drive-memoary/",
+    "description": "Drive - Memoáry - Christian Horner",
+    "authors": [
+      "Christian Horner"
+    ],
+    "date": "2026-12-22T13:49:31.716441+00:00"
+  },
+  {
+    "title": "Civilizace na křižovatce",
+    "url": "https://www.kosmas.cz/knihy/577320/civilizace-na-krizovatce/",
+    "description": "Civilizace na křižovatce - Vladimír Lobotka",
+    "authors": [
+      "Vladimír Lobotka"
+    ],
+    "date": "2026-12-22T13:49:30.716441+00:00"
+  },
+  {
+    "title": "Etikoterapie s Vladimírem Červenákem - Emoce",
+    "url": "https://www.kosmas.cz/knihy/577361/etikoterapie-s-vladimirem-cervenakem-emoce/",
+    "description": "Etikoterapie s Vladimírem Červenákem - Emoce - DagmaRA Sarita Poliaková",
+    "authors": [
+      "DagmaRA Sarita Poliaková"
+    ],
+    "date": "2026-12-22T13:49:29.716441+00:00"
+  },
+  {
     "title": "O Vendulce z kukly",
     "url": "https://www.kosmas.cz/knihy/577449/o-vendulce-z-kukly/",
     "description": "O Vendulce z kukly - Lucie Lechnýřová",
@@ -1723,86 +1805,5 @@
       "Rebecca Solnit"
     ],
     "date": "2026-12-08T18:02:37.442654+00:00"
-  },
-  {
-    "title": "Mácha praktik",
-    "url": "https://www.kosmas.cz/knihy/577247/macha-praktik/",
-    "description": "Mácha praktik - Štefan Švec",
-    "authors": [
-      "Štefan Švec"
-    ],
-    "date": "2026-12-08T18:02:36.442654+00:00"
-  },
-  {
-    "title": "Aplikovaná psychologie architektury komplet",
-    "url": "https://www.kosmas.cz/knihy/577289/aplikovana-psychologie-architektury-komplet/",
-    "description": "Aplikovaná psychologie architektury komplet - Karel Smejkal",
-    "authors": [
-      "Karel Smejkal"
-    ],
-    "date": "2026-12-08T18:02:35.442654+00:00"
-  },
-  {
-    "title": "Ještě věřím",
-    "url": "https://www.kosmas.cz/knihy/577393/jeste-verim/",
-    "description": "Ještě věřím - Linda Langová",
-    "authors": [
-      "Linda Langová"
-    ],
-    "date": "2026-12-08T18:02:34.442654+00:00"
-  },
-  {
-    "title": "A Conspiracy of Charming Monsters",
-    "url": "https://www.kosmas.cz/knihy/577435/a-conspiracy-of-charming-monsters/",
-    "description": "A Conspiracy of Charming Monsters - Holly Black",
-    "authors": [
-      "Holly Black"
-    ],
-    "date": "2026-12-08T18:02:33.442654+00:00"
-  },
-  {
-    "title": "Better Than the Movies Deluxe Edition",
-    "url": "https://www.kosmas.cz/knihy/577436/better-than-the-movies-deluxe-edition/",
-    "description": "Better Than the Movies Deluxe Edition - Lynn Painter",
-    "authors": [
-      "Lynn Painter"
-    ],
-    "date": "2026-12-08T18:02:32.442654+00:00"
-  },
-  {
-    "title": "Deep End",
-    "url": "https://www.kosmas.cz/knihy/577437/deep-end/",
-    "description": "Deep End - Ali Hazelwood",
-    "authors": [
-      "Ali Hazelwood"
-    ],
-    "date": "2026-12-08T18:02:31.442654+00:00"
-  },
-  {
-    "title": "Nexus: A Brief History of Information Networks from the Stone Age to AI",
-    "url": "https://www.kosmas.cz/knihy/577438/nexus-a-brief-history-of-information-networks-from-the-stone-age-to-ai/",
-    "description": "Nexus: A Brief History of Information Networks from the Stone Age to AI - Yuval Noah Harari",
-    "authors": [
-      "Yuval Noah Harari"
-    ],
-    "date": "2026-12-08T18:02:30.442654+00:00"
-  },
-  {
-    "title": "Our Friends at the Convenience Store by the Sea",
-    "url": "https://www.kosmas.cz/knihy/577439/our-friends-at-the-convenience-store-by-the-sea/",
-    "description": "Our Friends at the Convenience Store by the Sea - Sonoko Machida",
-    "authors": [
-      "Sonoko Machida"
-    ],
-    "date": "2026-12-08T18:02:29.442654+00:00"
-  },
-  {
-    "title": "Rising Thunder",
-    "url": "https://www.kosmas.cz/knihy/577440/rising-thunder/",
-    "description": "Rising Thunder - Neal Shusterman",
-    "authors": [
-      "Neal Shusterman"
-    ],
-    "date": "2026-12-08T18:02:28.442654+00:00"
   }
 ]
