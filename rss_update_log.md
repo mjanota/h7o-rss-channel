@@ -5,6 +5,49 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-23 13:31:15 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 16
+
+**Tituly nových položek:**
+
+1. Děti, které se neptají
+2. Experimentální démonologie
+3. Soukromá tajemství o eulidských mysteriích
+4. Templáři v historii
+5. Co věda neumlčí
+6. Syntetická magie
+7. Třetí a pátá dimenze lidsky
+8. Zlatý květ mysli
+9. Tarot
+10. Tichý jed
+11. Eros a Agapé
+12. Základy kabaly
+13. Zakázaná kniha
+14. Tichý klíč
+15. Hermes Trismegistos
+16. Cesta světla
+
+---
+
+## 🕐 2026-12-23 13:31:12 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 1
+
+**Tituly nových položek:**
+
+1. Potkávání náhody a nahodilosti
+
+---
+
 ## 🕐 2026-12-22 13:49:37 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -268,53 +311,6 @@ Uchovává záznamy za poslední týden.
 **Tituly nových položek:**
 
 1. Adonis vnímal poezii jako nástroj k přetváření reality
-
----
-
-## 🕐 2026-12-16 02:09:59 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 20
-
-**Tituly nových položek:**
-
-1. Pohádky z 1. nástupiště
-2. Saevus Corax se zabývá mrtvými
-3. Stavebně technické průzkumy pevností z 30. let 20. století a technická řešení jejich obnovy
-4. Kouzlo ticha
-5. Atlas noční oblohy
-6. Deskové hry. Bylinky, květiny, stromy a keře
-7. Deskové hry pro předškoláky
-8. Logopedické deskové hry
-9. Jak jsme se učili řídit
-10. Spasitel Duny - filmové vydání
-11. Mraky nad Vysočinou
-12. Mrazivé světlo
-13. Kavárna s vůní perníčků
-14. Prvotní hřích
-15. Kulíšek a Bobísek na cestě po Česku
-16. Černá kapradina
-17. Magické pouto
-18. Diagnóza Závislost
-19. Vánoce v srdci Londýna – limitovaná edice
-20. Sběratel knih
-
----
-
-## 🕐 2026-12-16 02:09:58 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 1
-
-**Tituly nových položek:**
-
-1. Whitman se cítil být součástí andělského řádu
 
 ---
 

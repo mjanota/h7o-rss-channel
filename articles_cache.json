@@ -1,13 +1,5 @@
 [
   {
-    "title": "Román, ručně kolorováno",
-    "url": "https://www.h7o.cz/clanky/14611-roman-rucne-kolorovano",
-    "description": "Rodinná historická sága „Lázár“ maďarského spisovatele Nelia Biedermanna je literární senzací. Jenže se ukazuje, že mezinárodní bestseller je spíš jen soubor kolorovaných pohlednic, v nichž barvy působí trošku nepřirozeně.",
-    "date": "2026-09-24T00:00:00",
-    "author": "Jan Němec",
-    "category": "recenze"
-  },
-  {
     "title": "Hamid Ismailov: Jen tak v Praze",
     "url": "https://www.h7o.cz/clanky/14613-hamid-ismailov-jen-tak-v-praze",
     "description": "Uzbecký spisovatel Hamid Ismailov říká, že své básně píše „jen tak“ — na okraje stránek a prázdné listy vlastních próz. Z jeho nové sbírky „Šunčaki“, kterou letos vydala Městská knihovna v Praze, přinášíme několik básní z cyklu „Zlatá Praha“.",
@@ -501,6 +493,14 @@
     "description": "V předvánočním čase publikujeme beletrii z aktuálního čísla, několik z nových básní Pavla Novotného. Zbylé texty najdete v aktuálním čísle časopisu Host.",
     "date": "2026-12-22T00:00:00",
     "author": "Pavel Novotný",
+    "category": "beletrie"
+  },
+  {
+    "title": "Potkávání náhody a nahodilosti",
+    "url": "https://www.h7o.cz/clanky/14681-potkavani-nahody-a-nahodilosti",
+    "description": "Přímo vánoční povídka to není, ale čtení na Vánoce ano. Redakce Hosta všem přeje klidný konec roku, třeba i s povídkou Judith Hermann. Do obvyklého provozu se vracíme v pondělí 4. 1.",
+    "date": "2026-12-23T00:00:00",
+    "author": "Judith Hermann",
     "category": "beletrie"
   }
 ]
