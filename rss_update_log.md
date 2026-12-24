@@ -5,6 +5,26 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-24 13:39:07 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 0
+
+---
+
+## 🕐 2026-12-24 13:38:56 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 0
+
+---
+
 ## 🕐 2026-12-23 13:31:15 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -219,98 +239,6 @@ Uchovává záznamy za poslední týden.
 **Tituly nových položek:**
 
 1. Tohle není anketa. Vánoční tipy 2026
-
----
-
-## 🕐 2026-12-17 12:47:49 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 18
-
-**Tituly nových položek:**
-
-1. Securitas Imperii 48
-2. Úhory
-3. Květinové hroby
-4. Kráľ samurajov
-5. Jsou tam
-6. AEGIS
-7. Jižní Korea bez filtru
-8. Tajemství a výklad pohádek: Princ Bajaja
-9. Bezejmenná: Havran
-10. Čisté, modré, prázdné nebe
-11. Sedm odstínů temna
-12. Mezi nimi
-13. Svět literárních směrů
-14. Kosti na mysu
-15. Solo Leveling: Deluxe Kasaka Box
-16. Praxe světla
-17. Divoká zelenina
-18. Čistá
-
----
-
-## 🕐 2026-12-17 12:47:47 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 1
-
-**Tituly nových položek:**
-
-1. Každá městská tkáň se poddá
-
----
-
-## 🕐 2026-12-16 16:59:34 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 20
-
-**Tituly nových položek:**
-
-1. Host 2026/10
-2. Velká akademická gramatika spisovné češtiny III. Syntax: Syntagma / Věta / Souvětí
-3. Budó & Ninpó
-4. Knihy, ilustrace, loga a jiné práce
-5. Hieronymus Bosch – ZRCADLO SVĚTA
-6. Motivy pražské i římské
-7. Tango stříbrných stínů. Kapitoly o filmovém muzikálu
-8. Mlok 2026
-9. Kronika lesa 3: Poslední list
-10. Objevování vlastního pramene
-11. Svět materiálů
-12. Zářivé a temné roky fyziky
-13. Co všechno se dá vydržet
-14. Divadelní noviny 10/2026
-15. Umění mrdati
-16. Kvintesence dandysmu
-17. Simpsonovi 12/2026
-18. Francesco Corbetta – La Guitarre Royalle
-19. Sagan
-20. Kód hladu
-
----
-
-## 🕐 2026-12-16 16:59:33 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 1
-
-**Tituly nových položek:**
-
-1. Adonis vnímal poezii jako nástroj k přetváření reality
 
 ---
 
