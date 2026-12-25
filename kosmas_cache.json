@@ -1,5 +1,86 @@
 [
   {
+    "title": "Mapa tichých míst",
+    "url": "https://www.kosmas.cz/knihy/577946/mapa-tichych-mist/",
+    "description": "Mapa tichých míst - Jana Horkelová",
+    "authors": [
+      "Jana Horkelová"
+    ],
+    "date": "2026-12-25T13:29:27.615479+00:00"
+  },
+  {
+    "title": "Jak funguje realita",
+    "url": "https://www.kosmas.cz/knihy/577947/jak-funguje-realita/",
+    "description": "Jak funguje realita - Jana Horkelová",
+    "authors": [
+      "Jana Horkelová"
+    ],
+    "date": "2026-12-25T13:29:26.615479+00:00"
+  },
+  {
+    "title": "Legendární Škoda Octavia",
+    "url": "https://www.kosmas.cz/knihy/577948/legendarni-skoda-octavia/",
+    "description": "Legendární Škoda Octavia - Jan Tuček",
+    "authors": [
+      "Jan Tuček"
+    ],
+    "date": "2026-12-25T13:29:25.615479+00:00"
+  },
+  {
+    "title": "Beton - Syrový otisk modernismu",
+    "url": "https://www.kosmas.cz/knihy/576652/beton-syrovy-otisk-modernismu/",
+    "description": "Beton - Syrový otisk modernismu - Perego Stefano",
+    "authors": [
+      "Perego Stefano"
+    ],
+    "date": "2026-12-25T13:29:24.615479+00:00"
+  },
+  {
+    "title": "Klíč k velkým tajemstvím",
+    "url": "https://www.kosmas.cz/knihy/577950/klic-k-velkym-tajemstvim/",
+    "description": "Klíč k velkým tajemstvím - Jana Horkelová",
+    "authors": [
+      "Jana Horkelová"
+    ],
+    "date": "2026-12-25T13:29:23.615479+00:00"
+  },
+  {
+    "title": "Když se nic neděje náhodou",
+    "url": "https://www.kosmas.cz/knihy/577951/kdyz-se-nic-nedeje-nahodou/",
+    "description": "Když se nic neděje náhodou - Jana Horkelová",
+    "authors": [
+      "Jana Horkelová"
+    ],
+    "date": "2026-12-25T13:29:22.615479+00:00"
+  },
+  {
+    "title": "Světlo hlad ticho",
+    "url": "https://www.kosmas.cz/knihy/577952/svetlo-hlad-ticho/",
+    "description": "Světlo hlad ticho - Jana Horkelová",
+    "authors": [
+      "Jana Horkelová"
+    ],
+    "date": "2026-12-25T13:29:21.615479+00:00"
+  },
+  {
+    "title": "Ticho, které si pamatuje",
+    "url": "https://www.kosmas.cz/knihy/577953/ticho-ktere-si-pamatuje/",
+    "description": "Ticho, které si pamatuje - Jana Horkelová",
+    "authors": [
+      "Jana Horkelová"
+    ],
+    "date": "2026-12-25T13:29:20.615479+00:00"
+  },
+  {
+    "title": "Adrenochrom a elity",
+    "url": "https://www.kosmas.cz/knihy/577954/adrenochrom-a-elity/",
+    "description": "Adrenochrom a elity - Jana Horkelová",
+    "authors": [
+      "Jana Horkelová"
+    ],
+    "date": "2026-12-25T13:29:19.615479+00:00"
+  },
+  {
     "title": "Děti, které se neptají",
     "url": "https://www.kosmas.cz/knihy/577922/deti-ktere-se-neptaji/",
     "description": "Děti, které se neptají - Jana Horkelová",
@@ -1725,87 +1806,5 @@
       "Marja Annemiek Volemanová"
     ],
     "date": "2026-12-10T22:20:42.165876+00:00"
-  },
-  {
-    "title": "Živé terče",
-    "url": "https://www.kosmas.cz/knihy/577609/zive-terce/",
-    "description": "Živé terče - Wendy Dranfield",
-    "authors": [
-      "Wendy Dranfield"
-    ],
-    "date": "2026-12-10T22:20:41.165876+00:00"
-  },
-  {
-    "title": "V noční tramvaji: Čítanka Václava Havla",
-    "url": "https://www.kosmas.cz/knihy/577489/v-nocni-tramvaji-citanka-vaclava-havla/",
-    "description": "V noční tramvaji: Čítanka Václava Havla - Václav Havel",
-    "authors": [
-      "Václav Havel"
-    ],
-    "date": "2026-12-09T20:32:19.600691+00:00"
-  },
-  {
-    "title": "Duna: Část druhá",
-    "url": "https://www.kosmas.cz/knihy/576225/duna-cast-druha/",
-    "description": "Duna: Část druhá - Lilah Sturgesová",
-    "authors": [
-      "Lilah Sturgesová"
-    ],
-    "date": "2026-12-09T20:32:18.600691+00:00"
-  },
-  {
-    "title": "Čajovna",
-    "url": "https://www.kosmas.cz/knihy/576357/cajovna/",
-    "description": "Čajovna - Radim Hladík",
-    "authors": [
-      "Radim Hladík"
-    ],
-    "date": "2026-12-09T20:32:17.600691+00:00"
-  },
-  {
-    "title": "Repl(i)ky ze života",
-    "url": "https://www.kosmas.cz/knihy/576507/repl-i-ky-ze-zivota/",
-    "description": "Repl(i)ky ze života - Natalie A. Rollko, Bára Štěpánová",
-    "authors": [
-      "Natalie A. Rollko",
-      "Bára Štěpánová"
-    ],
-    "date": "2026-12-09T20:32:16.600691+00:00"
-  },
-  {
-    "title": "One-Punch Man 20: Jdem na to!",
-    "url": "https://www.kosmas.cz/knihy/577147/one-punch-man-20-jdem-na-to/",
-    "description": "One-Punch Man 20: Jdem na to! - One",
-    "authors": [
-      "One"
-    ],
-    "date": "2026-12-09T20:32:15.600691+00:00"
-  },
-  {
-    "title": "Naušika z Větrného údolí 4",
-    "url": "https://www.kosmas.cz/knihy/577151/nausika-z-vetrneho-udoli-4/",
-    "description": "Naušika z Větrného údolí 4 - Hajao Mijazaki",
-    "authors": [
-      "Hajao Mijazaki"
-    ],
-    "date": "2026-12-09T20:32:14.600691+00:00"
-  },
-  {
-    "title": "Twisted Wonderland: Příběh ze Savanaclaw 1",
-    "url": "https://www.kosmas.cz/knihy/577155/twisted-wonderland-pribeh-ze-savanaclaw-1/",
-    "description": "Twisted Wonderland: Příběh ze Savanaclaw 1 - Jana Toboso",
-    "authors": [
-      "Jana Toboso"
-    ],
-    "date": "2026-12-09T20:32:13.600691+00:00"
-  },
-  {
-    "title": "Avatar - Legenda o Aangovi: Slib, část třetí",
-    "url": "https://www.kosmas.cz/knihy/577159/avatar-legenda-o-aangovi-slib-cast-treti/",
-    "description": "Avatar - Legenda o Aangovi: Slib, část třetí - Gene Luen Yang",
-    "authors": [
-      "Gene Luen Yang"
-    ],
-    "date": "2026-12-09T20:32:12.600691+00:00"
   }
 ]

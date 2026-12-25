@@ -5,6 +5,38 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-25 13:29:27 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 9
+
+**Tituly nových položek:**
+
+1. Mapa tichých míst
+2. Jak funguje realita
+3. Legendární Škoda Octavia
+4. Beton - Syrový otisk modernismu
+5. Klíč k velkým tajemstvím
+6. Když se nic neděje náhodou
+7. Světlo hlad ticho
+8. Ticho, které si pamatuje
+9. Adrenochrom a elity
+
+---
+
+## 🕐 2026-12-25 13:29:26 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 0
+
+---
+
 ## 🕐 2026-12-24 13:39:07 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -197,48 +229,6 @@ Uchovává záznamy za poslední týden.
 **Status:** ✅ Úspěch
 
 **Nové položky:** 0
-
----
-
-## 🕐 2026-12-18 12:26:17 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 15
-
-**Tituly nových položek:**
-
-1. Černý Žleb
-2. Zakázaná strana světa
-3. Kacíři Duny
-4. V jiné lize
-5. Útulek záhad
-6. Modrá laguna
-7. Podezřelý ticho
-8. Rudý podzim
-9. Vražda v Sunset Hall
-10. Putování do Svaté země
-11. ORBIS PICTUS
-12. Proměny
-13. Medúza
-14. Colette, dívka z Antverp
-15. Císařské fialky
-
----
-
-## 🕐 2026-12-18 12:26:15 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 1
-
-**Tituly nových položek:**
-
-1. Tohle není anketa. Vánoční tipy 2026
 
 ---
 
