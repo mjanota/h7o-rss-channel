@@ -5,6 +5,26 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-26 12:47:55 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 0
+
+---
+
+## 🕐 2026-12-26 12:47:53 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 0
+
+---
+
 ## 🕐 2026-12-25 13:29:27 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -192,37 +212,6 @@ Uchovává záznamy za poslední týden.
 ---
 
 ## 🕐 2026-12-20 11:55:39 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 0
-
----
-
-## 🕐 2026-12-19 11:49:18 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 8
-
-**Tituly nových položek:**
-
-1. Děs
-2. Last
-3. Praktická příručka intenzivní medicíny
-4. Stařec a moře
-5. Debaty bez cenzury 6
-6. 100 českých léčivých rostlin
-7. Sherlock Holmes: Zapomenutá vražda
-8. Kontexty 6/2026
-
----
-
-## 🕐 2026-12-19 11:49:16 UTC
 
 **Zdroj:** H7O - Časopis Host
 
