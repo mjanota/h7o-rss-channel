@@ -5,6 +5,26 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-27 12:58:47 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 0
+
+---
+
+## 🕐 2026-12-27 12:58:45 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 0
+
+---
+
 ## 🕐 2026-12-26 12:47:55 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -190,34 +210,6 @@ Uchovává záznamy za poslední týden.
 **Tituly nových položek:**
 
 1. Jaké vejce chceš, takové ti snesu
-
----
-
-## 🕐 2026-12-20 11:55:41 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 5
-
-**Tituly nových položek:**
-
-1. Hrbáč
-2. Nejvyšší nabídka
-3. Medový stát
-4. Železný květ
-5. Druhá vlast
-
----
-
-## 🕐 2026-12-20 11:55:39 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 0
 
 ---
 
