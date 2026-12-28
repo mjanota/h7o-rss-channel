@@ -5,6 +5,30 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-28 16:12:00 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 1
+
+**Tituly nových položek:**
+
+1. Amerikána
+
+---
+
+## 🕐 2026-12-28 16:11:59 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 0
+
+---
+
 ## 🕐 2026-12-27 12:58:47 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -173,43 +197,6 @@ Uchovává záznamy za poslední týden.
 **Tituly nových položek:**
 
 1. Ukryt v chuchvalcích lidí
-
----
-
-## 🕐 2026-12-21 14:52:10 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 10
-
-**Tituly nových položek:**
-
-1. O Vendulce z kukly
-2. Fotbal, to je hra - Minilexikon pro malé i velké
-3. Nebezpečné hry - Grafický román
-4. Medvídek Pú - Vánoční pohádky
-5. Ledové království - Pohádky před usnutím
-6. Disney - Zvířátka - První čtení
-7. Cizí život
-8. Jeden z nás lže
-9. Pomstě zaslíbení
-10. Jeden z nás je na řadě
-
----
-
-## 🕐 2026-12-21 14:52:09 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 1
-
-**Tituly nových položek:**
-
-1. Jaké vejce chceš, takové ti snesu
 
 ---
 

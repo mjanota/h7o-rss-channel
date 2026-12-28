@@ -1,5 +1,14 @@
 [
   {
+    "title": "Amerikána",
+    "url": "https://www.kosmas.cz/knihy/577959/amerikana/",
+    "description": "Amerikána - Chimamanda Ngozi Adichieová",
+    "authors": [
+      "Chimamanda Ngozi Adichieová"
+    ],
+    "date": "2026-12-28T16:12:00.849358+00:00"
+  },
+  {
     "title": "Mapa tichých míst",
     "url": "https://www.kosmas.cz/knihy/577946/mapa-tichych-mist/",
     "description": "Mapa tichých míst - Jana Horkelová",
@@ -1797,14 +1806,5 @@
       "Petr Ritter"
     ],
     "date": "2026-12-10T22:20:43.165876+00:00"
-  },
-  {
-    "title": "Dysgrafie! Nebo ne? Měli byste zájem?",
-    "url": "https://www.kosmas.cz/knihy/577520/dysgrafie-nebo-ne-meli-byste-zajem/",
-    "description": "Dysgrafie! Nebo ne? Měli byste zájem? - Marja Annemiek Volemanová",
-    "authors": [
-      "Marja Annemiek Volemanová"
-    ],
-    "date": "2026-12-10T22:20:42.165876+00:00"
   }
 ]

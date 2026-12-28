@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Sun, 27 Dec 2026 12:58:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 16:12:00 +0000</lastBuildDate>
+    <item>
+      <title>Amerikána</title>
+      <link>https://www.kosmas.cz/knihy/577959/amerikana/</link>
+      <description>Amerikána - Chimamanda Ngozi Adichieová</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577959/amerikana/</guid>
+      <pubDate>Mon, 28 Dec 2026 16:12:00 +0000</pubDate>
+    </item>
     <item>
       <title>Mapa tichých míst</title>
       <link>https://www.kosmas.cz/knihy/577946/mapa-tichych-mist/</link>
@@ -700,13 +707,6 @@
       <description>Kronika lesa 3: Poslední list - Martin Máj</description>
       <guid isPermaLink="true">https://www.kosmas.cz/knihy/577656/kronika-lesa-3-posledni-list/</guid>
       <pubDate>Wed, 16 Dec 2026 16:59:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>Objevování vlastního pramene</title>
-      <link>https://www.kosmas.cz/knihy/577712/objevovani-vlastniho-pramene/</link>
-      <description>Objevování vlastního pramene - Kateřina Mocová</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577712/objevovani-vlastniho-pramene/</guid>
-      <pubDate>Wed, 16 Dec 2026 16:59:25 +0000</pubDate>
     </item>
   </channel>
 </rss>
