@@ -5,6 +5,30 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-29 14:51:52 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 1
+
+**Tituly nových položek:**
+
+1. Světová revoluce
+
+---
+
+## 🕐 2026-12-29 14:51:50 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 0
+
+---
+
 ## 🕐 2026-12-28 16:12:00 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -161,42 +185,6 @@ Uchovává záznamy za poslední týden.
 **Tituly nových položek:**
 
 1. Potkávání náhody a nahodilosti
-
----
-
-## 🕐 2026-12-22 13:49:37 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 9
-
-**Tituly nových položek:**
-
-1. Prokletá Veselka
-2. Sběratelka písní
-3. Křesťanství ve víru kulturních válek
-4. Vražda ve Večernici
-5. Může monstrum mluvit?
-6. Vůle ke změně
-7. Drive - Memoáry
-8. Civilizace na křižovatce
-9. Etikoterapie s Vladimírem Červenákem - Emoce
-
----
-
-## 🕐 2026-12-22 13:49:36 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 1
-
-**Tituly nových položek:**
-
-1. Ukryt v chuchvalcích lidí
 
 ---
 

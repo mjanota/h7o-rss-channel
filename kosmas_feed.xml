@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Mon, 28 Dec 2026 16:12:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:51:52 +0000</lastBuildDate>
+    <item>
+      <title>Světová revoluce</title>
+      <link>https://www.kosmas.cz/knihy/577960/svetova-revoluce/</link>
+      <description>Světová revoluce - Tomáš Garrigue Masaryk</description>
+      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577960/svetova-revoluce/</guid>
+      <pubDate>Tue, 29 Dec 2026 14:51:51 +0000</pubDate>
+    </item>
     <item>
       <title>Amerikána</title>
       <link>https://www.kosmas.cz/knihy/577959/amerikana/</link>
@@ -700,13 +707,6 @@
       <description>Mlok 2026 - kolektiv autorů</description>
       <guid isPermaLink="true">https://www.kosmas.cz/knihy/577650/mlok-2026/</guid>
       <pubDate>Wed, 16 Dec 2026 16:59:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Kronika lesa 3: Poslední list</title>
-      <link>https://www.kosmas.cz/knihy/577656/kronika-lesa-3-posledni-list/</link>
-      <description>Kronika lesa 3: Poslední list - Martin Máj</description>
-      <guid isPermaLink="true">https://www.kosmas.cz/knihy/577656/kronika-lesa-3-posledni-list/</guid>
-      <pubDate>Wed, 16 Dec 2026 16:59:26 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,14 @@
 [
   {
+    "title": "Světová revoluce",
+    "url": "https://www.kosmas.cz/knihy/577960/svetova-revoluce/",
+    "description": "Světová revoluce - Tomáš Garrigue Masaryk",
+    "authors": [
+      "Tomáš Garrigue Masaryk"
+    ],
+    "date": "2026-12-29T14:51:51.171811+00:00"
+  },
+  {
     "title": "Amerikána",
     "url": "https://www.kosmas.cz/knihy/577959/amerikana/",
     "description": "Amerikána - Chimamanda Ngozi Adichieová",
@@ -1797,14 +1806,5 @@
     "description": "Svatý Tomáš Akvinský, učitel duchovního života",
     "authors": [],
     "date": "2026-12-10T22:20:44.165876+00:00"
-  },
-  {
-    "title": "Noční bistro",
-    "url": "https://www.kosmas.cz/knihy/577516/nocni-bistro/",
-    "description": "Noční bistro - Petr Ritter",
-    "authors": [
-      "Petr Ritter"
-    ],
-    "date": "2026-12-10T22:20:43.165876+00:00"
   }
 ]
