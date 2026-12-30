@@ -5,6 +5,26 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2026-12-30 13:59:26 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 0
+
+---
+
+## 🕐 2026-12-30 13:59:25 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 0
+
+---
+
 ## 🕐 2026-12-29 14:51:52 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -142,49 +162,6 @@ Uchovává záznamy za poslední týden.
 **Status:** ✅ Úspěch
 
 **Nové položky:** 0
-
----
-
-## 🕐 2026-12-23 13:31:15 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 16
-
-**Tituly nových položek:**
-
-1. Děti, které se neptají
-2. Experimentální démonologie
-3. Soukromá tajemství o eulidských mysteriích
-4. Templáři v historii
-5. Co věda neumlčí
-6. Syntetická magie
-7. Třetí a pátá dimenze lidsky
-8. Zlatý květ mysli
-9. Tarot
-10. Tichý jed
-11. Eros a Agapé
-12. Základy kabaly
-13. Zakázaná kniha
-14. Tichý klíč
-15. Hermes Trismegistos
-16. Cesta světla
-
----
-
-## 🕐 2026-12-23 13:31:12 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 1
-
-**Tituly nových položek:**
-
-1. Potkávání náhody a nahodilosti
 
 ---
 
