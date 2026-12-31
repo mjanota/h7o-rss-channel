@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>cs</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:59:25 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:15:09 +0000</lastBuildDate>
     <item>
       <title>Potkávání náhody a nahodilosti</title>
       <link>https://www.h7o.cz/clanky/14681-potkavani-nahody-a-nahodilosti</link>
@@ -413,13 +413,6 @@
       <description>Francouzský literární svět se v posledních měsících pořádně otřásá. Sotva se vzpamatoval z jarní aféry, kdy po propuštění šéfredaktora Oliviera Nory z nakladatelství Grasset, vlastněného pravicovým oligarchou Vincentem Bollorém, odešly téměř tři stovky autorů a autorek, vynořil se další skandál.</description>
       <guid isPermaLink="true">https://www.h7o.cz/clanky/14618-podezrele-dobry-roman</guid>
       <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Norská lekce z Frankfurtu</title>
-      <link>https://www.h7o.cz/clanky/14617-norska-lekce-z-frankfurtu</link>
-      <description>Jak co nejlépe využít roli čestného hosta Frankfurtského knižního veletrhu a co z ní může vytrvat i po letech? O norské zkušenosti z roku 2019, stovkách překladů i dlouhodobé práci s německým knižním trhem vypráví Margit Walsø z norské literární agentury NORLA.</description>
-      <guid isPermaLink="true">https://www.h7o.cz/clanky/14617-norska-lekce-z-frankfurtu</guid>
-      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
