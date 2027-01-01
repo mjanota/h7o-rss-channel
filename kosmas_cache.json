@@ -1,5 +1,14 @@
 [
   {
+    "title": "Prachomilové",
+    "url": "https://www.kosmas.cz/knihy/577745/prachomilove/",
+    "description": "Prachomilové - Eva Petrová",
+    "authors": [
+      "Eva Petrová"
+    ],
+    "date": "2027-01-01T14:48:49.882741+00:00"
+  },
+  {
     "title": "Světová revoluce",
     "url": "https://www.kosmas.cz/knihy/577960/svetova-revoluce/",
     "description": "Světová revoluce - Tomáš Garrigue Masaryk",
@@ -1799,12 +1808,5 @@
       "Terry Pratchett"
     ],
     "date": "2026-12-10T22:20:45.165876+00:00"
-  },
-  {
-    "title": "Svatý Tomáš Akvinský, učitel duchovního života",
-    "url": "https://www.kosmas.cz/knihy/577512/svaty-tomas-akvinsky-ucitel-duchovniho-zivota/",
-    "description": "Svatý Tomáš Akvinský, učitel duchovního života",
-    "authors": [],
-    "date": "2026-12-10T22:20:44.165876+00:00"
   }
 ]

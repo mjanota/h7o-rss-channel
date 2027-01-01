@@ -5,6 +5,30 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2027-01-01 14:48:49 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 1
+
+**Tituly nových položek:**
+
+1. Prachomilové
+
+---
+
+## 🕐 2027-01-01 14:48:48 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 0
+
+---
+
 ## 🕐 2026-12-31 14:15:10 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -124,38 +148,6 @@ Uchovává záznamy za poslední týden.
 ---
 
 ## 🕐 2026-12-26 12:47:53 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 0
-
----
-
-## 🕐 2026-12-25 13:29:27 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 9
-
-**Tituly nových položek:**
-
-1. Mapa tichých míst
-2. Jak funguje realita
-3. Legendární Škoda Octavia
-4. Beton - Syrový otisk modernismu
-5. Klíč k velkým tajemstvím
-6. Když se nic neděje náhodou
-7. Světlo hlad ticho
-8. Ticho, které si pamatuje
-9. Adrenochrom a elity
-
----
-
-## 🕐 2026-12-25 13:29:26 UTC
 
 **Zdroj:** H7O - Časopis Host
 
