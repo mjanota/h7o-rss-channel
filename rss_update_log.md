@@ -5,6 +5,26 @@ Uchovává záznamy za poslední týden.
 
 ---
 
+## 🕐 2027-01-02 13:26:50 UTC
+
+**Zdroj:** Kosmas.cz - Novinky
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 0
+
+---
+
+## 🕐 2027-01-02 13:26:49 UTC
+
+**Zdroj:** H7O - Časopis Host
+
+**Status:** ✅ Úspěch
+
+**Nové položky:** 0
+
+---
+
 ## 🕐 2027-01-01 14:48:49 UTC
 
 **Zdroj:** Kosmas.cz - Novinky
@@ -128,26 +148,6 @@ Uchovává záznamy za poslední týden.
 ---
 
 ## 🕐 2026-12-27 12:58:45 UTC
-
-**Zdroj:** H7O - Časopis Host
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 0
-
----
-
-## 🕐 2026-12-26 12:47:55 UTC
-
-**Zdroj:** Kosmas.cz - Novinky
-
-**Status:** ✅ Úspěch
-
-**Nové položky:** 0
-
----
-
-## 🕐 2026-12-26 12:47:53 UTC
 
 **Zdroj:** H7O - Časopis Host
 
